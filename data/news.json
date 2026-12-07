@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T23:12:15.286087+05:45",
- "generated_date": "2026-12-06",
- "new_today": 118,
- "added_this_run": 75,
- "total_items": 2329,
+ "generated_at": "2026-12-07T10:24:19.713270+05:45",
+ "generated_date": "2026-12-07",
+ "new_today": 56,
+ "added_this_run": 62,
+ "total_items": 2283,
  "sources_working": 26,
  "sources_total": 35,
  "sources": [
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 20.8,
+   "seconds": 36.6,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -23,7 +23,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 7.5,
+   "seconds": 8.8,
    "error": null,
    "discovered_rss": null
   },
@@ -33,7 +33,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 6.4,
+   "seconds": 7.8,
    "error": null,
    "discovered_rss": null
   },
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 6.1,
+   "seconds": 7.3,
    "error": null,
    "discovered_rss": null
   },
@@ -53,7 +53,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 7.9,
+   "seconds": 9.2,
    "error": null,
    "discovered_rss": null
   },
@@ -63,7 +63,7 @@
    "ok": true,
    "count": 5,
    "method": "configured feed",
-   "seconds": 1.9,
+   "seconds": 29.7,
    "error": null,
    "discovered_rss": null
   },
@@ -73,7 +73,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 11.3,
+   "seconds": 11.5,
    "error": null,
    "discovered_rss": null
   },
@@ -83,7 +83,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 9.1,
+   "seconds": 9.4,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -93,7 +93,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 219.6,
+   "seconds": 223.0,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -103,7 +103,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 33.2,
+   "seconds": 37.1,
    "error": null,
    "discovered_rss": null
   },
@@ -113,7 +113,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 16.4,
+   "seconds": 19.7,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -123,7 +123,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 31.0,
+   "seconds": 42.1,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -133,7 +133,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 8.0,
+   "seconds": 9.1,
    "error": null,
    "discovered_rss": null
   },
@@ -143,7 +143,7 @@
    "ok": true,
    "count": 10,
    "method": "discovered feed",
-   "seconds": 4.9,
+   "seconds": 4.4,
    "error": null,
    "discovered_rss": "https://www.ippan.org.np/feed"
   },
@@ -153,7 +153,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 13.0,
+   "seconds": 17.5,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 6.9,
+   "seconds": 2.6,
    "error": null,
    "discovered_rss": null
   },
@@ -173,7 +173,7 @@
    "ok": true,
    "count": 10,
    "method": "page scrape",
-   "seconds": 18.3,
+   "seconds": 19.4,
    "error": null,
    "discovered_rss": null
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 1.8,
+   "seconds": 2.6,
    "error": null,
    "discovered_rss": null
   },
@@ -213,7 +213,7 @@
    "ok": true,
    "count": 4,
    "method": "configured feed",
-   "seconds": 0.4,
+   "seconds": 1.6,
    "error": null,
    "discovered_rss": null
   },
@@ -223,7 +223,7 @@
    "ok": true,
    "count": 10,
    "method": "configured feed",
-   "seconds": 0.9,
+   "seconds": 1.1,
    "error": null,
    "discovered_rss": null
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 2,
    "method": "page scrape",
-   "seconds": 5.5,
+   "seconds": 10.8,
    "error": null,
    "discovered_rss": null
   },
@@ -251,7 +251,7 @@
    "id": "onlinekhabar",
    "name": "Online Khabar",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "method": "configured feed",
    "seconds": 0.1,
    "error": null,
@@ -261,9 +261,9 @@
    "id": "ratopati",
    "name": "Ratopati",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "method": "configured feed",
-   "seconds": 0.3,
+   "seconds": 0.1,
    "error": null,
    "discovered_rss": null
   },
@@ -271,9 +271,9 @@
    "id": "setopati",
    "name": "Setopati",
    "ok": true,
-   "count": 12,
-   "method": "page scrape",
-   "seconds": 1.8,
+   "count": 1,
+   "method": "configured feed",
+   "seconds": 0.6,
    "error": null,
    "discovered_rss": null
   },
@@ -283,7 +283,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 14.2,
+   "seconds": 14.5,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -293,7 +293,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 14.7,
+   "seconds": 14.6,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -303,7 +303,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 6.0,
+   "seconds": 6.1,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -313,7 +313,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 0.1,
+   "seconds": 0.3,
    "error": null,
    "discovered_rss": null
   },
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 0.0,
+   "seconds": 0.1,
    "error": null,
    "discovered_rss": null
   },
@@ -405,6 +405,790 @@
  "plan_title": null,
  "items": [
   {
+   "id": "1161c67500193981",
+   "title": "सूर्योदय वोमी लघुवित्तको लाभांश घोषणा",
+   "url": "https://clickmandu.com/2026/12/510319.html",
+   "summary": "काठमाडौं । सूर्योदय वोमी लघुवित्त वित्तीय संस्था लिमिटेडले गत आर्थिक वर्षको मुनाफाबाट सेयरधनीहरुलाई वितरण गर्ने लाभांश घोषणा गरेको छ । लघुवित्तले हाल कायम चुक्ता पुँजीको ४.७५ प्रतिशतका दरले बोनस सेयर र सोको कर प्रयोजनार्थ ०.२५ प्रतिशत नगद लाभांश वितरण गर्ने घोषणा गरेको हो । मंसिर १८ गते बसेको लघुवित्तको सञ्चालक समितिको बैठकले सो दरमा लाभांश […]",
+   "published": "2026-12-07T04:47:01+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "063952adcc6bfa44",
+   "title": "पूर्वी नेपालको ऊर्जा संकट टार्ने २ खर्बको तमोर आयोजना बनाउन लगानीकर्ता खोन्दै सकरार",
+   "url": "https://clickmandu.com/2026/12/509968.html",
+   "summary": "काठमाडौं । पूर्वी नेपालको औद्योगिक विकास र भारतसँगको विद्युत् व्यापारलाई नयाँ उचाइमा पुर्‍याउने लक्ष्यसहित ७५६ मेगावाटको तमोर जलाशययुक्त जलविद्युत् आयोजनामा २ खर्ब रुपैयाँ लगानी जुटाउने प्रक्रिया अघि बढाइएको छ । सरकारले लगानीकर्तालाई आकर्षित गर्न ६ अर्ब रुपैयाँ अनुदान, सहुलियतपूर्ण ऋण र भुक्तानी सुरक्षासहितको विशेष प्याकेज प्रस्ताव गरेको छ । यसबाट सरकारी सहयोगबिनाको अवस्थामा ९.६ प्रतिशतमा […]",
+   "published": "2026-12-07T04:44:43+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "55692b92dedea093",
+   "title": "जापानको बैंकिङ क्षेत्रमा नयाँ व्यवस्था, विदेशी बैंकलाई कर्जा प्रवाहमा सहजता",
+   "url": "https://bankingkhabar.com/archives/171012",
+   "summary": "बैंकिङ खबर / जापानले आफ्नो बैंकिङ क्षेत्रको कर्जा प्रवाह क्षमता विस्तार गर्न विदेशी बैंक तथा लगानी कोषलाई कर्पोरेट ऋण बजारमा सहभागी गराउने तयारी गरेको छ । जापानी बैंकमाथि बढ्दो कर्जा मागको दबाब कम गर्दै कम्पनीहरूलाई थप वित्तीय स्रोत उपलब्ध गराउने उद्देश्यले वित्तीय नियामकीय व्यवस्था खुकुलो बनाउन लागिएको हो । प्रस्तावित व्यवस्थाअनुसार जापानमा भौतिक कार्यालय नभएका […] The post जापानको बैंकिङ क्षेत्र",
+   "published": "2026-12-07T04:43:13+00:00",
+   "source": "bankingkhabar",
+   "source_name": "Banking Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "b7d9f9e08b7878f4",
+   "title": "‘ककाकिकी’ असफल भएपछि बिक्की अग्रवालले भने, ‘अब फिल्म चलाउन पनि सिकेर आउनेछु’",
+   "url": "https://www.ratopati.com/story/610028/after-the-failure-of-kakakiki-bikki-agarwal-said-now-i-will-learn-how-to-direct-a-film",
+   "summary": "काठमाडौँ । फिल्म ‘ककाकिकी’ले बक्स अफिसमा अपेक्षाकृत व्यापार गर्न नसकेपछि यसका निर्देशक तथा कमेडियन बिक्की अग्रवालले माफि मागेका छन् । उनले सामाजिक संजालमा एक पोष्ट गर्दै फिल्मका कलाकार, निर्माण टिम र दर्शकहरूसँग क्षमायाचना गरेका हुन् ।",
+   "published": "2026-12-07T04:33:43+00:00",
+   "source": "ratopati",
+   "source_name": "Ratopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "58c782d87fa3855e",
+   "title": "क्रिप्टोग्राफीमा एआईको प्रयोगमाथि अमेरिकी सरकारले निगरानी गर्न चाहेको छ : अल्टम्यान",
+   "url": "https://www.onlinekhabar.com/2026/12/2071999/us-government-wants-to-monitor-ai-use-in-cryptography-altman",
+   "summary": "२१ मंसिर, काठमाडौं । ओपनएआईका प्रमुख कार्यकारी अधिकृत (सीईओ) स्याम अल्टम्यानले क्रिप्टोग्राफीसम्बन्धी कृत्रिम बुद्धिमत्ता (एआई) कम्पनीहरूको काममाथि अमेरिकी सरकारले निगरानी गर्न चाहेको बताएका छन् । अमेरिकी सुरक्षा अधिकारीहरूले एआईको प्रयोगबाट सुरक्षित कोड तथा इन्क्रिप्सन प्रणालीमा रहेका कमजोरी पत्ता लगाउने कामलाई नियमन गर्ने विषयमा छलफल गरिरहेका बेला अल्टम्यानको यस्तो भनाइ सार्वजनिक भएको हो । ‘द ए१",
+   "published": "2026-12-07T04:32:59+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "6d3dbab5a5c2d165",
+   "title": "तत्कालीन राजा वीरेन्द्रले छुट्ट्याइदिएको जमिनमा प्रदेश सरकारको इच्छाशक्ति र लगानी",
+   "url": "https://www.ratopati.com/story/610027/the-provincial-governments-will-and-investment-in-the-land-allocated-by-the-then-king-birendra",
+   "summary": "सुर्खेत । ‘राज्यको अर्बौं लगानीमा बनेका रङ्गशालाहरू प्रतियोगिता सकिएपछि सुनसान रहने दिन अब अन्त्य हुनेछ । यी संरचना हरेक दिन खेलाडीका सपना, पसिना र सम्भावनाले जीवन्त बन्नेछन् ।’ मंसिर १६ गते दशौँ राष्ट्रिय खेलकुद प्रतियोगिताको उदघाटनका",
+   "published": "2026-12-07T04:26:36+00:00",
+   "source": "ratopati",
+   "source_name": "Ratopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "48194239d5b58eee",
+   "title": "नयाँ पुस्तालाई लोकतन्त्र बुझाउन राज्यको लगानी जरुरी छ : रास्वपा सचेतक परियार",
+   "url": "https://www.onlinekhabar.com/2026/12/2071983/state-investment-is-necessary-to-explain-democracy-to-the-new-generation-rashtriya-swayamsevak-sangh-rss-whip-pariyar",
+   "summary": "२१ मंसिर, काठमाडौँ । राष्ट्रिय स्वतन्त्र पार्टीका सचेतक प्रकाशचन्द्र परियारले लोकतन्त्र एक निरन्तर अभ्यास भएको बताएका छन् । काठमाडौंमा युवा सम्मेलनको उद्घाटन सत्रमा मन्तब्य दिने क्रममा उनले यस्तो बताएका हुन् । ‘त्यसैले त लोकतन्त्रको विकल्प अझ सामेली, अझ परिष्कृत अझ जनमुखी र अझ सहभागितामूलक लोकतन्त्र हो’ उनले भनेका छन्, ‘नेपालक‍ो विविधता,समावेशिता र सहिष्णुताले सबै जातजाति, भाषा, […]",
+   "published": "2026-12-07T04:24:38+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "77de62ab7972af2d",
+   "title": "लाभांश वितरण नगर्ने नेपाल फाइनान्सको निर्णय",
+   "url": "https://insurancekhabar.com/nepal-finances-decision-not-to-distribute-dividends/",
+   "summary": "काठमाडौं । नेपाल फाइनान्स कम्पनीले गत आर्थिक वर्ष २०८२।८३ का लागि लाभांश वितरण नगर्ने निर्णय गरेको छ। कम्पनी सञ्चालक समितिको बैठकले उक्त आर्थिक वर्षका लागि लाभांश वितरण नगर्ने निर्णय गरेको हो। यसको अर्थ नेपाल फाइनान्सका शेयरधनीहरुले उक्त आर्थिक वर्षका लागि कुनै पनि प्रकार (नगद र बोसन) लाभांश पाउने छैनन्। बैठकले कम्पनीको वित्तीय विवरण स्वीकृतिका लागि […]",
+   "published": "2026-12-07T04:17:06+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "743e2f275c9c1ac3",
+   "title": "आज रु. ३० अर्बको ऋणपत्र जारी गर्दै राष्ट्र बैंक",
+   "url": "https://insurancekhabar.com/today-rs-the-national-bank-is-issuing-bonds-worth-30-billion/",
+   "summary": "काठमाडौं । नेपाल राष्ट्र बैंकले ३० अर्ब रुपैयाँबराबरको ऋणपत्र बिक्री गर्ने भएको छ। केन्द्रीय बैंकले १ वर्ष अवधिको नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ‘ट’ नामक ऋणपत्र आज मंसिर २१ गते बिक्री गर्न लागेको हो। उक्त ऋणपत्रको ब्याजदर बोलकबोलका माध्यमबाट निर्धारण हुने जनाएको छ। उक्त ऋणपत्र बैंक तथा वित्तीय संस्था, गैरबैंक वित्तीय संस्था, बीमा कम्पनी, संगठित […]",
+   "published": "2026-12-07T04:11:57+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "12284edd5dc4a822",
+   "title": "बालाचतुर्दशी पर्वः पितृको सम्झनामा पशुपतिनाथमा शतबीज छरियो (तस्वीरहरु)",
+   "url": "https://arthasarokar.com/2026/12/bala-chaturdashi-festival-shatabeej-was-scattered-at-pashupatinath-in-memory-of-the-ancestors-photos.html",
+   "summary": "काठमाडौँ । दिवङ्गत पितृको उद्धार तथा चिरशान्तिको कामना गर्दै आइतबार रातभर दीपदान गरी जाग्राम बसेका श्रद्धालुले सोमबार बिहान पशुपतिनाथलगायत देशभरका शिवालयमा शतबीज छरेर बालाचतुर्दशी पर्व मनाएका छन् । प्रत्येक वर्ष मार्गशीर्ष कृष्ण चतुर्दशीका दिन मनाइने यस पर्वमा पितृको सम्झनामा दीप प्रज्वलन गरी रातभर जाग्राम बस्ने र भोलिपल्ट बिहान शतबीज छर्ने धार्मिक परम्परा छ । बालाचतुर्दशीका Continue reading \"बाला",
+   "published": "2026-12-07T04:07:06+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "8c6dc9861416c1d1",
+   "title": "बैंकिङ सुरक्षामै ठूलो धक्का : हिमालयन बैंकबाट करोडौँ रकम बाहिरिएपछि साइबर जोखिममाथि प्रश्न",
+   "url": "https://bankingkhabar.com/archives/171008",
+   "summary": "बैंकिङ खबर / नेपालको बैंकिङ क्षेत्रमा साइबर सुरक्षासम्बन्धी गम्भीर चिन्ता बढिरहेका बेला हिमालयन बैंकमा भएको साइबर आक्रमणको घटनाले बैंकिङ प्रणालीको सुरक्षा व्यवस्थामाथि पुनः प्रश्न उठाएको छ। बैंकको डिजिटल प्रणालीमा अनधिकृत पहुँच बनाएर करोडौँ रुपैयाँ विभिन्न बैंक तथा वित्तीय संस्थामा रहेका खातामा स्थानान्तरण गरिएको घटना सार्वजनिक भएको छ। प्रारम्भिक विवरणअनुसार गत कात्तिक १३ गते भएको साइबर आक्रमणबाट ",
+   "published": "2026-12-07T04:01:26+00:00",
+   "source": "bankingkhabar",
+   "source_name": "Banking Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "8704cbf12492d677",
+   "title": "महुली लघुवित्तको लाभांश घोषण, बोनस र नगद कति ?",
+   "url": "https://insurancekhabar.com/how-much-dividend-bonus-and-cash-is-declared-for-mahuli-laghu-finance/",
+   "summary": "काठमाडौं । महुली लघुवित्त वित्तीय संस्थाले गत आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। संस्थाको सञ्चालक समितिको बैठकले उक्त आर्थिक वर्षको वितरणयोग्य मुनाफाबाट शेयरधनीहरुलाई हाल कायम चुक्तापुँजी ३८ करोड ७४ लाख ९४ हजार ८६६.४६ रुपैयाँको कुल १० प्रतिशत लाभांश वितरण गर्ने निर्णय गरेको हो। जसमा ९.५० प्रतिशतले हुन आउने ३ करोड ६८ लाख […]",
+   "published": "2026-12-07T03:59:05+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "e141e037fe708491",
+   "title": "तेह्रथुममा दैनिक १४ हजार लिटर दूध उत्पादन",
+   "url": "https://www.onlinekhabar.com/2026/12/2071969/14000-liters-of-milk-produced-daily-in-tehrathum",
+   "summary": "२१ मङ्सिर, तेह्रथुम । कुनै समय तेह्रथुमका ग्रामीण किसानका लागि दूध उत्पादन गर्नु सहज भए पनि त्यसलाई बजारसम्म पुर्‍याएर बिक्री गर्नु चुनौतीपूर्ण थियो । गाउँसम्म सडकको पहुँच नहुँदा गाईभैँसी पालेर दूध उत्पादन गरे पनि बजारको अभावमा घरायसी उपभोगमै सीमित गर्नुपर्ने बाध्यता थियो । बिक्रीका लागि दूध बोकेर घण्टौँ पैदल हिँड्दै चित्रे बजार पुग्नुपर्ने अवस्था थियो […]",
+   "published": "2026-12-07T03:54:50+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "875ade87e7d8ab4b",
+   "title": "सूर्योदय वोमी लघुवित्तको लाभांश घोषणा",
+   "url": "https://insurancekhabar.com/dividend-announcement-of-sunrise-womi-microfinance/",
+   "summary": "काठमाडौं । सूर्योदय वोमी लघुवित्त वित्तीय संस्थाले गत आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। संस्थाको सञ्चालक समितिको बैठकले उक्त आर्थिक वर्षको वितरणयोग्य मुनाफाबाट शेयरधनीहरुलाई हाल कायम चुक्तापुँजी १ अर्ब १० करोड ६२ लाख ८६ हजार २९५.७२ रुपैयाँको कुल ५ प्रतिशत लाभांश वितरण गर्ने निर्णय गरेको हो। जसमा ४.७५ प्रतिशतले हुन आउने ५ […]",
+   "published": "2026-12-07T03:44:24+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "543d6400d0747ecd",
+   "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+   "url": "https://chetaslua.github.io/pelican-ride/",
+   "summary": "Comments",
+   "published": "2026-12-07T03:41:28+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "72ba6efffed48c7c",
+   "title": "गोलबजारमा एकै दिन २ खानेपानी आयोजना उद्घाटन, १६२ परिवार लाभान्वित",
+   "url": "https://www.onlinekhabar.com/2026/12/2071965/2-drinking-water-projects-inaugurated-in-golbazar-on-the-same-day-162-families-benefitted",
+   "summary": "२१ मंसिर, सिरहा । खानेपानीको अभाव झेल्दै आएका सिरहाको गोलबजार नगरपालिका–३ स्थित बुढी जम्दह र पुराण्डी दमारका बासिन्दाले अब घरघरमै शुद्ध खानेपानी पाउने भएका छन् । स्थानीयको लामो समयदेखिको समस्या समाधान गर्ने उद्देश्यले निर्माण गरिएका दुई खानेपानी आयोजनाको सोमबार नगरप्रमुख श्यामकुमार श्रेष्ठले उद्घाटन गरेका छन् । बुढी जम्दह खानेपानी आयोजना र पुराण्डी दमार खानेपानी आयोजनाको […]",
+   "published": "2026-12-07T03:40:43+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "5c723b5069849bb9",
+   "title": "बुटवल पावरको लाभांश घोषणा, वार्षिक साधारणसभा पनि आह्वान",
+   "url": "https://insurancekhabar.com/dividend-announcement-of-butwal-power-annual-general-meeting-also-called/",
+   "summary": "काठमाडौं । बुटवल पावर कम्पनीले गत आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। कम्पनी सञ्चालक समितिको बैठकले उक्त आर्थिक वर्षको मुनाफाबाट शेयरधनीहरुलाई हाल कायम चुक्तापुँजीको कुल ९ प्रतिशत लाभांश वितरण गर्ने निर्णय गरेको हो। यो नगद लाभांश रुपमा वितरण गरिने कम्पनीले जनाएको छ। बैठकले लाभांश पारित गर्न आफ्नो ३४ औँ वार्षिक साधारणसभा आउँदो […]",
+   "published": "2026-12-07T03:36:19+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "fce1ff5f4ecbf988",
+   "title": "FreeCAD 26.3 released, moving to three releases a year",
+   "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+   "summary": "Comments",
+   "published": "2026-12-07T03:31:52+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "6b10251ad85c0683",
+   "title": "हिमालयन डिस्टिलरीको लाभांश घोषणा, बुक क्लोजको मिति पनि तय",
+   "url": "https://insurancekhabar.com/himalayan-distillerys-dividend-announcement-date-for-book-close-also-set/",
+   "summary": "काठमाडौं । हिमालयन डिस्टिलरीले गत आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। कम्पनी सञ्चालक समितिको बैठकले उक्त आर्थिक वर्षको मुनाफा तथा सञ्चित मुनाफाबाट शेयरधनीहरुलाई हाल कायम चुक्तापुँजीको कुल २५ प्रतिशत लाभांश वितरण गर्ने निर्णय गरेको हो। जसमा २० प्रतिशत बोनस शेयर र ५ प्रतिशतले हुन आउने नगद लाभांश (करसहित) छन्। बैठकले लाभांश पारित […]",
+   "published": "2026-12-07T03:29:14+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "508e4e287a19ad75",
+   "title": "वारेन बफेटले लगानी गर्नुअघि के हेर्थे ? उनका यी ६ कुरा तपाइँका लागि बन्न सक्छ सफलताका सूत्र",
+   "url": "https://insurancekhabar.com/what-did-warren-buffett-look-at-before-investing-these-6-things-from-him-could-become-the-formula-for-success-for-you/",
+   "summary": "काठमाडौं । वारेन बफेटको ९६ वर्षको उमेरमा निधन भयो। उनी एक अर्बपति थिए र लगानीका बारेमा आफ्नो बुझाइका लागि परिचित हुनुहुन्थ्यो। बर्कशायर ह्याथवे लगानी समूहको नेतृत्व गर्दा बफेटले वित्त र लगानीका जटिल विषयहरुलाई दैनिक भाषामा व्याख्या गरे। उनले प्रायः यी अन्तर्दृष्टिहरुबाट जीवनका पाठहरु सिके। यद्यपि, बफेटले गरेको हरेक लगानी सफल भएन। विज्ञहरुका अनुसार सामान्य मानिसहरुले […]",
+   "published": "2026-12-07T03:21:23+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "f7efbe4bc33aad78",
+   "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+   "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+   "summary": "Comments",
+   "published": "2026-12-07T03:19:31+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "3da33fc4c40a88ba",
+   "title": "‘मिड सेग्मेन्ट’मा हस्पिटालिटीको साम्राज्य बनाउँदै पौवा : १२ लाखबाट सुरुवात, कर्मचारी नै मालिक",
+   "url": "https://bizmandu.com/content/20261207090054.html",
+   "summary": "काठमाडौं। होटल व्यवसायमा सामान्यतः कर्मचारीको भूमिका सेवा दिने र महिनाको अन्त्यमा तलब बुझ्नेमा सीमित हुन्छ। तर, नेपाली होटल ब्रान्ड पौवाले यो परम्परागत सम्बन्ध बदल्ने प्रयास गरिरहेको छ। यहाँ कर्मचारी केवल कामदार होइनन्, कम्पनीका सम्भावित लगानीकर्ता र साझेदारसमेत हुन्। आफ्नो आम्दानीबाट सानो रकम छुट्याएर कम्पनीमा लगानी गर्न र क्रमशः सेयरधनी बन्न सक्ने अवसर दिएर पौवाले श्रमलाई […] The post ‘मिड सेग्म",
+   "published": "2026-12-07T03:15:54+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "8eecd45d9858163a",
+   "title": "कालीमाटीमा तरकारीदेखि फलफूलसम्मको मूल्य सार्वजनिक, पार्सले किलोको २८ सय",
+   "url": "https://clickmandu.com/2026/12/510308.html",
+   "summary": "काठमाडौं । कालीमाटी फलफूल तथा तरकारी बजारमा पार्सलेको थोक मूल्य प्रतिकिलो २ हजार ८०० रुपैयाँ पुगेको छ । सिताके च्याउको मूल्य १ हजार रुपैयाँ र सुकेको माछाको मूल्य पनि प्रतिकिलो १ हजार रुपैयाँ तोकिएको छ । कालीमाटी फलफूल तथा तरकारी बजार विकास समितिले आजका लागि सार्वजनिक गरेको मूल्यसूचीमा तरकारी, फलफूल र अन्य कृषि उपजको मूल्यमा […]",
+   "published": "2026-12-07T03:14:11+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "f8e181a056cc44d2",
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "summary": "Comments",
+   "published": "2026-12-07T03:10:45+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "7b59304d73b12c9d",
+   "title": "अमेरिकामा रोजगारी घट्यो, अर्थतन्त्रमा चुनौती !",
+   "url": "https://arthasarokar.com/2026/12/jobs-have-declined-in-the-u-s-and-the-economy-is-facing-challenges.html",
+   "summary": "काठमाडौँ । अमेरिकामा नोभेम्बर महिनामा गैरकृषि क्षेत्रमा अप्रत्याशित रूपमा ६ हजार रोजगारी घटेको छ । अर्थशास्त्रीहरूले ८६ हजार नयाँ रोजगारी थपिने अनुमान गरेका थिए । अमेरिकी श्रम तथ्याङ्क ब्युरोले शुक्रबार सार्वजनिक गरेको प्रतिवेदनले श्रम बजार कमजोर बन्दै गएको संकेत गरेको छ । प्रतिवेदनअनुसार बेरोजगारी दर भने घटेर ४ प्रतिशतमा झरेको छ । तर, श्रमशक्तिमा सहभागी Continue reading \"अमेरिकामा रोजगारी घट्यो, ",
+   "published": "2026-12-07T03:07:25+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "873901c9695c720f",
+   "title": "मारुती सिमेन्टले डाक्यो वार्षिक साधारणसभा, शेयरधनीलाई नगद लाभांश र बोनस शेयर",
+   "url": "https://insurancekhabar.com/maruti-cement-called-its-annual-general-meeting-cash-dividend-and-bonus-shares-to-shareholders/",
+   "summary": "काठमाडौं । मारुती सिमेन्टले आफ्नो ३२ औँ वार्षिक साधारणसभा आह्वान गरेको छ। कम्पनी सञ्चालक समितिको बैठकले आउँदो पुस १३ गते वार्षिक साधारणसभा आयोजना गर्ने निर्णय गरेको हो। सभा विराटनगरस्थित कम्पनीको रजिस्टर्ड कार्यालयमा बिहान ११ः३० बजेबाट सुरु हुनेछ। सभाले गत आर्थिक वर्षको मुनाफा र सञ्चित मुनाफाबाट शेयरधनीहरुलाई नगद लाभांश र बोनस शेयर वितरण गर्ने सञ्चालक समितिको […]",
+   "published": "2026-12-07T02:54:31+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "bd39d2fc63aa9cb5",
+   "title": "राष्ट्रिय च्याम्पियन क्षितिजको ओलम्पिक सपना, तर आर्थिक स्रोतको अभाव",
+   "url": "https://www.setopati.com/sports/NationalGames/404156",
+   "summary": "ब्याडमिन्टनको प्रशिक्षण र प्रतियोगिताको खर्च पनि उनको अर्को चुनौती हो। नियमित अभ्यासका लागि आवश्यक पर्ने खेल सामग्रीको खर्च धान्न सहज नभएको उनी बताउँछन्।",
+   "published": "2026-12-07T02:49:00+00:00",
+   "source": "setopati",
+   "source_name": "Setopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "68db079c7c96ed2c",
+   "title": "गत साता नेप्से घट्दा पनि कुन-कुन सेक्टर बढे ?",
+   "url": "https://insurancekhabar.com/which-sectors-rose-even-after-nepse-fell-last-week/",
+   "summary": "काठमाडौं । गत साता नेप्से परिसूचकमा गिरावट आएको छ। मङ्सिर ११ गते २,६२८.१७ विन्दुमा रहेको नेप्से परिसूचक मङ्सिर १८ गते ०.७४ प्रतिशतले घटेर २,६०८.७८ विन्दुमा झरेको छ। उपसूचकगत तथ्याङ्कअनुसार १३ वटा उपसूचकमध्ये २ वटा बढेका छन् भने ११ वटा घटेका छन्। सबैभन्दा बढी बढ्नेमा म्युचुअल फन्ड ०.९६ प्रतिशतले वृद्धि भएको छ भने अर्को बढ्ने उपसूचक […]",
+   "published": "2026-12-07T02:45:48+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "24b70cc60bde3d76",
+   "title": "हिमालयन बैंकको सिस्टम ह्याक गरेर कम्बोडियाका ह्याकरले चोरे ग्राहकको खाताको रकम !",
+   "url": "https://arthasarokar.com/2026/12/a-cambodian-hacker-hacked-into-the-himalayan-bank-system-and-stole-the-customers-account-money.html",
+   "summary": "काठमाडौँ । हिमालयन बैंकबाट ग्राहकको करिब २ करोड रुपैयाँ चोरी भएको पाइएको छ । कम्बोडियाका ह्याकरले बैंकमा साइबर आक्रमण गरेर ग्राहकको खातामा रहेको करिब २ करोड रुपैयाँ चोरेको पाइएको हो । बैंकको आन्तरिक छानविन र प्रहरीको प्रारम्भिक अनुसन्धानले ह्याकरको उक्त गिरोहले बैंकको मुख्य सफ्टवेयर नै ह्याक गरेको खुलासा गरेको छ । बैंकको सिस्टम नै ह्याक Continue reading \"हिमालयन बैंकको सिस्टम ह्याक गरेर कम्बोडियाक",
+   "published": "2026-12-07T02:24:56+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "404bd8675cfcdee3",
+   "title": "मासुमा लापरबाही गरे निरीक्षकले नै गर्नेछन् ५० हजारसम्म जरिवाना",
+   "url": "https://clickmandu.com/2026/12/510296.html",
+   "summary": "काठमाडौं । मासुमा गुणस्तर कायम नगर्ने, अस्वस्थकर ढुवानी गर्ने र पशुलाई वधअघि क्रूर व्यवहार गर्ने व्यवसायीमाथि अब स्थलगत रूपमै कारबाही हुन सक्ने भएको छ। सरकारले पशु वधशाला तथा मासु जाँचसम्बन्धी कानुन संशोधन गर्दै निरीक्षकलाई तत्काल ५० हजार रुपैयाँसम्म जरिबाना गर्ने अधिकार प्रस्ताव गरेको छ। नयाँ व्यवस्थाले मासु उत्पादनदेखि उपभोक्तासम्म पुर्‍याउने प्रक्रियालाई कडा नियमनमा ल्याउने लक्ष्य […]",
+   "published": "2026-12-07T02:15:14+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "06c767cc3d370dab",
+   "title": "नेतान्याहुलाई विस्थापित गर्न अघि सरे आइजेनकोट, राष्ट्रपतिलाई बुझाए सरकार गठनको निर्णय",
+   "url": "https://bizmandu.com/content/20261207075751.html",
+   "summary": "काठमाडौं। इजरायलमा पूर्वसेना प्रमुख तथा याशार पार्टीका नेता गाडी आइजेनकोटले सरकार गठन गर्न तयार रहेको घोषणा गर्दै राष्ट्रपति आइज्याक हर्जोगसमक्ष आफ्नो निर्णय बुझाएका छन्। आइजेनकोटले तत्कालका लागि आपत्कालीन सरकार गठन गर्नुको विकल्प नरहेको बताएका छन्। उनले अन्य दलसँग गठबन्धन विस्तारका लागि वार्ता भने जारी राख्ने बताएका छन्। सरकार गठनका लागि आवश्यक समर्थन जुटाउने समयसीमा सकिन […] The post नेतान्याहुल",
+   "published": "2026-12-07T02:12:51+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "7173d670548ad116",
+   "title": "वन्यजन्तुको आक्रमणबाट हुने क्षति न्यूनीकरण गर्न कानून संशोधनमा जोड; अनिवार्य बीमाको व्यवस्थामा छैन चासो",
+   "url": "https://insurancekhabar.com/emphasis-on-amending-laws-to-reduce-damage-caused-by-wildlife-attacks-no-interest-in-mandatory-insurance-arrangements/",
+   "summary": "काठमाडौं । चितवन क्षेत्र नं ३ बाट प्रतिनिधि सभा सदस्य तथा कानून, न्याय तथा संसदीय व्यवस्था मन्त्री सोबिता गौतमले आफ्नो निर्वाचन क्षेत्र अन्तर्गतको माडीमा बाघको आक्रमणबाट स्थानीय युवाको निधन भएको घटनाप्रति गहिरो दुःख व्यक्त गर्दै मानव वन्यजन्तु द्वन्द्व समाधानका लागि विद्यमान कानूनमा संशोधन गर्नुपर्ने बताएकी छिन्। चितवनको माडी–९, कृष्णनगरका स्थानीय युवा कृष्ण देवकोटाको बाघको आक्रमणबाट निधन […]",
+   "published": "2026-12-07T02:08:10+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "ea2c9bafbf90e3cb",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "summary": "Comments",
+   "published": "2026-12-07T01:58:58+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "c3629a76888c1400",
+   "title": "इसेवामा पुनः समस्या, ग्राहक हैरान, ‘फेरि पनि इ चल्यो, सेवा चलेन’",
+   "url": "https://arthasarokar.com/2026/12/problem-again-with-e-service-customer-frustrated-it-worked-again-service-didnt-work.html",
+   "summary": "काठमाडौँ । इसेवामा पुनः समस्या देखिएको छ । प्राय दिनहुँ बिग्रिरहने इसेवामा पुनः लगइन नहुने, पेमेन्ट नहुनेजस्ता समस्या देखिएका हुन् । यसो त इसेवामा आइतबार पनि समस्या देखिएको थियो । आइतबार इसेवामा पेमेन्ट नहुने, इसेवा नै नखुल्ने र खुले पनि काम नगर्नेजस्ता समस्या देखिएका थिए । स्वयम् इसेवाकै कर्मचारीले समेत आइतबार इसेवामा प्राविधिक समस्या देखिएको Continue reading \"इसेवामा पुनः समस्या, ग्राहक हैरान, ‘",
+   "published": "2026-12-07T01:49:18+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "59d58d711dfdc9a0",
+   "title": "पूर्वाधार, प्रचारप्रसार तथा आतिथ्य सेवाको विकासले बागलुङको ढोरपाटनमा बढायो पर्यटक",
+   "url": "https://bizmandu.com/content/20261207072830.html",
+   "summary": "बागलुङ। ढोरपाटनमा ३ वर्षअघि १५ हजार पर्यटकमात्र पुगेका थिए। पर्यटन पूर्वाधार निर्माण, प्रचारप्रसार तथा घरबासको स्तरोन्नतिका कारण पर्यटकको सङ्ख्या बढेर गत आर्थिक वर्षमा ३७ हजार पुगेको छ। पर्यटकको सङ्ख्या बढ्नुमा पूर्वाधार, प्रचारप्रसार तथा आतिथ्य सेवाको विकासले महत्त्वपूर्ण भूमिका खेलेको छ। घरबासको स्तरोन्नति, आतिथ्य सेवा, पर्यटन सूचना केन्द्र स्थापना, पर्यटकमैत्री गतिविधि र सरसफाइका क्षेत्रमा भएको",
+   "published": "2026-12-07T01:43:30+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "a4c11ad2272821ae",
+   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+   "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+   "published": "2026-12-07T01:05:21+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "614f7a51a255485e",
+   "title": "डलर स्थिर रहँदा युरो र पाउण्ड बढ्यो, यस्तो छ विदेशी मुद्राको आजको विनिमय दर",
+   "url": "https://bizmandu.com/content/20261207062026.html",
+   "summary": "काठमाडौं। सोमबार अमेरिकी डलरको विनिमय दर स्थिर रहँदा युरोपियन युरो र बेलायती पाउण्ड स्टर्लिङ बढेको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको विनिमय दरअनुसार आज अमेरिकी डलर १ को खरिददर १४८.४६ रुपैयाँ र बिक्रीदर १४९.०६ रुपैयाँ कायम भएको छ। आइतबार पनि सोही दर नै कायम थियो। युरोपियन युरो १ को खरिददर १६०.७५ रुपैयाँ र बिक्रीदर १६१.३९ […] The post डलर स्थिर रहँदा युरो र पाउण्ड बढ्यो, यस्तो छ विदेशी मुद्राक",
+   "published": "2026-12-07T00:35:26+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "a746c8b1b7b6a56b",
+   "title": "एउटै पहिचानमा जोडिने बैंकिङदेखि सरकारी सेवासम्म : सीकेवाईसीले खोल्ने डिजिटल अर्थतन्त्रको बाटो",
+   "url": "https://bizmandu.com/content/20261207060056.html",
+   "summary": "डिजिटल प्रविधिको विकासले संसारभर नागरिकले सेवा प्राप्त गर्ने तौरतरिकामा आमूल परिवर्तन ल्याएको छ। बैंक खाता खोल्न, पैसा रेमिट गर्न, बीमा गर्न, सेयर कारोबार गर्न, राहदानी लिन, सवारी चालक अनुमतिपत्र प्राप्त गर्न वा अन्य सरकारी सेवा उपयोग गर्न अब नागरिकले हरेकपटक भौतिक रूपमै उपस्थित हुनुपर्ने र आफ्ना व्यक्तिगत विवरण पटकपटक बुझाउनुपर्ने अवस्थाको अन्त्य हुँदै गएको छ। […] The post एउटै पहिचानमा जोडिने बै",
+   "published": "2026-12-07T00:15:56+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "65a7bc73dd348b1f",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "published": "2026-12-06T21:42:49+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "67804de28e00af56",
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "url": "https://github.com/matu6968/open-mt7601u-fw",
+   "summary": "Comments",
+   "published": "2026-12-06T21:33:36+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "0c3692707f96e079",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "summary": "This was probably inevitable.",
+   "published": "2026-12-06T21:03:40+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "066684ea898df928",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "published": "2026-12-06T20:29:22+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "875aba72d245ca58",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "summary": "Comments",
+   "published": "2026-12-06T20:29:13+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "ee57d8561179912f",
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+   "published": "2026-12-06T19:11:59+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "ed5541ef21a30ca7",
+   "title": "The uncredited father of the CD has died",
+   "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+   "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
+   "published": "2026-12-06T18:25:27+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "f439ce3df9b584b9",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "summary": "Comments",
+   "published": "2026-12-06T16:04:41+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "89ab3229997530e7",
+   "title": "Hardware design rules you should never break",
+   "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+   "summary": "Comments",
+   "published": "2026-12-03T23:23:49+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "00f1932b4a1cfabe",
+   "title": "I randomly started caring about coconut water",
+   "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+   "summary": "Comments",
+   "published": "2026-12-01T16:14:11+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "2d46ac70b954e46b",
+   "title": "नेपाल फाइनान्सले लाभांश वितरण नगर्ने",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133273",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "3b0a0be8cc027ae5",
+   "title": "सूर्योदय वोमी लघुवित्तले घाेषणा गर्याे लाभांश",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133271",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "84142bf93476d327",
+   "title": "बुटवल पावरको लाभांश घोषणा",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133268",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "9bdd83226b0b6cc3",
+   "title": "हिमालयन डिष्टिलरीको लाभांश घोषणा, साधारण सभा कहिले?",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133267",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "a51ba2d662c3fdc5",
+   "title": "हेटौंडा–ढल्केबर ४०० केभी प्रसारण लाइन सञ्चालनमा",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133266",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "0d8e12a80353b4db",
+   "title": "धितोपत्र बोर्डको अनिर्णयले प्राथमिक निष्कासन ‘प्यारालाइसिस’ : ४ महिनामा जम्मा ३ आईपीओ, पूँजी निर्माण रोकिदा अर्थतन्त्रमा बज्रपात",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133262",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "37e8a40e1c79cec6",
+   "title": "छिमेक लघुवित्तको लाभांश सुरक्षित गर्ने आज अन्तिम दिन",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133258",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "2958c2523aea2f8b",
+   "title": "गत साता करिब १ प्रतिशत घटेको नेप्से, यस साता के होला?",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133252",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
    "id": "eb7084c5edd5f7f6",
    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
    "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
@@ -416,7 +1200,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5a3d0325caa9bc07",
@@ -430,7 +1214,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "573e7df3561f4c75",
@@ -444,7 +1228,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "93f06fff37429ece",
@@ -458,7 +1242,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8557d897c3294046",
@@ -472,7 +1256,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3e98eea9f3bf7669",
@@ -486,7 +1270,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ecc496a6f7d3781c",
@@ -500,7 +1284,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cd497909cd605353",
@@ -514,7 +1298,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e45b8dcd06fe6b0c",
@@ -528,7 +1312,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "78e9830a0d745825",
@@ -542,7 +1326,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5453b1d6bbdf5ef4",
@@ -556,7 +1340,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fa82be4be2051a84",
@@ -570,7 +1354,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2730692b74279bf9",
@@ -584,7 +1368,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a1e1c949b25cdf5e",
@@ -598,7 +1382,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "51aa323c2467b7b7",
@@ -612,7 +1396,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5500b6b77eea608f",
@@ -626,7 +1410,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "46bf9f3a6184254c",
@@ -640,7 +1424,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "df27edc2acd6bfe2",
@@ -654,7 +1438,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "83a7ce425a9fc6ee",
@@ -668,7 +1452,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "43777ff74386a91d",
@@ -682,7 +1466,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "36c4440e9c18f641",
@@ -696,7 +1480,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8e90fcd1482e221e",
@@ -710,7 +1494,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d38f20874482198a",
@@ -724,7 +1508,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a980e5683906056e",
@@ -738,7 +1522,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3c077fea0a504727",
@@ -752,7 +1536,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6ee05a79a166e2e3",
@@ -766,7 +1550,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f49af9becd8a2432",
@@ -780,7 +1564,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8891c57486c3793d",
@@ -794,7 +1578,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6da45c5d8885eddb",
@@ -808,7 +1592,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4c8c23553f05c1f8",
@@ -822,7 +1606,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "884f19a47c792321",
@@ -836,7 +1620,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d136ec857e093d34",
@@ -850,7 +1634,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5ef5ea4c30cf8ba0",
@@ -864,7 +1648,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "816ba5a10504b9a1",
@@ -878,7 +1662,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c1000d9e913f7f14",
@@ -892,7 +1676,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e0256b30898cf26c",
@@ -906,7 +1690,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "158e92636b67315a",
@@ -920,7 +1704,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "042b23baa846c044",
@@ -934,7 +1718,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d62ae05b7170efad",
@@ -948,7 +1732,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0b7322ba81215334",
@@ -962,7 +1746,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3bbb188f1b5087ab",
@@ -976,7 +1760,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "eb4126f06cfc2700",
@@ -990,7 +1774,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "307cef4c74b5a548",
@@ -1004,7 +1788,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1d705ffb6a9de5c5",
@@ -1018,7 +1802,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a98cd21506652434",
@@ -1032,7 +1816,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "af1df8b3fd866058",
@@ -1046,7 +1830,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7e58eb376562aa64",
@@ -1060,7 +1844,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f68f9b9d03b4ee41",
@@ -1074,7 +1858,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4488fc259d3c209c",
@@ -1088,7 +1872,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7d48e58a5bcd4465",
@@ -1102,7 +1886,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a8a9696cad4f55ab",
@@ -1116,7 +1900,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "01c48d5a52034baf",
@@ -1130,7 +1914,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "99fb7d9fca6ddd09",
@@ -1144,7 +1928,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6d17e3820b45b218",
@@ -1158,7 +1942,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3ab355753a9f543c",
@@ -1172,7 +1956,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b069f82e067c0cd6",
@@ -1186,7 +1970,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "12890bb20cc76bb8",
@@ -1200,7 +1984,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d2945a8d478969c7",
@@ -1214,7 +1998,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "de1630fc103d7c65",
@@ -1228,7 +2012,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "435e3463cacbb551",
@@ -1242,7 +2026,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca11e07971240cb8",
@@ -1256,7 +2040,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dd64c8685b43e319",
@@ -1270,7 +2054,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9cd521f7686c3792",
@@ -1284,7 +2068,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6d58a40387991fcf",
@@ -1298,7 +2082,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0e976e3294c88100",
@@ -1312,7 +2096,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8e43399f6cafde66",
@@ -1326,7 +2110,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1cf133054b562781",
@@ -1340,7 +2124,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c6a88b298e9c0466",
@@ -1354,7 +2138,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c0523864ac6abb4a",
@@ -1368,7 +2152,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "82e35bcd032728d6",
@@ -1382,7 +2166,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "46f3b7f08502cb02",
@@ -1396,7 +2180,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b178b0cfeaf63eca",
@@ -1410,7 +2194,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ef8dd0e1ef7aca94",
@@ -1424,7 +2208,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1f1235288394f082",
@@ -1438,7 +2222,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "926e8f83d7ef1cc5",
@@ -1452,7 +2236,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8850ccd64cb03479",
@@ -1466,7 +2250,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "20a4d28041aad115",
@@ -1480,7 +2264,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7aee3836c48a40a4",
@@ -1494,7 +2278,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9874dbb34c7de1ef",
@@ -1508,7 +2292,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d9d3ad71503c3e14",
@@ -1522,7 +2306,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0d2af9592b119447",
@@ -1536,7 +2320,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3393ad60879b7c55",
@@ -1550,7 +2334,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5da9ca55a19e155f",
@@ -1564,7 +2348,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "be308d6a25678e72",
@@ -1578,7 +2362,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e73ce182835a7d55",
@@ -1592,7 +2376,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9a7b61665b089c32",
@@ -1606,7 +2390,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "67ab215733645169",
@@ -1620,7 +2404,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3740bfa97955dd37",
@@ -1634,7 +2418,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7e40336c8a17f4f2",
@@ -1648,7 +2432,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fd46f82f1f8a8f3e",
@@ -1662,7 +2446,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a6bddfa0de85c021",
@@ -1676,7 +2460,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5973946742e7a144",
@@ -1690,7 +2474,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b7789798ee03f162",
@@ -1704,7 +2488,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5c9824d7c160176f",
@@ -1718,7 +2502,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e4200e32a6a9a61b",
@@ -1732,7 +2516,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3565397e3d033026",
@@ -1746,7 +2530,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4427e325861a3073",
@@ -1760,7 +2544,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9d8f81b55f5bb455",
@@ -1774,7 +2558,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8f17b3782342a1ea",
@@ -1788,7 +2572,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d30df5da92a7e562",
@@ -1802,7 +2586,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "082fef9d50d92515",
@@ -1816,7 +2600,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1b46646bf59e548d",
@@ -1830,7 +2614,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a504175d64191f0b",
@@ -1844,7 +2628,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6002ca18af8181a8",
@@ -1858,7 +2642,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9351e50038718772",
@@ -1872,7 +2656,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "affb39c7cf10605d",
@@ -1886,7 +2670,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f05210ec9232d76d",
@@ -1900,7 +2684,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b5c7935a5de844d8",
@@ -1914,7 +2698,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e11b00e3a8a130cf",
@@ -1928,7 +2712,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7102180ae6bc27f4",
@@ -1942,7 +2726,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f10dce49a01000f1",
@@ -1956,7 +2740,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "062305589d0ce880",
@@ -1970,7 +2754,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "86515c99f8aa1786",
@@ -1984,7 +2768,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fdac83123adc8fab",
@@ -1998,7 +2782,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ac0595b538594da6",
@@ -2012,7 +2796,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "597d6243a4888113",
@@ -2026,7 +2810,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9534047d2fe26a8c",
@@ -2040,7 +2824,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "233545a0c35b8c96",
@@ -2054,7 +2838,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-06",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "688aca4b1f1e600c",
@@ -31580,1434 +32364,6 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-11-22",
-   "is_new": false
-  },
-  {
-   "id": "d29d492806459f0e",
-   "title": "धो गाउँ : इतिहास, संस्कृति र व्यापारको साक्षी",
-   "url": "https://www.onlinekhabar.com/2026/11/2062730/dho-village-witness-to-history-culture-and-trade",
-   "summary": "भौगोलिक विकटताका कारण लामो समय राज्यका सेवा, सुविधा र पूर्वाधारबाट वञ्चित यस गाउँमा अहिले विकासका नयाँ सम्भावना देखिन थालेका छन्, स्थानीय समाजसेवी ग्याल्पो भोटे भन्छन् ।",
-   "published": "2026-11-21T16:16:22+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "b5df41ff6394d098",
-   "title": "दानाको मूल्यवृद्धिले संकटमा किसान, किन बढिरहेछ मूल्य ?",
-   "url": "https://www.onlinekhabar.com/2026/11/2062151/farmers-in-crisis-due-to-rising-grain-prices-why-are-prices-increasing",
-   "summary": "यो समस्या कुखुराको खोर र ह्याचरी उद्योगसम्म पनि उस्तै छ । अन्डा, मासु र चल्ला उत्पादन गर्ने किसान तथा उद्योगीहरू यतिबेला दानाको भाउ बढेकै कारण उत्पादन लागत धानिनसक्नु भएको गुनासो गरिरहेका छन् ।",
-   "published": "2026-11-21T16:14:50+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "e9af913a7479a266",
-   "title": "‘भारतले बालेन शाहलाई चासोपूर्वक हेरेको छ, नेपाल नीतिमा पुनरावलोकन गर्नुपर्छ’",
-   "url": "https://www.onlinekhabar.com/2026/11/2062664/india-is-watching-balen-shah-with-interest-nepal-policy-should-be-reviewed",
-   "summary": "चीन र नेपालको आर्थिक साझेदारी मात्र भारतको चिन्ताको विषय होइन। विशेषगरी नेपालमा चीनको रणनीतिक उपस्थिति र उसले सञ्चालन गरिरहेका ठूला पूर्वाधार परियोजनाहरू भारतका लागि चासोका विषय बनेका छन्।",
-   "published": "2026-11-21T16:11:53+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "d25f024229430ab6",
-   "title": "निर्माण कम्पनीले तीन करोड भुक्तानी पाएन, रङ्गशालामा ताला लगाउने चेतावनी",
-   "url": "https://www.onlinekhabar.com/2026/11/2062434/construction-company-fails-to-receive-rs-30-million-payment-warns-of-stadium-lock-down",
-   "summary": "प्रतियोगिताका खेल सुरु हुन दुई दिन बाँकी हुँदा रङ्गशालामा ताला लगाउने निर्माण व्यवसायीको अडानले प्रतियोगिताप्रति नै अन्यौलता बढाएको छ ।",
-   "published": "2026-11-21T16:05:16+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4197b592bc839565",
-   "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-   "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-   "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-   "published": "2026-11-21T16:00:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "0c600d01d4144554",
-   "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-   "url": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-   "summary": "You probably know John Roberts best as the voice of Linda Belcher on Bob's Burgers. The show just wrapped up its 16th season and shows no signs of slowing down anytime soon. The show remains a reliable source of laughs, top-notch puns, and frankly wholesome fun. Comedy is just part of Roberts' life, however. In […]",
-   "published": "2026-11-21T16:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6142b6a04bfb634c",
-   "title": "Amazon’s first digital photo frame is up to 50 percent off for Black Friday",
-   "url": "https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale",
-   "summary": "Amazon only announced its first digital photo frame less than a month ago, but it’s already getting a sizable discount for Black Friday. You can currently grab the Alexa Photo Frame at Amazon and Best Buy starting at $114 ($115 off), making it a great holiday gift for anyone who loves displaying family photos. If […]",
-   "published": "2026-11-21T16:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4f81612644d4fb14",
-   "title": "तमोर मेवा जलविद्युत् आयोजनाको भौतिक प्रगति ३५ प्रतिशत",
-   "url": "https://www.ratopati.com/story/606793/physical-progress-of-tamor-mewa-hydropower-project-is-35-percent",
-   "summary": "ताप्लेजुङ । ताप्लेजुङमा निर्माणाधीन १२८ मेगावाट क्षमताको तामोर मेवा जलविद्युत् आयोजनाको निर्माण कार्यले गति लिएको छ । आयोजनाको हालसम्म ३५ प्रतिशत भौतिक प्रगति भएको छ । स्पार्क हाइड्रोइलेक्ट्रिक कम्पनी लिमिटेडले निर्माण गरिरहेको आयोजनाको हेडवर्क्स र सेटलिङ",
-   "published": "2026-11-21T15:31:50+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "aaeeb6924af56564",
-   "title": "एनपीएलमा १७ विकेट लिएका चितवनका ढकालले जिते कार, जनकपुरका राहुल इमर्जिङ प्लेयर",
-   "url": "https://bizmandu.com/content/20261121210530.html",
-   "summary": "काठमाडौं। नेपाल प्रिमियर लिग (एनपीएल) को तेस्रो सिजनमा सर्वोत्कृष्ट बलर बनेका चितवन राइनोजका रिजन ढकालले कार जितेका छन्। ढकालले ओमोडाको जेको जे-फाइभ प्रो कार पाएका छन्। ढकालले ८ इनिङमा १७ विकेट लिएका थिए। चितवनलाई दोस्रो प्लेअफसम्म पुर्‍याउन ढकालले महत्वपूर्ण भूमिका खेलेका थिए। कार जितेसँगै उनी भावुक बनेका थिए। ढकाल उत्कृष्ट बलर बन्दै बजाजको मोटरसाइकल पनि […] The post एनपीएलमा १७ विकेट लिएका चितवन",
-   "published": "2026-11-21T15:20:30+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "29336f34ddc8b58e",
-   "title": "Alaska, your next governor is a Wikipedia nerd",
-   "url": "https://techcrunch.com/2026/11/21/alaska-your-next-governor-is-a-wikipedia-nerd/",
-   "summary": "Jonathan Kreiss-Tomkins, Alaska's governor-elect, has made more than 13,000 WIkipedia edits.",
-   "published": "2026-11-21T15:18:29+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "ebf7f13f5d229a49",
-   "title": "रिजन ढकालले जिते दुई अवार्डसँगै कार, अरुले के-के अवार्ड पाए?",
-   "url": "https://www.setopati.com/sports/npl/403089",
-   "summary": "सिद्धार्थ बैंक नेपाल प्रिमियर लिग (एनपिएल) को तेस्रो संस्करणमा चितवन राइनोजका देब्रे हाते तीव्र गतिका बलर रिजन ढकालले दुई अवार्ड जित्दै ओमोडाको कार उपहार पाएका छन्।",
-   "published": "2026-11-21T15:16:00+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "0930b8b9abed3a35",
-   "title": "प्रधानमन्त्री शाहको घोषणा, ‘एनपीएलका आठ वटै टिमलाई सरकारले रंगशाला निर्माण गर्ने’",
-   "url": "https://bizmandu.com/content/20261121204538.html",
-   "summary": "काठमाडौं। प्रधानमन्त्री बालेन्द्र शाहले नेपाल प्रिमियर लिग (एनपीएल) मा आवद्ध आठवटै टोलीलाई सरकारले रंगशाला निर्माण गर्ने घोषणा गरेका छन्। आगामी तीन महिनाभित्र सबै रंगशालाको निर्माण प्रक्रिया अघि बढाउने घोषणा पनि शाहले गरेका छन्। एनपीएल विजेता सुदूरपश्चिम रोयल्सलाई बधाई दिँदै प्रधानमन्त्री शाहले छैटौँ संस्करणदेखि होम एन्ड अवे प्रणालीमा प्रतियोगिता सञ्चालन गर्ने पनि जनाएका छन्। शाहको घोषणा […] The p",
-   "published": "2026-11-21T15:00:38+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "ea39d9a866551137",
-   "title": "Can Anthropic afford to put safety first?",
-   "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-   "summary": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers are gigantic, but not really that important for this conversation, except to […]",
-   "published": "2026-11-21T15:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "5fa79283e7ad5c29",
-   "title": "Our go-to earbuds for taking calls have fallen to their lowest price to date",
-   "url": "https://www.theverge.com/gadgets/1039160/anker-soundcore-liberty-5-pro-black-friday-2026-deal-sale",
-   "summary": "If you’re looking for a new pair of earbuds, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, and Walmart right now. That’s the lowest price we’ve seen for Anker’s excellent wireless earbuds, which normally retail for $169.99 and come in four colors (black, white, blue, and pink) all of […]",
-   "published": "2026-11-21T14:55:28+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "b124f4c9a71e1f2e",
-   "title": "सुदूरपश्चिमलाई च्याम्पियन बनाउँदै मन्सीले बनाए कीर्तिमानै कीर्तिमान",
-   "url": "https://www.setopati.com/sports/npl/403088",
-   "summary": "जर्ज मन्सीको विस्फोटक शतकप्रेरित सुदूरपश्चिम रोयल्सले सिद्धार्थ बैंक नेपाल प्रिमियर लिग (एनपिएल) को तेस्रो संस्करणको उपाधि जित्दा थुप्रै कीर्तिमानसमेत बनाएको छ।",
-   "published": "2026-11-21T14:44:41+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "8145a0e2edcd469c",
-   "title": "लगातार दुई फाइनलको हार भुलाउँदै सुदूरपश्चिम पहिलोपटक च्याम्पियन, मन्सीको कीर्तिमानी शतक",
-   "url": "https://www.setopati.com/sports/npl/403087",
-   "summary": "जर्ज मन्सीको विस्फोटक शतकप्रेरित सुदूरपश्चिम रोयल्सले सिद्धार्थ बैंक नेपाल प्रिमियर लिग (एनपिएल) को तेस्रो संस्करणको उपाधि जितेको छ।",
-   "published": "2026-11-21T14:25:00+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "91fb6b8c3e34e7a7",
-   "title": "सुदूरपश्चिम रोयल्सलाई जिताउने क्रममा जर्ज मुन्सेले बनाए यी तीन कीर्तिमान",
-   "url": "https://bizmandu.com/content/20261121200335.html",
-   "summary": "काठमाडौं। सुदूरपश्चिम रोयल्स तीन पटक फाइनल खेलेर पहिलो पटक च्याम्पियन बनेको छ। सुदूरपश्चिमलाई च्याम्पियन बनाउने क्रममा जर्ज मुन्सेले शतकीय इनिङ खेले। यसक्रममा मुन्सेले तीनवटा ठूला कीर्तिमान बनाएका छन्। सबैभन्दा ठूलो कीर्तिमान उनको व्यक्तिगत स्कोरमा रह्यो। उनले एनपीएलकै इतिहासमा सबैभन्दा ठूलो व्यक्तिगत स्कोर बनाए। यसक्रममा उनले चितवनका कमिल मिश्राको केहीदिन अघिको कीर्तिमान तोडे। कमिलले काठमाडौं गोर",
-   "published": "2026-11-21T14:18:35+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "bc836295458c047f",
-   "title": "दुई पटक हार, तेस्रोमा उपाधि: मुन्सेको कीर्तिमानी शतकमा सुदूरपश्चिम बन्यो एनपीएल च्याम्पियन",
-   "url": "https://bizmandu.com/content/20261121200315.html",
-   "summary": "काठमाडौं। सुदूरपश्चिम रोयल्सले नेपाल प्रिमियर लिग (एनपीएल) को उपाधि जितेको छ। आज सम्पन्न फाइनल खेलमा लुम्बिनी लायन्सलाई हराएर सुदूरपश्चिमले उपाधि जितेको हो। कीर्तिपुरस्थित त्रिवि क्रिकेट मैदानमा शनिबार सम्पन्न फाइनल खेलमा टस हारेर ब्याटिङमा उत्रिएको लुम्बिनीले निर्धारित २० ओभरमा ६ विकेट गुमाउँदै १५५ रन बनाएको थियो। जवाफी ब्याटिङमा उत्रिएको सुदूरपश्चिमले बिना कुनै विकेटको क्षतिमा लक्ष्य भेट्टायो। [",
-   "published": "2026-11-21T14:18:15+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "91d550cd9fc9c525",
-   "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-   "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-   "summary": "Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahjong, shogi, sudoku, solitaire, xiangqi, and a Scrabble alternative called word. They're all part of Chess's new Classic Games platform, which is launching […]",
-   "published": "2026-11-21T14:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "eb946850fdd965d7",
-   "title": "पहिलो पटक एनपीएल च्याम्पियन बन्न सुदूरपश्चिमले पायो १ सय ५६ रनको लक्ष्य",
-   "url": "https://bizmandu.com/content/20261121184629.html",
-   "summary": "काठमाडौं। लुम्बिनी लायन्सले सुदूरपश्चिम रोयल्ससामू १५६ रनको लक्ष्य प्रस्तुत गरेको छ। नेपाल प्रिमियर लिग (एनपीएल)को फाइनलमा टस हारेर ब्याटिङमा उत्रिएको लुम्बिनी लायन्सले निर्धारित २० ओभरमा ६ विकेट गुमाएर १५५ रन बनायो कीर्तिपुरस्थित टीयू क्रिकेट मैदानमा लुम्बिनीका लागि सबैभन्दा ठूलो योगदान दीलिप नाथले गरे। उनले ३१ बलमा अविजित ३९ रन बनाए। त्यस्तै, कप्तान रोहितकुमार पौडेलले ३० […] The post पहिलो पटक ए",
-   "published": "2026-11-21T13:01:29+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "91cea6b0ed81055e",
-   "title": "The Xiaomi 18 Pro proves two screens aren’t better than one",
-   "url": "https://www.theverge.com/tech/1038562/xiaomi-18-pro-max-review",
-   "summary": "Xiaomi introduced a second screen to its flagship phones with last year's 17 Pros, but didn't release them outside China. That means the new 18 Pro and Pro Max are the first chance I've had to find out if a screen on the back of a phone is any more useful now than it was […]",
-   "published": "2026-11-21T13:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "8f2867cb1b919c0c",
-   "title": "The game of the year is finally here",
-   "url": "https://www.theverge.com/tech/1039433/gta-vi-alfred-6-clockwisetv-installer",
-   "summary": "Hi, friends! Welcome to Installer No. 153, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, thank you for tearing yourself away from GTA to be here, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about nuclear radiation […]",
-   "published": "2026-11-21T13:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "d725abe102584ab3",
-   "title": "“Race realism” isn’t realistic—and it isn’t good science",
-   "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-   "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-   "published": "2026-11-21T12:01:13+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "62be6c343f955349",
-   "title": "Harbinger is building the unsexy EVs that keep the economy moving",
-   "url": "https://www.theverge.com/transportation/1038448/harbinger-ev-startup-240m-series-d-fedex-army-trucks",
-   "summary": "While legacy automakers tap the brakes on electric vehicles, one startup is hitting the accelerator. Earlier this month, electric truck maker Harbinger raised $240 million in a Series D round, capping a banner stretch that includes a $300 million order from FedEx and a new defense contract with the US military. Harbinger is stacking up […]",
-   "published": "2026-11-21T12:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "ead4a426d3e09e46",
-   "title": "परराष्ट्रमन्त्री खनाल र जापानी उपविदेशमन्त्री फुजीबीच द्विपक्षीय सहकार्य सुदृढ बनाउनेबारे छलफल",
-   "url": "https://bizmandu.com/content/20261121173656.html",
-   "summary": "काठमाडौं। परराष्ट्रमन्त्री शिशिर खनाल र जापानका विदेश मामिलासम्बन्धी संसदीय उपमन्त्री काजुहिरो फुजीबीच शिष्टाचार भेटवार्ता भएको छ। परराष्ट्र मन्त्रालयमा भएको भेटमा नेपाल-जापान द्विपक्षीय सम्बन्ध र सहकार्यलाई थप सुदृढ बनाउने विषयमा छलफल भएको छ। भेटका क्रममा परराष्ट्रमन्त्री खनालले नेपाल भ्रमणमा रहेका जापानी उपमन्त्री फुजीलाई स्वागत गरेका थिए। उनले हालै रसुवा-भोटेकोशी क्षेत्रमा आएको बाढीपछि जापानले ",
-   "published": "2026-11-21T11:51:56+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6c9bba8d4f8dc3fc",
-   "title": "सुदूरपश्चिम रोयल्सले टस जितेर लुम्बिनीलाई दियो ब्याटिङको निम्ता, यस्तो छ प्लेइङ ११",
-   "url": "https://bizmandu.com/content/20261121164027.html",
-   "summary": "काठमाडौं। लुम्बिनी लायन्सले सुदूरपश्चिम रोयल्सविरुद्ध पहिला ब्याटिङ गर्ने भएको छ। नेपाल प्रिमियर लिग (एनपीएल)को फाइनल खेलमा सुदूरपश्चिमका कप्तान दीपेन्द्रसिंह ऐरीले टस जितेर लुम्बिनीलाई ब्याटिङको निम्ता दिएका हुन्। फाइनल खेलमा सुदूरपश्चिमले एक परिवर्तन गर्दा लुम्बिनीले कुनै परिवर्तन गरेको छैन। सुदूरपश्चिमले अलराउण्डर फाबियन एलेनको स्थानमा सैफ जैबलाई स्थान दिएको छ। लुम्बिनी लगातार दोस्रो उपाधिका ला",
-   "published": "2026-11-21T10:55:27+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "576571d85ea56f54",
-   "title": "आधा अर्ब लगानीमा पोखरामा बन्दै अत्याधुनिक क्लब, कमर्सियल कम्प्लेक्स पनि सँगै",
-   "url": "https://bizmandu.com/content/20261121154658.html",
-   "summary": "काठमाडौं। पोखरामा आधा अर्ब लगानीमा अत्याधुनिक क्लबसहित कमर्सियल कम्प्लेक्स बन्ने भएको छ। पर्यटकीय नगरी पोखरामा आउने स्वदेशी तथा विदेशी पर्यटकलाई लक्षित गर्दै प्रिमियम क्लब भोल्क्यानोको निर्माण सुरु भएको छ। पोखराका व्यवसायी विशाल तुलाचन, काठमाडौंका विशाल थापा र विशाल श्रेष्ठले शनिबार भूमि पूजा गरेर निर्माण सुरु गरेका हुन्। विशाल अर्बन भेन्चर्स कम्पनीले निर्माण गर्न लागेको क्लबसहितको […] The post आध",
-   "published": "2026-11-21T10:01:58+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "c4c0bde285fe7c3d",
-   "title": "एनपीएल फाइनलअघि चोभारबाट यस्तो देखियो टीयू क्रिकेट मैदान, पृष्ठभूमिमा हिमशृङ्खला",
-   "url": "https://bizmandu.com/content/20261121154603.html",
-   "summary": "काठमाडौं। नेपाल प्रिमियर लिग (एनपीएल)को फाइनल खेलअघि चोभारबाट कीर्तिपुरस्थित त्रिवि क्रिकेट मैदानको मनोरम दृश्य देखिएको छ। मैदानको पृष्ठभूमिमा देखिएको हिमशृङ्खलाले दृश्यलाई थप आकर्षक बनाएको छ। एनपीएलको उपाधिका लागि आज सुदूरपश्चिम रोयल्स र लुम्बिनी लायन्स आमनेसामने हुँदैछन्। कीर्तिपुरस्थित त्रिवि क्रिकेट मैदानमा साँझ ५ बजे फाइनल खेल सुरु हुनेछ। दुवै टोली उपाधि जित्ने लक्ष्यसहित मैदानमा उत्रनेछन्। T",
-   "published": "2026-11-21T10:01:03+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "916c57318dad2fd7",
-   "title": "फाइनलको टिकट खुल्नुअघि नै ‘सोल्ड आउट’ ! आक्रोशित दर्शक कीर्तिपुरमा गरे क्यानविरुद्ध नाराबाजी",
-   "url": "https://clickmandu.com/2026/11/506665.html",
-   "summary": "काठमाडौं । नेपाल प्रिमियर लिग (एनपीएल) को फाइनल खेल हेर्न टिकट किन्न खोजेका दर्शकले टिकट पाउनु त परै जाओस्, बिक्री सुरु हुनुअघि नै सबै टिकट सकिएको सूचना देखेपछि कीर्तिपुरमा विरोध प्रदर्शन गरेका छन्। टिकट वितरणमा अपारदर्शिता र सम्भावित कालोबजारी भएको भन्दै आक्रोशित दर्शकहरू नेपाल क्रिकेट संघ (क्यान) विरुद्ध सडकमा उत्रिएका हुन्। शुक्रबार दिउँसो १ बजेबाट […]",
-   "published": "2026-11-21T09:57:49+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "469a7b44c10a4001",
-   "title": "मधेश प्रदेशको मुख्यमन्त्रीमा सरोजकुमार यादव नियुक्त, विश्वासको मत जुटाउन चुनौती",
-   "url": "https://bizmandu.com/content/20261121153452.html",
-   "summary": "धनुषा। मधेश प्रदेशको मुख्यमन्त्रीमा जनता समाजवादी पार्टी (जसपा) नेपालका संसदीय दलका नेता सरोजकुमार यादव नियुक्त भएका छन्। प्रदेश प्रमुख डा. सुरेन्द्रलाभ कर्णलेले संविधानको धारा १६८ को उपधारा (३) बमोजिम यादवलाई मुख्यमन्त्री नियुक्त गरेका हुन्। प्रदेश प्रमुखको कार्यालयले संविधानको धारा १६८ को उपधारा (२) बमोजिम दुई वा दुईभन्दा बढी दलको समर्थनमा बहुमत जुटाउन सक्ने प्रदेशसभा सदस्यलाई […] The post मधेश ",
-   "published": "2026-11-21T09:49:52+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "351b520cf88b1de6",
-   "title": "तीन युवाले नारायणगढमा संचालनमा ल्याए ‘ट्राभल मित्र’ होलिडेज, आउटबाउन्ड टुरिजममा केन्द्रित",
-   "url": "https://bizmandu.com/content/20261121150556.html",
-   "summary": "​चितवन। एसिया, युरोप, अमेरिकालगायत विश्वका विभिन्न देशहरूमा जाने यात्रुहरूलाई सहज, भरपर्दो र गुणस्तरीय सेवा प्रदान गर्ने उद्देश्यले चितवनको नारायणगढ स्थित लायन्सचोकमा ‘ट्राभल मित्र’ होलिडेज संचालनमा आएको छ। तीन युवाको समूहले चितवनका कर्पोरेटदेखि स्थानीय स्तरको बजारलाई हेरेर आउटबाउन्ड टुरिज्जम लक्षित ट्राभल एजेन्सी स्थापना गरेका हुन्। एजुकेशन कन्सल्टेन्सी, प्लास्टिकका सामान उत्पादन गर्ने फाइबर कम्प",
-   "published": "2026-11-21T09:20:56+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "b41868be89e3edc8",
-   "title": "नागरिक एपमा महिना दिनभन्दा अघिदेखि लगइन समस्या, सरकारलाई छैन चासो",
-   "url": "https://insurancekhabar.com/login-problem-on-the-citizen-app-for-more-than-a-month-now-government-shows-no-interest/",
-   "summary": "काठमाडौं । सरकारले ‘डिजिटल नेपाल’ को नारा अघि सारिरहँदा सरकारी सेवा प्रवाहको मुख्य डिजिटल प्लेटफर्म मानिने ‘नागरिक एप’ विगत एक महिनाभन्दा बढी समयदेखि प्राविधिक समस्याका कारण अवरुद्ध बनेको छ । एपमा देखिएको प्राविधिक गडबडीका कारण स्वदेश तथा विदेशमा रहेका लाखौं सेवाग्राहीहरू अत्यावश्यक सरकारी सेवाबाट वञ्चित हुनुपरेको छ । पछिल्लो समय एप स्वतः लगआउट हुने र पुनः […]",
-   "published": "2026-11-21T09:19:44+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "662bcb3690125e06",
-   "title": "औपचारिक स्वागत र वक्तव्यभन्दा परिणाम खोज्न कांग्रेसको आग्रह, सरकारको तयारीमाथि प्रश्न",
-   "url": "https://bizmandu.com/content/20261121145913.html",
-   "summary": "काठमाडौं। प्रधानमन्त्री बालेन्द्र शाहको भारत भ्रमणअघि सरकारले प्रमुख प्रतिपक्षीसँगै राजनीतिक दल र विषयविज्ञसँग परामर्श नगरेको भन्दै कांग्रेसले असन्तुष्टि जनाएको छ। प्रधानमन्त्री शाह आइतबार भारत भ्रमणमा जाँदैछन्। भ्रमणलाई राष्ट्रिय हितका विषयमा साझा धारणा निर्माण गर्ने अवसरका रूपमा उपयोग गर्नुपर्ने कांग्रेसको भनाइ छ। वरिष्ठ उपसभापति विश्वप्रकाश शर्माद्वारा जारी विज्ञप्तिमा महत्वपूर्ण भ्रमणअघि राष्ट",
-   "published": "2026-11-21T09:14:13+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "0530609b336d63b6",
-   "title": "इसेवाबाट ‘एआई बट’ प्रयोग गरेर १००० रुपैयाँमा किनेको एनपीएलको टिकट एउटाकै ७५०० सम्म ‘ब्ल्याक’मा बिक्री !",
-   "url": "https://arthasarokar.com/2026/11/an-npl-ticket-bought-for-1000-rupees-using-the-ai-bot-from-esewa-is-sold-for-up-to-7500-rupees-in-black.html",
-   "summary": "काठमाडौँ । इसेवाबाट ‘एआई बट’ प्रयोग गरेर १००० रुपैयाँमा किनेको एनपीएलको टिकट प्रति टिकट ७५०० रुपैयाँसम्म बिक्री भईरहेको पाइएको छ । एआई बट प्रयोग गरेर किनिएका सो टिकटहरु सामाजिक संजालमार्फत बिक्री भईरहेको पाइएको छ । इसेवाको प्राविधिक कमजोरीको फाइदा उठाउँदै इसेवामा बट प्रयोग गरेर टिकट खरिद गरिएको थियो । सो टिकटहरु नै अहिले ब्ल्याकमा बिक्री Continue reading \"इसेवाबाट ‘एआई बट’ प्रयोग गरेर १००० रुपैयाँ",
-   "published": "2026-11-21T05:55:22+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "7711d11220ea41d1",
-   "title": "सामाजिक सुरक्षा कोषमा योगदानकर्ता सङ्ख्या ३० लाख ४७ हजार नाघ्यो",
-   "url": "https://insurancekhabar.com/the-number-of-contributors-to-the-social-security-fund-exceeded-3047000/",
-   "summary": "काठमाडौं । औपचारिक, अनौपचारिक, स्वरोजगार तथा वैदेशिक रोजगारीमा रहेका श्रमिकहरूलाई समेट्दै सामाजिक सुरक्षा कोषको दायरा विस्तार भएको छ। नेपाल राष्ट्र बैंकको ‘आर्थिक वर्ष २०८२/८३ को वार्षिक प्रतिवेदन’ अनुसार २०८३ असार मसान्तसम्म कोषमा आबद्ध कुल योगदानकर्ताको सङ्ख्या ३० लाख ४७ हजार ४५० पुगेको छ। जसमा वैदेशिक रोजगारीमा रहेका २३ लाख २८ हजार ९३७, औपचारिक क्षेत्रका ७ […]",
-   "published": "2026-11-21T05:26:01+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "394d32c1a1ef495e",
-   "title": "नेपालमा औसत दाबी भुक्तानी अनुपात ३२ प्रतिशत, तीन महिनामा २३ अर्ब दाबी भुक्तानी",
-   "url": "https://insurancekhabar.com/the-average-claim-payment-ratio-in-nepal-is-32-percent-with-23-billion-claim-payments-in-three-months/",
-   "summary": "काठमाडौं । चालु आर्थिक वर्ष २०८३/८४ को पहिलो तीन महिना (असोज मसान्तसम्म) मा नेपालको समग्र बीमा उद्योगको कुल बीमाशुल्क संकलनको तुलनामा दाबी भुक्तानी अनुपात करिब ३२ प्रतिशत रहेको छ । नेपाल बीमा प्राधिकरणले मंगलबार जारी गरेको अद्यावधिक तथ्याङ्कअनुसार, यस अवधिमा बीमा कम्पनीहरूले २३ अर्ब रुपैयाँ बराबरको दाबी भुक्तानी गरेका छन् । चालु आर्थिक वर्षको तीन […]",
-   "published": "2026-11-21T05:17:45+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "8c45909571b6df62",
-   "title": "वैदेशिक रोजगार बोर्डद्वारा श्रमिक सन्तति छात्रवृत्ति आवेदन आह्वान, फागुन मसान्तसम्म म्याद",
-   "url": "https://insurancekhabar.com/foreign-employment-board-invites-applications-for-worker-offspring-scholarships-deadline-until-the-end-of-phagun/",
-   "summary": "काठमाडौं । श्रम स्वीकृति लिई वैदेशिक रोजगारीका क्रममा मृत्यु, अंगभंग वा बिरामी भई कल्याणकारी कोषबाट शतप्रतिशत आर्थिक सहायता प्राप्त गरेका श्रमिकका सन्ततिका लागि वैदेशिक रोजगार बोर्डको सचिवालयले छात्रवृत्ति आवेदन आह्वान गरेको छ। बोर्डको सचिवालयले चालु आर्थिक वर्ष २०८३।०८४ को स्वीकृत वार्षिक योजना, कार्यक्रम तथा बजेट अनुसार शुक्रबार सूचना प्रकाशित गरी निवेदन माग गरेको हो। नेपालका जुनसुकै […]",
-   "published": "2026-11-21T04:24:38+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "a14aaf99756a8778",
-   "title": "नेपाल फुटबल लिग खेल्न २० वटा प्रस्ताव, पुराना सातसँगै नयाँ तीन टोली थपिने",
-   "url": "https://bizmandu.com/content/20261121100914.html",
-   "summary": "काठमाडौं। नेपाल फुटबल लिग (एनएफएल) मा तीन नयाँ टोली थप्न आह्वान गरिएको बोलपत्रमा २० वटा प्रस्ताव परेको आयोजकले जनाएको छ। त्यसमध्ये छनौट हुने तीन टिमले मात्रै लिग खेल्न पाउनेछन्। नेपाल सुपर लिग (एनएसएल) खेल्ने क्लबहरु मिलेर अघिल्लो महिनामात्रै आफ्नै लिग (एनएफएल) खेल्ने घोषणा गरेका थिए। ललितपुर सिटी एफसीका अध्यक्ष कल्याण गुरुङको अध्यक्ष बनाएर नयाँ लिगको […] The post नेपाल फुटबल लिग खेल्न २० वटा प्रस",
-   "published": "2026-11-21T04:24:14+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "76c3bda76b61a060",
-   "title": "चिराइतोको उत्पादन बढ्यो, मूल्य घट्यो, भोजपुरका किसान बजार नपाउँदा चिन्तित",
-   "url": "https://bizmandu.com/content/20261121100816.html",
-   "summary": "भोजपुर। चिराइतोको मूल्य घटेपछि भोजपुरमा किसान तथा व्यवसायी चिन्तित छन्। पोहोरका तुलनामा यस वर्ष चिराइतोको मूल्यमा गिरावट आएपछि चिन्ता बढेको हो। टेम्केमैयुङ-१ तिम्माका स्थानीय किसान तथा व्यवसायी उपेन्द्र राउतका अनुसार अहिले चिराइतो प्रति मन (४० केजी) २० हजार रुपैयाँका दरले कारोबार भइरहेको छ। पोहोर प्रति मन २५ हजारदेखि ३० हजार रुपैयाँसम्ममा बिक्री भएको थियो। गत […] The post चिराइतोको उत्पादन बढ्यो, ",
-   "published": "2026-11-21T04:23:16+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "7f4c1e96dedbddb4",
-   "title": "चिराइतोको मूल्य घटेपछि किसान चिन्तित",
-   "url": "https://www.ratopati.com/story/606640/farmers-worried-after-fall-in-chiraito-prices",
-   "summary": "भोजपुर । भोजपुरमा चिराइतोको मूल्य घटेपछि किसान तथा व्यवसायी चिन्तित बनेका छन् । गत वर्षको तुलनामा यस वर्ष चिराइतोको मूल्यमा गिरावट आएपछि किसान चिन्तामा परेका हुन् । टेम्केमैयुङ गाउँपालिका–१ तिम्माका स्थानीय किसान तथा व्यवसायी उपेन्द्र राउतका",
-   "published": "2026-11-21T04:20:38+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "e7d82776fc6fc04b",
-   "title": "इलाममा आजदेखि सूर्योदय चिया महोत्सव, १० हजार पर्यटक भित्र्याउने लक्ष्य",
-   "url": "https://clickmandu.com/2026/11/506631.html",
-   "summary": "इलाम । चियाबारीको हरियाली, पदयात्रा, स्थानीय परिकार र चियाको स्वादसँगै इलामको कन्याममा पर्यटनको नयाँ आकर्षण थपिने भएको छ। चियालाई उत्पादन र व्यापारमा मात्र सीमित नराखी पर्यटकीय गतिविधिसँग जोड्ने उद्देश्यले आजदेखि कन्याममा दुईदिने ‘प्रथम सूर्योदय चिया महोत्सव–२०८३’ सुरु हुँदैछ। आयोजकले महोत्सव अवधिमा आन्तरिक तथा बाह्य गरी १० हजारभन्दा बढी पर्यटक भित्र्याउने लक्ष्य राखेका छन्। सूर्योदय नगरपालिका, […",
-   "published": "2026-11-21T04:20:05+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "dd32024cf7321e9a",
-   "title": "Startup sues Apple in India over tap-to-share contacts feature",
-   "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
-   "summary": "A U.S. startup is seeking $162 million in damages and an injunction to impact iPhone and Apple Watch imports to India.",
-   "published": "2026-11-21T04:00:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4653805be51bdafc",
-   "title": "युरोपका २५ भन्दा बढी देशमा जेनजीको प्रदर्शन : किन सडकमा उत्रिए युवा र श्रमिक ?",
-   "url": "https://www.ratopati.com/story/606637/genji-protests-in-more-than-25-european-countries-why-did-youth-and-workers-take-to-the-streets",
-   "summary": "युरोपका २५ भन्दा बढी देशमा शुक्रबार हजारौँ युवा तथा श्रमिक सडकमा उत्रिएका छन् । अन्तर्राष्ट्रिय रूपमा समन्वय गरिएको युवा नेतृत्वको आन्दोलनअन्तर्गत उनीहरूले बढ्दो महँगी, शिक्षा क्षेत्रमा बजेट कटौती, बेरोजगारी, जलवायु संकट र युद्धका लागि बढ्दो",
-   "published": "2026-11-21T03:54:42+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "fa234aa80c92194c",
-   "title": "एनएफएलमा तीन टिमका लागि २० वटा प्रस्ताव",
-   "url": "https://www.onlinekhabar.com/2026/11/2062268/20-offers-for-three-nfl-teams",
-   "summary": "काठमाडौं। नेपाल फुटबल लिग (एनएफएल) मा तीन नयाँ टोली थप्न आह्वान गरिएको बोलपत्रमा २० वटा प्रस्ताव परेको छ। त्यसमध्ये छनौट हुने तीन टिमले मात्रै लिग खेल्न पाउनेछन्। एनएफएलका कमिश्नर राजु घिसिङले भने- ‘आठ सहर लक्षित गरी खोलिएको बोलपत्रमा २० वटा प्रस्ताव प्राप्त भएको छ। पेश गरिएका बिडिङ रकम, व्यावसायिक तथा वित्तीय पृष्ठभूमि, सामाजिक विश्वसनीयता र […]",
-   "published": "2026-11-21T03:52:56+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4d9e9bb069341daa",
-   "title": "Exclusive : इसेवाको सुरक्षा कमजोरी, १५ दिन अघि नै लिक भएको थियो ‘२७ लाइन्स कोड’, ९४५ वटा ‘बट’ कारोबार, बुकिङ्ग खुल्नु अघि नै टिकट खरिद !",
-   "url": "https://arthasarokar.com/2026/11/exclusive-isevas-security-vulnerability-27-lines-code-leaked-15-days-ago-945-bot-transactions-ticket-purchase-even-before-booking-opens.html",
-   "summary": "काठमाडौँ । इसेवाको सुरक्षा कमजोरीको फाइदा उठाउँदै विभिन्न व्यक्तिहरुले बट प्रयोग गरेर बुकिङ्ग खुल्नु अघि नै टिकट किनेको पाइएको छ । इसेवाका प्राविधिक कर्मचारीले ९४५ वटा बट कारोबार भएको पुष्टी गरेका छन् । इसेवाका ती कर्मचारीका अनुसार एक नम्बरबाट ७ वटासम्म टिकट काटिएको छ भने यस्ता बट कारोबारको संख्या ९४५ भेटिएको छ । ती सबै Continue reading \"Exclusive : इसेवाको सुरक्षा कमजोरी, १५ दिन अघि नै लिक भएको थ",
-   "published": "2026-11-21T03:43:17+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4c6a0d5a2687432d",
-   "title": "रुपन्देही र दोलखाबिच व्यावसायिक साझेदारीबारे छलफल",
-   "url": "https://www.ratopati.com/story/606635/discussion-on-business-partnership-between-rupandehi-and-dolakha",
-   "summary": "बुटवल । रुपन्देही र दोलखाबिच औद्योगिक तथा व्यावसायिक साझेदारी विस्तार गर्ने सम्भावनाबारे छलफल भएको छ । बुटवल उद्योग वाणिज्य सङ्घ र दोलखा उद्योग वाणिज्य सङ्घबिच भएको छलफलमा संस्थागत विकास, व्यवसायीका समस्या, औद्योगिक विकास र अनुभव आदानप्रदानका",
-   "published": "2026-11-21T03:39:27+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "b125a0db664602a3",
-   "title": "तलब, शिक्षा र सामाजिक सुरक्षाको माग चर्कियो, युरोपका सहरमा श्रमिक विद्यार्थीको प्रदर्शन",
-   "url": "https://bizmandu.com/content/20261121092121.html",
-   "summary": "रोम। तलब वृद्धि, महँगी नियन्त्रण र सार्वजनिक सेवामा लगानीको माग गर्दै शुक्रबार युरोपका विभिन्न देशमा श्रमिक तथा विद्यार्थी सडकमा उत्रिएका छन्। देशव्यापी हडतालले इटालीमा विद्यालय, सार्वजनिक यातायात र स्वास्थ्य सेवासमेत प्रभावित भएका छन्। इटालीमा ठूलो श्रमिक संगठन जनरल इटालियन कन्फेडरेसन अफ लेबर (सीजीआईएल) को आह्वानमा २४ घण्टे हडताल भएको हो। हडतालका कारण मिलान, टुरिन, रोम, […] The post तलब, शिक्षा र",
-   "published": "2026-11-21T03:36:21+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "b1b579ae13ccb1ae",
-   "title": "प्रधानमन्त्रीको भारत भ्रमणमा बैंकिङ सहकार्यका अधुरा अजेन्डा",
-   "url": "https://insurancekhabar.com/unfinished-agenda-for-banking-cooperation-during-prime-ministers-visit-to-india/",
-   "summary": "काठमाडौं । प्रधानमन्त्री बालेन्द्र शाहको भारत भ्रमणमा दुई देशबीचको बैंकिङ तथा डिजिटल भुक्तानी सहकार्यलाई प्राथमिकताका साथ अघि बढाउनुपर्ने देखिएको छ। तीन वर्षअघि सम्झौता भएर पनि नेपालीले भारतमा क्यूआरमार्फत भुक्तानी गर्न नपाएको अवस्था, भारतीय बैंकमा नेपाली बैंकको रकम परिचालनको सीमितता र ठूला परियोजनामा भारतीय वित्तीय स्रोत उपयोग गर्न नसकिएको विषय नेपालका लागि महत्वपूर्ण अजेन्डा बन्न सक्छन्। […]",
-   "published": "2026-11-21T03:15:29+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "2ef71c124d70710a",
-   "title": "नेपालमा किन सफल हुँदैन साझेदारी व्यवसाय?",
-   "url": "https://www.setopati.com/opinion/403040",
-   "summary": "आखिर नेपालमा साझेदारी व्यवसाय किन सफल हुँदैनन् र तिनलाई कसरी सफल बनाउन सकिन्छ? नेपालको व्यावसायिक क्षेत्रमा एउटा रोचक प्रवृत्ति देखिन्छ। दुई वा दुईभन्दा बढी व्यक्तिहरू मिलेर व्यवसाय सुरू गर्छन्। कसैले पुँजी लगानी गर्छन्, कसैले बजारको जिम्मेवारी लिन्छन्, कसैले व्यवस्थापन गर्छन् र कसैले आफ्नो सम्बन्ध तथा अनुभव प्रयोग गर्छन्।",
-   "published": "2026-11-21T03:12:59+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "11aef68d05663301",
-   "title": "गुल्मीमा घट्दै तोरीखेती",
-   "url": "https://www.onlinekhabar.com/2026/11/2062249/mustard-cultivation-declining-in-gulmi",
-   "summary": "५ मंसिर, गुल्मी । यतिबेला गुल्मीका गाउँघरका खेतबारी तोरीका पहेँलपुर फूलले ढकमक्क छन् । असोजको अन्तिम सातादेखि कात्तिक महिनासम्म छरिएको तोरी फुलेपछि खेतबारी पहेँलै बनेका छन् । टाढाबाट हेर्दा खेतबारीमा पहेँलो फूलको गलैँचा बिछ्याएजस्तो देखिन्छ । गाउँघरको सौन्दर्य बढाउनुका साथै किसानको आम्दानीको स्रोतसमेत बनेको तोरीखेती पछिल्लो समय भने घट्दै गएको छ । बजारमा तोरीको तेलको […]",
-   "published": "2026-11-21T02:42:02+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "55f13fa792fe8636",
-   "title": "तरकारी खेतीबाट वार्षिक २५ लाख आम्दानी",
-   "url": "https://www.onlinekhabar.com/2026/11/2062245/annual-income-from-vegetable-farming-is-rs-2-5-million",
-   "summary": "५ मङ्सिर, कञ्चनपुर । कञ्चनपुरको भीमदत्त नगरपालिका–११ भुजेलाका वीरबहादुर खड्का एक दशकदेखि व्यावसायिक तरकारीखेती गर्दै आएका छन् । उनले सुरुआतमा ५०० रुपैयाँ लगानी गरेर एक कट्ठा जग्गामा तरकारीखेती गरेका थिए । उत्पादित तरकारी बिक्रीबाट १० हजार रुपैयाँ आम्दानी भएपछि उनले खेती विस्तार गर्दै लगे । तरकारीखेतीबाट राम्रो आम्दानी हुन थालेपछि खड्काले खेतीको क्षेत्रफल बढाउँदै लगे […]",
-   "published": "2026-11-21T02:32:19+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6639b6140d9deb2b",
-   "title": "३ करोड जनसंख्यालाई १५० टेलिभिजन : नेपालमा टीभी उद्योगको भविष्य",
-   "url": "https://www.onlinekhabar.com/2026/11/2062066/150-televisions-for-a-population-of-30-million-the-future-of-the-tv-industry-in-nepal",
-   "summary": "देशमा आवश्यकताभन्दा बढी टेलिभिजनहरू खुलेका छन्। बजारको अध्ययनबिना नै तीन करोड जनसंख्याका लागि २६० भन्दा बढी टेलिभिजनले अनुमति लिएका छन् भने करिब १५० भन्दा बढी टेलिभिजनहरू सञ्चालनमा छन्। देशको आर्थिक अवस्थामा उल्लेख्य सुधार हुन नसक्दा, नयाँ उद्योग नखुल्दा र भएका पनि बन्द हुने वा विदेशमा स्थानान्तरण हुने अवस्थामा विज्ञापन बजार बढ्न सकेको छैन।",
-   "published": "2026-11-21T01:45:37+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "9d0006d9be048975",
-   "title": "डलरसँगै घट्यो युरो र पाउण्ड, जापानी येनमात्रै स्थिर, सुनको मूल्यमा अझै गिरावट",
-   "url": "https://bizmandu.com/content/20261121073018.html",
-   "summary": "काठमाडौं। अमेरिकी डलर, युरो र पाउण्ड स्टर्लिङसँगै अधिकांश विदेशी मुद्रा अघिल्लो दिनका तुलनामा सस्तिएका छन्। सुनचाँदीको मूल्यमा गएको पहिरो थामिएको छैन। विश्वबजारमा २४ घण्टामा १५९.५४ डलर घट्दै सुन प्रति औंस ३५२४.८ डलरले कारोबार भइरहेको छ। चाँदी ३.४७ डलर घट्दै प्रति औंस ४०.९९ डलर भएको छ। नेपाल राष्ट्र बैंकका अनुसार शनिबार १ अमेरिकीको खरिद दर १४७ […] The post डलरसँगै घट्यो युरो र पाउण्ड, जापानी येनमात",
-   "published": "2026-11-21T01:45:18+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "421cab6fccf0c8ba",
-   "title": "हालसम्म १२ वटा वाणिज्य बैंकले घोषणा गरे लाभांश, कुनले कति दिए लगानीकर्तालाई प्रतिफल ?",
-   "url": "https://insurancekhabar.com/so-far-12-commercial-banks-have-declared-dividends-which-ones-gave-how-much-return-to-investors/",
-   "summary": "काठमाडौं । आर्थिक वर्ष २०८२/८३ को लागि हालसम्म १२ वटा वाणिज्य बैंकले लाभांश घोषणा गरेका छन् । यी कम्पनीहरुले गत आर्थिक वर्षको नाफाबाट आफ्ना शेयरधनीलाई वितरण गर्ने लाभांश घोषणा गरेका हुन् । हालसम्म लाभांश घोषणा गर्ने बैंकहरुमा सिद्धार्थ बैंक, कुमारी बैंक, सिटिजन्स बैंक, माछापुच्छ्रे बैंक, नबिल बैंक, ग्लोबल आइएमई बैंक, सानिमा बैंक, एनएमबि बैंक, एभरेष्ट […]",
-   "published": "2026-11-21T01:36:32+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "35ed4ae79506fa55",
-   "title": "सांग्रिला डेभलपमेन्ट बैंकद्वारा चेपाङ समुदायका बालबालिकालाई पोशाक र विद्यालय सामग्री प्रदान",
-   "url": "https://insurancekhabar.com/shangri-la-development-bank-provides-uniforms-and-school-supplies-to-children-in-the-chepang-community/",
-   "summary": "काठमाडौं । साग्रिला डेभलपमेन्ट बैंक लिमिटेडले मकवानपुर जिल्लाको मनहरी गाउँपालिका–४ चिसापानीस्थित श्री चेपाङ प्राथमिक विद्यालयका विद्यार्थीलाई पोशाक तथा शैक्षिक सामग्री वितरण गरेको छ । यस बैंकको संस्थागत सामाजिक उत्तरदायित्व (सीएसआर) अन्तर्गत हेटौंडा शाखाको पहलमा उक्त विद्यालयका १३० जना विद्यार्थीलाई ट्र्याक सुट र शैक्षिक सामग्री वितरण गरिएको हो । कार्यक्रममा सांग्रिला डेभलपमेन्ट बैंकका वीरगञ्ज–चित",
-   "published": "2026-11-21T01:33:41+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "66befa5b3a5e6900",
-   "title": "यस्तो छ आजको विदेशी मुद्राको विनिमयदर",
-   "url": "https://www.onlinekhabar.com/2026/11/2062239/foreign-currency-exchange-rates-set-for-today-7",
-   "summary": "५ मङ्सिर, काठमाडौं । नेपाल राष्ट्र बैङ्कले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैङ्कका अनुसार अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ९८ पैसा र बिक्रीदर १४८ रुपैयाँ ५८ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १६२ रुपैयाँ ४१ पैसा र बिक्रीदर १६३ रुपैयाँ ०७ पैसा, युके पाउन्ड स्ट्रलिङ एकको […]",
-   "published": "2026-11-21T01:27:08+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4f690be7e3cb4b74",
-   "title": "डिजिटल सरकारको विश्व वरीयतामा नेपालको सात स्थान सुधार, १९४ देशमध्ये ११२औँ स्थानमा",
-   "url": "https://bizmandu.com/content/20261121064823.html",
-   "summary": "काठमाडौं। विश्वभर सरकारी सेवा प्रवाह डिजिटल माध्यममा विस्तार भइरहे पनि प्रविधिको पहुँच, डिजिटल साक्षरता र संस्थागत क्षमतामा रहेको असमानताले यसको लाभ सबै नागरिकसम्म पुग्न नसकेको संयुक्त राष्ट्रसंघको नयाँ प्रतिवेदनले देखाएको छ। एआईले सार्वजनिक प्रशासनको स्वरूप परिवर्तन गरिरहेका बेला राष्ट्रसंघले सार्वजनिक गरेको सन् २०२६ को ई-गभर्नेन्स सर्वेक्षणमा नेपाल १९४ देशमध्ये ११२औँ स्थानमा परेको छ। राष्ट्रसंघक",
-   "published": "2026-11-21T01:03:23+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6d9152ae53b365d2",
-   "title": "डीडीसीमा पाँच वर्षको फाइल खोल्दा कर्मचारीबाट १२ करोड घोटाला, एसएनएफको लेभल नै घटाएर भुक्तानी",
-   "url": "https://bizmandu.com/content/20261121061509.html",
-   "summary": "काठमाडौं। किसानले उत्पादन गरेको दूधको मूल्य निर्धारण गर्ने फ्याट र एसएनएफको मात्रा कागजमा घटाएर भुक्तानी दिने र वास्तविक हिसाबमा बढी देखाएर बीचको रकम कर्मचारीले हडप्ने गरेको खुलेको छ। दुग्ध विकास संस्थान (डीडीसी) मा भएको यस्तो अनियमितताबाट किसानलाई भुक्तानी गर्नुपर्ने १२ करोड १२ लाख ४३ हजार रुपैयाँ हिनामिना भएको प्रहरी अनुसन्धानले देखाएको छ। नेपाल प्रहरीको केन्द्रीय […] The post डीडीसीमा पाँच वर्ष",
-   "published": "2026-11-21T00:30:09+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "60bef6455fcb751c",
-   "title": "Trump FCC declares California isn't allowed to enforce phone service rules",
-   "url": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
-   "summary": "FCC preempts state rules that require AT&T to keep offering home phone service.",
-   "published": "2026-11-20T22:28:24+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "bdf23f63b6657464",
-   "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-   "url": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-   "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-   "published": "2026-11-20T22:16:51+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "11f20c00a07cb672",
-   "title": "Google rolls out new search homepage with AI chat history and no search button",
-   "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-   "summary": "Google search is making it even easier to access AI tools on the search page.",
-   "published": "2026-11-20T21:58:29+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "bfe8a249ac1d2e2f",
-   "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-   "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-   "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-   "published": "2026-11-20T21:47:10+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "34d323668e2fa5e0",
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-   "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-   "published": "2026-11-20T20:59:08+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "93817906a809cc39",
-   "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-   "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
-   "summary": "Techies are building technology that can advance all aspects of the world — but can they protect their hearts? That's the vulnerability that honey pots exploit.",
-   "published": "2026-11-20T20:58:29+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "661e27da0fb648f6",
-   "title": "YouTube is reportedly preparing to settle social media addiction claims for $3 billion",
-   "url": "https://www.theverge.com/streaming/1039096/youtube-social-media-addiction-school-districts-settlement",
-   "summary": "YouTube is preparing to pay $3 billion to thousands of school districts to settle claims that its \"addictive design\" harmed kids, according to Bloomberg. Sources tell the publication that YouTube reached the agreement \"in principle,\" and that the deal would also include new safeguards for teens. The settlement would allow Google to avoid a wave […]",
-   "published": "2026-11-20T20:43:52+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "867dbddc5a79c5c0",
-   "title": "Watching as a giant star swallowed its neighbor and exploded",
-   "url": "https://arstechnica.com/science/2026/11/astronomers-watched-a-star-spiral-to-its-death-inside-a-giant-companion/",
-   "summary": "A recent brightening turned out to be from a star orbiting inside another.",
-   "published": "2026-11-20T20:41:17+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4228ce201a394289",
-   "title": "NASA’s new Moon plan is taking shape, but some big questions remain",
-   "url": "https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/",
-   "summary": "\"We tend to have a lot of technical discussion and debate. That point will continue to be debated.\"",
-   "published": "2026-11-20T20:26:33+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "24c933c93bac9b66",
-   "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-   "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-   "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-   "published": "2026-11-20T19:53:41+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "1c9ed595b7c3b1b9",
-   "title": "Prisons get OK to jam contraband phones. CTIA says nearby phones will be jammed too.",
-   "url": "https://arstechnica.com/tech-policy/2026/11/prisons-get-ok-to-jam-contraband-phones-ctia-says-nearby-phones-will-be-jammed-too/",
-   "summary": "CTIA said jamming test showed \"interference... up to two and a half miles away.\"",
-   "published": "2026-11-20T19:52:59+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "406b8bfd268f1e87",
-   "title": "Rockstar says GTA VI made $3.79 billion in its first day",
-   "url": "https://www.theverge.com/games/1036279/gta-vi-sales",
-   "summary": "GTA VI earned $3.79 billion in its first day of sales, which set \"a new record for entertainment across any medium,\" according to an announcement from Rockstar Games. The game also sold 32.5 million preorder copies. \"It is with immense gratitude that we enter a new chapter of Rockstar Games with the release of Grand […]",
-   "published": "2026-11-20T19:35:06+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "336d93752eca443a",
-   "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-   "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-   "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-   "published": "2026-11-20T19:32:08+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "58796e3c19aac732",
-   "title": "Army delays detonating \"catastrophically hazardous\" lead azide amid fear, anger",
-   "url": "https://arstechnica.com/science/2026/11/outrage-questions-swirl-as-army-delays-blowing-up-stockpile-of-toxic-lead-azide/",
-   "summary": "Modeling predicts plume of neurotoxic lead could reach up to 100 miles away.",
-   "published": "2026-11-20T19:21:50+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "ab6d42f002c85857",
-   "title": "Eufy’s Omni C28 is 53 percent off ahead of Black Friday",
-   "url": "https://www.theverge.com/gadgets/1037933/eufy-omni-c28-robot-vacuum-deal-sale",
-   "summary": "Hosting Thanksgiving can be fun, but cleaning up afterwards? Not so much. Eufy’s Omni C28 robot vacuum / mop hybrid can help, and thanks to an early Black Friday deal, you can pick it up at a new low price of $379.99 ($420 off its original price) at Amazon, Best Buy, or directly from Eufy […]",
-   "published": "2026-11-20T19:15:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "09773a1851224bae",
-   "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-   "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-   "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"We're not going to allow our companies to build data centers outside of our country,\" Trump said at a […]",
-   "published": "2026-11-20T18:50:19+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "df718c72f02bea98",
-   "title": "Super-hot rock geothermal could end data center energy woes",
-   "url": "https://techcrunch.com/2026/11/20/super-hot-rock-geothermal-could-end-data-center-energy-woes/",
-   "summary": "New geothermal startups are betting that they can leapfrog today's leaders to deliver terawatts of electricity nearly anywhere.",
-   "published": "2026-11-20T18:34:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6b74d1bcf1505370",
-   "title": "The most misunderstood graph in AI just got a major update",
-   "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-   "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely…",
-   "published": "2026-11-20T18:15:15+00:00",
-   "source": "mittech",
-   "source_name": "MIT Technology Review",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "634217e2fc115bb7",
-   "title": "Multiplying your Switch 2’s storage costs less than usual right now",
-   "url": "https://www.theverge.com/gadgets/1037749/microsd-express-card-nintendo-switch-2-black-friday-2026-deal-sale",
-   "summary": "Expanding your Nintendo Switch 2’s 256GB of built-in storage with a microSD card is pricier than it was with Nintendo’s original console. That’s because microSD Express cards, while physically identical to ones you might have lying around, have faster read and write speeds. Thankfully, Samsung’s 256GB model has dropped to $44.99 at Amazon ahead of […]",
-   "published": "2026-11-20T18:15:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "7ecaca8ed0f1c080",
-   "title": "Google says it’s going to shut off Google Assistant on smart speakers next year",
-   "url": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
-   "summary": "Google is announcing some significant changes to its smart home software. Starting next year, the company will shut down the Nest app in favor of the Google Home app and retire Google Assistant on its smart home devices. The Nest app shutdown takes place on January 25th, 2027, meaning you'll have to manage your Nest […]",
-   "published": "2026-11-20T18:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "8db135190a901be6",
-   "title": "Chips can survive the space environment — can their financing?",
-   "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-   "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-   "published": "2026-11-20T17:40:01+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "72e421ce08994487",
-   "title": "Here are the Apple deals actually worth picking up ahead of Black Friday",
-   "url": "https://www.theverge.com/gadgets/1035460/best-early-black-friday-apple-deals-2026",
-   "summary": "A new pair of AirPods or the latest Apple Watch can make a great holiday gift, but they can also take a pretty big dent out of your budget. That’s especially true this year, as rising hardware prices have made MacBooks and other Apple devices even more expensive. Fortunately, Black Friday offers a chance to […]",
-   "published": "2026-11-20T17:33:59+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "a4900720e0170af7",
-   "title": "Roundtables: Inside the Quest for Cognitive Immortality",
-   "url": "https://www.technologyreview.com/2026/11/17/1148049/roundtables-inside-the-quest-for-cognitive-immortality/",
-   "summary": "Listen to the session or watch below In an effort to reach an elusive continuity of the self, some far-thinking technologists are working on ways to keep your brain going—even beyond death. Science editor Mary Beth Griggs and senior editor for biomedicine Antonio Regalado explore possible paths to keep your mind going, including gradual brain…",
-   "published": "2026-11-17T18:46:47+00:00",
-   "source": "mittech",
-   "source_name": "MIT Technology Review",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "4542008b3935a7fe",
-   "title": "एनपीएल २०२६ को फाइनल आज: उपाधि रक्षा गर्न मैदान उत्रँदै लुम्बिनी, इतिहास र बदलाको दाउमा सुदूरपश्चिम",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132767",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "597e4c5594d1f691",
-   "title": "नागढुंगा–मुग्लिन सडकखण्ड आजदेखि दैनिक ५ घण्टा बन्द हुने, घोप्टेभीरको जोखिमयुक्त पहिरो हटाइने",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132766",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "cc4903003986937e",
-   "title": "राजस्व चुहावट रोक्न कुनै कसर बाँकी नराख्न अर्थमन्त्री डा.स्वर्णिम वाग्लेको निर्देशन",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132765",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6b3d45a2cf28c9f8",
-   "title": "सातामा १ प्रतिशत घट्यो नेप्से, कुन उपसमूहको परिसूचक कति घटबढ?",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132764",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "b49a3da7cbd2d8da",
-   "title": "एक हप्तामा २६ हजार ३०० रुपैयाँले घट्यो सुनको मूल्य, अझै घट्ला कि बढ्ला ? यसो भन्छन् सुन व्यवसायी",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132759",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "bfc1814b2afdca36",
-   "title": "math216.wordpress.com",
-   "url": "https://news.ycombinator.com/from?site=math216.wordpress.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "25adbb4f5c53cf9b",
-   "title": "terrytao.wordpress.com",
-   "url": "https://news.ycombinator.com/from?site=terrytao.wordpress.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "a4edab29a74a1773",
-   "title": "masteringemacs.org",
-   "url": "https://news.ycombinator.com/from?site=masteringemacs.org",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "be13160bc8aed37c",
-   "title": "substrate-lang.com",
-   "url": "https://news.ycombinator.com/from?site=substrate-lang.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "431faaed2d008675",
-   "title": "signoregalilei.com",
-   "url": "https://news.ycombinator.com/from?site=signoregalilei.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "50470da4235e8940",
-   "title": "scottaaronson.blog",
-   "url": "https://news.ycombinator.com/from?site=scottaaronson.blog",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "bc65d2eb4853fd1f",
-   "title": "marketscreener.com",
-   "url": "https://news.ycombinator.com/from?site=marketscreener.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "6bb7198206bc80a9",
-   "title": "अन्तरदिवसीय कारोबार (Intraday Trading) सम्बन्धी नियमावलीको मस्यौदामा राय सुझाव माग गरिएको ।NEW",
-   "url": "https://www.sebon.gov.np/news/अन्तरदिवसीय-कारोबार-intraday-trading-सम्बन्धी-नियमावलीको-मस्यौदामा-राय-सुझाव-माग-गरिएको।",
-   "summary": "",
-   "published": null,
-   "source": "sebon",
-   "source_name": "SEBON",
-   "category": "regulatory",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "fad307b507dd1271",
-   "title": "एनपीएल २०२६ को उपाधि सुदूरपश्चिम रोयल्सलाई: लुम्बिनीमाथि १० विकेटको ऐतिहासिक र सानदार जित",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132768",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "d7085563f078ef43",
-   "title": "प्रधानमन्त्रीको २५ घण्टे दिल्ली भ्रमणमा ५२ उद्यमीको लावालस्कर, त्यति छोटो अवधिमा के काम गर्लान ?",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132755",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "55a0fc920ee96a11",
-   "title": "कूटनीतिको बदलिँदो आयाम: उच्चपदस्थको विदेश भ्रमणमा व्यवसायीको सहभागिता र औचित्य",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132757",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "df9ffab5dab9847e",
-   "title": "leanprover-community.github.io",
-   "url": "https://news.ycombinator.com/from?site=leanprover-community.github.io",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "334924b2ef01bdfc",
-   "title": "onurgumus.github.io",
-   "url": "https://news.ycombinator.com/from?site=onurgumus.github.io",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "3fa6c4b904e6e305",
-   "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-   "url": "https://news.ycombinator.com/item?id=50583761",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "9515a711d7993ca8",
-   "title": "sgiannopoulos.github.io",
-   "url": "https://news.ycombinator.com/from?site=sgiannopoulos.github.io",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
-   "is_new": false
-  },
-  {
-   "id": "67de55abbcb3f982",
-   "title": "amateurphotographer.com",
-   "url": "https://news.ycombinator.com/from?site=amateurphotographer.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-21",
    "is_new": false
   }
  ]
