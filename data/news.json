@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T16:03:29.591130+05:45",
- "generated_date": "2026-12-13",
- "new_today": 119,
- "added_this_run": 90,
- "total_items": 2418,
+ "generated_at": "2026-12-14T05:53:09.308351+05:45",
+ "generated_date": "2026-12-14",
+ "new_today": 65,
+ "added_this_run": 76,
+ "total_items": 2315,
  "sources_working": 26,
  "sources_total": 35,
  "sources": [
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 38.6,
+   "seconds": 36.0,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -23,7 +23,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 9.3,
+   "seconds": 8.4,
    "error": null,
    "discovered_rss": null
   },
@@ -33,7 +33,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 10.3,
+   "seconds": 9.1,
    "error": null,
    "discovered_rss": null
   },
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 6.2,
+   "seconds": 7.3,
    "error": null,
    "discovered_rss": null
   },
@@ -53,7 +53,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 9.2,
+   "seconds": 11.4,
    "error": null,
    "discovered_rss": null
   },
@@ -63,7 +63,7 @@
    "ok": true,
    "count": 5,
    "method": "configured feed",
-   "seconds": 2.6,
+   "seconds": 2.4,
    "error": null,
    "discovered_rss": null
   },
@@ -73,7 +73,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 9.6,
+   "seconds": 10.4,
    "error": null,
    "discovered_rss": null
   },
@@ -93,7 +93,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 222.7,
+   "seconds": 224.2,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -103,7 +103,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 35.5,
+   "seconds": 39.6,
    "error": null,
    "discovered_rss": null
   },
@@ -113,7 +113,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 20.8,
+   "seconds": 19.0,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -123,7 +123,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 36.3,
+   "seconds": 34.2,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -143,7 +143,7 @@
    "ok": true,
    "count": 10,
    "method": "discovered feed",
-   "seconds": 4.3,
+   "seconds": 4.8,
    "error": null,
    "discovered_rss": "https://www.ippan.org.np/feed"
   },
@@ -153,7 +153,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 16.7,
+   "seconds": 17.1,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 2.2,
+   "seconds": 2.0,
    "error": null,
    "discovered_rss": null
   },
@@ -173,7 +173,7 @@
    "ok": true,
    "count": 10,
    "method": "page scrape",
-   "seconds": 15.3,
+   "seconds": 18.5,
    "error": null,
    "discovered_rss": null
   },
@@ -183,7 +183,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 0.9,
+   "seconds": 3.0,
    "error": null,
    "discovered_rss": null
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 1.6,
+   "seconds": 3.0,
    "error": null,
    "discovered_rss": null
   },
@@ -211,9 +211,9 @@
    "id": "clickmandu",
    "name": "Clickmandu",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "method": "configured feed",
-   "seconds": 1.2,
+   "seconds": 0.5,
    "error": null,
    "discovered_rss": null
   },
@@ -233,7 +233,7 @@
    "ok": true,
    "count": 10,
    "method": "configured feed",
-   "seconds": 0.6,
+   "seconds": 3.6,
    "error": null,
    "discovered_rss": null
   },
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 2,
    "method": "page scrape",
-   "seconds": 9.4,
+   "seconds": 14.8,
    "error": null,
    "discovered_rss": null
   },
@@ -251,9 +251,9 @@
    "id": "onlinekhabar",
    "name": "Online Khabar",
    "ok": true,
-   "count": 3,
+   "count": 5,
    "method": "configured feed",
-   "seconds": 0.4,
+   "seconds": 0.1,
    "error": null,
    "discovered_rss": null
   },
@@ -261,9 +261,9 @@
    "id": "ratopati",
    "name": "Ratopati",
    "ok": true,
-   "count": 3,
-   "method": "page scrape",
-   "seconds": 1.3,
+   "count": 1,
+   "method": "configured feed",
+   "seconds": 0.1,
    "error": null,
    "discovered_rss": null
   },
@@ -271,9 +271,9 @@
    "id": "setopati",
    "name": "Setopati",
    "ok": true,
-   "count": 1,
-   "method": "configured feed",
-   "seconds": 0.6,
+   "count": 12,
+   "method": "page scrape",
+   "seconds": 3.5,
    "error": null,
    "discovered_rss": null
   },
@@ -283,7 +283,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 14.4,
+   "seconds": 14.5,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -293,7 +293,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 14.4,
+   "seconds": 14.7,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -303,7 +303,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 5.6,
+   "seconds": 5.8,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -313,7 +313,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "error": null,
    "discovered_rss": null
   },
@@ -343,7 +343,7 @@
    "ok": true,
    "count": 10,
    "method": "configured feed",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "error": null,
    "discovered_rss": null
   },
@@ -971,6 +971,916 @@
  "plan_title": "आन्तरिक ऋण निष्कासन तथा बोलकबोल तालिका (आ.व.२०८३/८४)",
  "items": [
   {
+   "id": "838247b484a8c2f8",
+   "title": "Why I Am Leaving Canonical",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "summary": "Comments",
+   "published": "2026-12-13T23:31:19+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "2beebcdd05c95d8b",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "published": "2026-12-13T21:51:05+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "37dc25de1a1342b1",
+   "title": "Native macOS on OnePlus Pad 2 Pro",
+   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+   "summary": "Comments",
+   "published": "2026-12-13T21:00:41+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "c8776f66e77a43ef",
+   "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+   "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+   "summary": "Comments",
+   "published": "2026-12-13T21:00:31+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "3ee9506a219f3193",
+   "title": "The best apps to make new friends right now",
+   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+   "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+   "published": "2026-12-13T20:00:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "0cf2bd9cfc0ec595",
+   "title": "Ask HN: What are you working on? (December 2026)",
+   "url": "https://news.ycombinator.com/item?id=50880426",
+   "summary": "Comments",
+   "published": "2026-12-13T19:58:37+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "7671ff6bc1ffb3c1",
+   "title": "Justice made more music for GTA VI than the rest of their albums combined",
+   "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+   "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
+   "published": "2026-12-13T19:43:13+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "fefc6a0088c71891",
+   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "url": "https://gravitylinux.org/blog/m4-release/",
+   "summary": "Comments",
+   "published": "2026-12-13T19:39:58+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "0af1dc4a77c9a946",
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "published": "2026-12-13T19:33:17+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "2f3d9c9d3eec7d5d",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "summary": "Comments",
+   "published": "2026-12-13T19:06:06+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "055ca9f6664b4bf2",
+   "title": "Google Fi adds Verizon as a second 5G network",
+   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+   "summary": "Comments",
+   "published": "2026-12-13T18:56:23+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "29f990357b785f50",
+   "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+   "published": "2026-12-13T18:46:34+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "a65173c4fcd2ed71",
+   "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "published": "2026-12-13T17:05:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "91ef09c74d37f6ab",
+   "title": "सभामुख अर्याल र कतारको सूरा परिषद्का सभामुखबिच भेटवार्ता",
+   "url": "https://www.ratopati.com/story/611575/meeting-between-speaker-aryal-and-speaker-of-the-shura-council-of-qatar",
+   "summary": "दोहा । सभामुख डोलप्रसाद (डीपी) अर्याल र कतारको सूरा परिषद्का सभामुख हसन बिन अब्दुल्लाह अल घानिमलबच आइतबार शिष्टाचार भेटवार्ता भएको छ। दोहास्थित सूरा परिषदमा उनीहरूबिच भेटवार्ता भएको हो । भेटका क्रममा सभामुख अर्यालले कतारको आर्थिक तथा",
+   "published": "2026-12-13T17:03:17+00:00",
+   "source": "ratopati",
+   "source_name": "Ratopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "5f996a32be30c7b0",
+   "title": "अनलाइनखबरको समाचार सेयर गर्दै मन्त्री पुनले भने- म अराजक हुँ, सिकाउँदै गर्नुहोला, सावधान गर्नुहाेला",
+   "url": "https://www.onlinekhabar.com/2026/12/2076641/sharing-the-news-on-online-news-mahavir-said-yes-i-am-anarchist",
+   "summary": "अनलाइनखबरमा आएको समाचारप्रति आफूलाई कुनै दु:ख-मनाउ नरहेको पनि मन्त्री पुनले लेखेका छन् ।",
+   "published": "2026-12-13T16:10:57+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "9f49815e9e71188e",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "published": "2026-12-13T16:00:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "5d3ce20b761509a7",
+   "title": "रसुवा भोटेकोशी बाढीको क्षति ४ खर्ब ७२ अर्ब नाघ्यो, पुनर्निर्माणमा झन्डै ७ खर्ब ७ अर्ब लाग्ने",
+   "url": "https://insurancekhabar.com/the-damage-from-the-rasuwa-bhotekoshi-flood-exceeded-472-billion-with-reconstruction-costing-nearly-707-billion/",
+   "summary": "काठमाडौं । गत भदौ १० गते रसुवा–भोटेकोशीमा आएको आकस्मिक बाढीले देशलाई नराम्ररी थला पारेको छ। राष्ट्रिय योजना आयोगले गत साता सार्वजनिक गरेको विपद्‌पछिको आवश्यकता मूल्याङ्कन (पीडीएनए) प्रतिवेदनअनुसार बाढीका कारण कुल ४ खर्ब ७२ अर्ब ६७ करोड रुपैयाँ बराबरको क्षति र नोक्सानी भएको छ। भत्किएका संरचना बनाएर सबै कुरा पहिलेकै लयमा फर्काउन आगामी एकदेखि पाँच वर्षभित्र […]",
+   "published": "2026-12-13T15:59:32+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "a23f7163cdcae54f",
+   "title": "संविधान र सर्वोच्चको नजिर विपरीत कर्मचारीको मोबाइल सरकारको कब्जामा, सत्तारुढ दलबाटै आक्रोश",
+   "url": "https://bizmandu.com/content/20261213214309.html",
+   "summary": "काठमाडौं। नेपालको संविधानको धारा २८ ले वैयक्तिक गोपनीयतालाई मौलिक हकका रूपमा प्रत्याभूत गरेको भए पनि प्रधानमन्त्री बालेन्द्र शाह नेतृत्वको सरकारले पूर्वाधार विकास मन्त्रालय अन्तर्गतका केही कर्मचारीको सञ्चार विवरणमा पुहुँच पुर्‍याउने उद्देश्यले मोबाइल जफत गरेको छ। संवैधानिक व्यवस्था विपरीतको सरकारको कामको राजनीतिक दल तथा नागरिक स्तरबाट समेत आलोचना भएको छ। व्यक्तिको शरीर, आवास, सम्पत्ति, लिखत, तथ्या",
+   "published": "2026-12-13T15:58:09+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "55cbfed8f2b44743",
+   "title": "खेलकुदमन्त्रीले घोषणा गरेको ‘प्रोजेक्ट ३०-३२’ के हो ?",
+   "url": "https://www.onlinekhabar.com/2026/12/2076639/what-is-project-30-32-announced-by-the-sports-minister",
+   "summary": "खेलकुदमन्त्री पोखरेलकाअनुसार लङ टर्म लगानी र लङ टर्म ट्रेनिङको प्लान हो प्रोजेक्ट ३०–३२ ।",
+   "published": "2026-12-13T15:56:43+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "75d006989818229f",
+   "title": "सीटीईभीटीका विद्यार्थीले १८ वर्षदेखि दिइरहेछन् कानुनले नचिन्ने परीक्षा",
+   "url": "https://www.onlinekhabar.com/2026/12/2076283/ctevt-students-have-been-taking-exams-that-are-not-recognized-by-law-for-18-years",
+   "summary": "सीटीईभीटीमा तीन वर्षे डिप्लोमा गरेका विद्यार्थी एमबीबीएससहित स्नातक तहको प्रवेश परीक्षामा स्वत: बस्न पाउने कानुनी व्यवस्था, तर पूर्वआवश्यक पाठ्यक्रम भन्दै अर्को परीक्षा दिन लगाएर आर्थिक शोषण, समयको पनि बर्बादी ।",
+   "published": "2026-12-13T15:55:21+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "8b7629a86d862af4",
+   "title": "गिट्टी-ढुङ्गा व्यापार गर्न सरकार आफैं उत्रियो मैदानमा",
+   "url": "https://www.onlinekhabar.com/2026/12/2076628/the-government-itself-entered-the-fray-to-trade-in-gravel-and-stones",
+   "summary": "निर्माणजन्य सामग्री व्यवस्थापन तथा नियमन सम्बन्धमा व्यवस्था गर्न बनेको अध्यादेश मार्फत कानुनी व्यवस्था गर्दै सरकार आफैं प्राकृतिक स्रोतको व्यापारमा होमिएको हो ।",
+   "published": "2026-12-13T15:53:41+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "84733cf0aec188b1",
+   "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+   "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
+   "published": "2026-12-13T15:34:23+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "de509fe5b4a0716d",
+   "title": "My favorite albums of 2026",
+   "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+   "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
+   "published": "2026-12-13T15:30:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "439f23151701fcd4",
+   "title": "Sega wants players to vote on what franchise to bring back in 2027",
+   "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+   "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+   "published": "2026-12-13T15:28:44+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "c5571c9908bb060e",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "published": "2026-12-13T15:00:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "a4d6b74cc64a81a8",
+   "title": "Boox’s Picco takes the tiny e-reader crown",
+   "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+   "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]",
+   "published": "2026-12-13T15:00:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "754575097c4dd3b0",
+   "title": "First steps on a new server",
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "summary": "Comments",
+   "published": "2026-12-13T14:28:14+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "3d866a78ac6fc06a",
+   "title": "कर्मचारीको मोबाइल नियन्त्रणमा लिइएकामा कांग्रेसको आपत्ति, ‘संवैधानिक सर्वोच्चतामाथि नै प्रहार’",
+   "url": "https://bizmandu.com/content/20261213200114.html",
+   "summary": "काठमाडौं। प्रमुख प्रतिपक्षी नेपाली कांग्रेसले सरकारले चालेका कदमले विधिको शासन र संवैधानिक सर्वोच्चतामाथि गम्भीर प्रश्न उठेको भन्दै नागरिकको वैयक्तिक स्वतन्त्रता र गोपनियतामाथिको हस्तक्षेप बन्द गर्न माग गरेको छ। कांग्रेसका संसदीय दलका नेता भीष्मराज आङ्देम्बेले आइतबार सामाजिक सञ्जालमार्फत कर्मचारीको मोबाइल जफत गरिनु आपत्तिजनक भएको उल्लेख गरेका छन्। अदालतको अनुमतिविना कर्मचारीको मोबाइल जफत गरिनुले स",
+   "published": "2026-12-13T14:16:14+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "ac8975b066b4459e",
+   "title": "दशौं राष्ट्रिय खेलकुदको च्याम्पियन बन्यो आर्मी, एघारौंका लागि मधेशले झण्डा लिंदा १२औं सुदूरपश्चिममा",
+   "url": "https://bizmandu.com/content/20261213195528.html",
+   "summary": "काठमाडौं। त्रिभुवन आर्मी क्लब दशौं राष्ट्रिय खेलकुदको च्याम्पियन बनेको छ। दुई साता चलेको प्रतियोगितामा १४१ स्वर्ण, १०५ रजत र ९७ कास्य जित्दै च्याम्पियन बन्यो। दोस्रो स्थानमा ६८ स्वर्ण, ७८ रजत र ७६ कास्यसहित नेपाल पुलिस रहँदा समान ५८ स्वर्ण र रजत तथा ७४ कास्य जितेर एपीएफ रह्यो। बाग्मती, गण्डकी, एनआरएनए, लुम्बिनी, कोशी, मधेश, सुदूरपश्चिम र […] The post दशौं राष्ट्रिय खेलकुदको च्याम्पियन बन्यो आर्मी,",
+   "published": "2026-12-13T14:10:28+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "f4ba7804f9aaf1b6",
+   "title": "Why I’m returning the hottest cameras of the year",
+   "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+   "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]",
+   "published": "2026-12-13T14:00:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "833c6436a3fb9344",
+   "title": "घरजग्गा व्यवसायीलाई अर्थमन्त्रीको आश्वासन, ‘व्यवसाय चलायमान बनाउन नीतिगत सुधार गर्छौं’",
+   "url": "https://bizmandu.com/content/20261213194117.html",
+   "summary": "काठमाडौं। अर्थमन्त्री डा. स्वर्णिम वाग्लेले घरजग्गा व्यवसायीका समस्या सम्बोधन गर्न सरकार तयार रहेको बताएका छन्। उनले भरतपुर-१० स्थित चितवन प्रदर्शनी केन्द्रमा सञ्चालित‘बिल्ड नेपाल एक्स्पो’को आइतबार समापन समारोहमा घरजग्गा व्यवसायलाई चलायमान बनाउन नीतिगत सुधार गर्ने बताए। उनले व्यवसायीको माग अनुसार घरजग्गा कारोबारमा कर, पुँजीगत लाभकर, रजिस्ट्रेसन शुल्कलगायत विषय तथ्यका आधारमा पुनरवलोकन गर्न सरकार खु",
+   "published": "2026-12-13T13:56:17+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "270ffe305226e4e8",
+   "title": "कमर्सियल सवारीसाधनको छुट्टै एक्स्पो गर्ने तयारीमा नाइमा, अनलाइनमार्फत गर्दैछ सर्वेक्षण",
+   "url": "https://bizmandu.com/content/20261213192249.html",
+   "summary": "काठमाडौं। नेपाल अटोमोबाइल इम्पोर्टर्स एन्ड म्यानुफ्याक्चरर्स एसोसिएसन (नाइमा)ले कमर्सियल सवारीसाधन तथा सार्वजनिक यातायातलाई लक्षित गर्दै छुट्टै एक्स्पो गर्न तयारी थालेको छ। नाइमाले कमर्सियल सवारीसाधन तथा सार्वजनिक यातायात एक्स्पोको सम्भावनाबारे अध्ययन गर्न व्यवसायी तथा सरोकारवालासँग सुझाव मागेको छ। एक्स्पोको सम्भाव्यता र स्वरूप निर्धारण गर्न नाइमाले उत्पादक, वितरक, डिलर, सेवा प्रदायक तथा यस क्षेत्",
+   "published": "2026-12-13T13:37:49+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "2b4659ae05aff7f7",
+   "title": "कमला नदी क्षेत्रमा विराजभक्त : तटबन्ध बनाउनेमा सीमित नहोऔं, मधेशको समृद्धिसँग जोडौं",
+   "url": "https://bizmandu.com/content/20261213191519.html",
+   "summary": "काठमाडौं। ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले कमला नदी क्षेत्रको अवलोकन गरेका छन्। उनले आइतबार जनकपुर पुगेर मधेशको लाइफलाइन मानिने कमला नदी क्षेत्रको अवलोकन गरेका हुन्। मन्त्री श्रेष्ठले एकीकृत जलस्रोत व्यवस्थापन कार्यक्रमअन्तर्गत कमला नदीको समग्र व्यवस्थापन योजना, नदी नियन्त्रण, हालसम्मको भौतिक प्रगति, रिचार्ज पोखरी निर्माण तथा जमिन उकासका कार्यबारे ब्रिफिङ लिनुका साथै सरोकारवाला",
+   "published": "2026-12-13T13:30:19+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "8d7d082f91f400f9",
+   "title": "परम्परागत सीपलाई पाँच लाखसम्म अनुदान दिइने",
+   "url": "https://bankingkhabar.com/archives/171294",
+   "summary": "बैंकिङ खबर / पुस्तौँदेखि परम्परागत पेसा र सीपमा आबद्ध शिल्पी तथा उद्यमीले आफ्नो व्यवसायलाई आधुनिक प्रविधिसँग जोड्न सरकारबाट पाँच लाख रुपैयाँसम्म अनुदान पाउने भएका छन् । परम्परागत सीपको संरक्षण, प्रवर्द्धन र व्यावसायिक विकास गर्ने उद्देश्यले सरकारले अनुदानको सीमा बढाउनुका साथै लाभग्राही छनोट, उपकरण खरिद, भुक्तानी र अनुगमन प्रक्रियामा समेत नयाँ व्यवस्था गरेको छ । उद्योग, […] The post परम्परागत सीपला",
+   "published": "2026-12-13T13:24:53+00:00",
+   "source": "bankingkhabar",
+   "source_name": "Banking Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "8cc0b9e6e6271f93",
+   "title": "‘बिल्ड नेपाल एक्स्पो’ २० हजारले गरे अवलोकन, घरजग्गा व्यवसायी कारोबार बढ्नेमा आशावादी",
+   "url": "https://bizmandu.com/content/20261213185504.html",
+   "summary": "काठमाडौं। सुस्ताएको घरजग्गा तथा निर्माण व्यवसायलाई चलायमान बनाउने उद्देश्यले आयोजना गरिएको ‘बिल्ड नेपाल एक्स्पो’ सम्पन्न भएको छ। नारायणी जग्गा तथा आवास व्यवसायी संघ, भि ग्रुप र एस वान होम्सको आयोजनामा भरतपुर-१० स्थित चितवन प्रदर्शनी केन्द्रमा भएको तीन दिने एक्स्पो करिब २० हजारले अवलोकन गरेका छन्। एक्स्पोमा आर्किटेक्ट, घर निर्माण कम्पनी, घरजग्गा खरिदबिक्री तथा निर्माण सामग्री […] The post ‘बिल्ड ने",
+   "published": "2026-12-13T13:10:04+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "6d36df5936b6ca84",
+   "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+   "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]",
+   "published": "2026-12-13T13:00:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "5093ab81e88dab4a",
+   "title": "स्थिर सरकारमा अर्थ प्रशासन अस्थिर, विभागीय प्रमुखलाई स्वर्णिमले दिएनन् टिक्न",
+   "url": "https://bizmandu.com/content/20261213183607.html",
+   "summary": "काठमाडौं। भन्सार विभागमा मंसिर २४ गते सहसचिव तारानाथ अधिकारी महानिर्देशक बने। उनले महानिर्देशकको जिम्मेवारी पाउनुअघि त्यो ठाउँमा यमलाल भूसाल थिए। भूसाललाई प्रधानमन्त्री कार्यालयबाट अर्थ मन्त्रालयमा सरुवा गरी गत असार २२ गते विभागको महानिर्देश बनाइएको थियो। तर, अर्थमन्त्री डा. स्वर्णिम वाग्लेलै ५ महिनामै भूसाललाई हटाएर उनको स्थानमा अधिकारीलाई पठाएका छन्। स्वर्णिम गत चैत १३ गते अर्थमन्त्री […] The po",
+   "published": "2026-12-13T12:51:07+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "2783fbd0424a1e6c",
+   "title": "निष्क्रिय निक्षेप सरकारले प्रयोग गर्ने व्यवस्थाप्रति सर्वसाधारण सशंकित !",
+   "url": "https://bankingkhabar.com/archives/171284",
+   "summary": "बैंकिङ खबर / बैंकमा पैसा राखेर वर्षौंसम्म कारोबार नगर्नुभएको छ ? लामो समयदेखि प्रयोगमा नआएको तपाईंको बैंक खातामा रहेको रकम अब सरकारी प्रयोजनमा खर्च हुन सक्ने व्यवस्था गरिएको छ । सरकारले बैंक तथा वित्तीय संस्थासम्बन्धी ऐन संशोधन गर्दै १० वर्षसम्म दाबी नगरिएको निक्षेप निश्चित कानुनी प्रक्रिया पूरा गरेर राष्ट्रिय विकास तथा सार्वजनिक प्रयोजनमा उपयोग गर्न […] The post निष्क्रिय निक्षेप सरकारले प्रयोग ग",
+   "published": "2026-12-13T12:10:46+00:00",
+   "source": "bankingkhabar",
+   "source_name": "Banking Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "ce324bad3a40719f",
+   "title": "सिटिजन्स बैंकको रणनीतिक सम्मेलन सम्पन्न : ‘परिणाम निकालेर देखाउने बेला आयो’",
+   "url": "https://clickmandu.com/2026/12/512079.html",
+   "summary": "काठमाडौं। सिटिजन्स बैंक इन्टरनेसनल लिमिटेडले काठमाडौंमा उच्च व्यवस्थापन तथा शाखा प्रबन्धकहरूको सहभागितामा विशेष रणनीतिक कार्यक्रम सम्पन्न गरेको छ । मंसिर २५ देखि २७ गतेसम्म आयोजित उक्त कार्यक्रम ‘फ्रम एक्सक्युलज टु एक्किक्युसनः वी क्यान डु इट ! वान सिटिजन्स, सेभेन प्रोभिन्सेजः ग्रो विथ कम्प्लायन्स, रिकभर विथ डिसिप्लिन, अर्न डिजिटल्ली – एफवाई २०८३/८४’ भन्ने मूल नाराका साथ […]",
+   "published": "2026-12-13T12:10:18+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "a9c674ed63d8e934",
+   "title": "युनाइटेड अजोड इन्स्योरेन्सको सीईओमा प्रद्युम्न पोखरेल नियुक्त, बैंकिङपछि अब बीमामा नयाँ इनिङ्स",
+   "url": "https://clickmandu.com/2026/12/512068.html",
+   "summary": "काठमाडौं । बैंकिङ तथा वित्तीय क्षेत्रमा साढे तीन दशक लामो अनुभव भएका प्रद्युम्न पोखरेल युनाइटेड अजोड इन्स्योरेन्सको प्रमुख कार्यकारी अधिकृत (सीईओ) नियुक्त भएका छन्। कम्पनीको गत शुक्रबार बसेको सञ्चालक समितिको बैठकले उनलाई सीईओ पदमा नियुक्त गर्ने निर्णय गरेको हो। मुक्तिनाथ विकास बैंकलाई वित्तीय र संस्थागत रूपमा अब्बल बनाएर नेतृत्व हस्तान्तरण गरेका पोखरेलले अब आफ्नो व्यावसायिक […]",
+   "published": "2026-12-13T12:07:01+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "8fbbaf38fe9a535e",
+   "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+   "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+   "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+   "published": "2026-12-13T12:05:14+00:00",
+   "source": "arstechnica",
+   "source_name": "Ars Technica",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "f9cd95b61e617695",
+   "title": "बाक्लो हुस्सुमा पनि टेस्लाको सेल्फ–ड्राइभिङ प्रविधिले देख्यो सडक र सवारी (भिडियो)",
+   "url": "https://clickmandu.com/2026/12/512073.html",
+   "summary": "एजेन्सी । बाक्लो हुस्सुमा कम दृश्यताका कारण सवारीसाधन, सडकका लेन चिह्न र सम्भावित अवरोधहरू देख्न अनुभवी चालकहरूलाई समेत चुनौतीपूर्ण हुने गर्छ । तर, यस्तै प्रतिकूल मौसममा पनि टेस्लाको फुल सेल्फ–ड्राइभिङ (एफएसडी) प्रविधिले सडकका विवरणहरू पहिचान गरेको एक टेस्ला धनीले दाबी गरेका छन् । उक्त भिडियो पोस्टले कम्पनीका सीईओ इलोन मस्कको समेत ध्यान तानेको छ । […]",
+   "published": "2026-12-13T12:03:53+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "8bca3c49e71059c8",
+   "title": "अस्ट्रेलियामा साइबर आक्रमणको लहर, बैंकिङ सेवा अवरुद्धदेखि करोडौँको डेटा जोखिममा",
+   "url": "https://bankingkhabar.com/archives/171280",
+   "summary": "बैंकिङ खबर / अस्ट्रेलियामा बैंक, सुपरमार्केट, सरकारी निकाय तथा ठूला व्यावसायिक संस्थाहरू साइबर आक्रमणको चपेटामा परेका छन् । डिसेम्बरको पहिलो सातादेखि सुरु भएको साइबर हमलाको शृङ्खलाले लाखौँ नागरिकका व्यक्तिगत विवरण जोखिममा पारेको छ भने बैंकिङ तथा डिजिटल सेवासमेत प्रभावित भएका छन् । पछिल्लो दुई सातामा अस्ट्रेलियाका कम्तीमा २० व्यावसायिक संस्थासहित विभिन्न सरकारी निकाय साइबर घटनाबाट […] The post अस्ट",
+   "published": "2026-12-13T11:47:25+00:00",
+   "source": "bankingkhabar",
+   "source_name": "Banking Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "de22926d0677ba02",
+   "title": "निर्जीवन बीमकको व्यापारको ठूलो हिस्सा मोटर बीमामा, अन्य क्षेत्रमा कति ?",
+   "url": "https://insurancekhabar.com/a-large-share-of-non-life-insurer-business-is-in-motor-insurance-how-much-in-other-sectors/",
+   "summary": "काठमाडौं । निर्जीवन बीमकहरुको व्यापारको ठूलो हिस्सा मोटर बीमा देखिएको छ। नेपाल बीमा प्राधिकरणले सार्वजनिक गरेको चालु आर्थिक वर्ष २०८३।८४ को पहिलो ४ महिना (साउन–कात्तिक)सम्मको तथ्यांकले यस्तो देखाएको हो। तथ्यांकअनुसार १४ वटा निर्जीवन बीमक र ४ वटा लघु निर्जीवन बीमकले १८ अर्ब ९० करोड रुपैयाँ कुल बीमाशुल्क संकलन गरेका छन्। यो अघिल्लो आर्थिक वर्ष २०८२।८३ […]",
+   "published": "2026-12-13T11:41:52+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "bc012e1e06457730",
+   "title": "धितो लिलामीमा सरकारी बक्यौता दाबी: बाफिया संशोधनमा प्रहरी हाबी",
+   "url": "https://clickmandu.com/2026/12/512050.html",
+   "summary": "काठमाडौं । सरकारले अध्यादेशमार्फत बैंक तथा वित्तीय संस्था सम्बन्धी ऐन (बाफिया), २०७३ को दफा ५७ मा गरेको अप्रत्याशित संशोधनले नेपालको समग्र बैंकिङ क्षेत्र तरंगित बनेको छ। वित्तीय अनुशासन, निक्षेपकर्ताको सुरक्षा र कर्जा असुलीको मेरुदण्ड मानिएको दफा ५७ मा नयाँ उपदफा (५क) थपिएसँगै धितो लिलामी प्रक्रियामा बैंकको पहिलो हक कुण्ठित हुने र सरकारी बक्यौताले प्राथमिकता पाउने […]",
+   "published": "2026-12-13T11:37:09+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "aadb0c0405328267",
+   "title": "सिटिजन्स क्यापिटल र दिव्यज्योति हाइड्रोपावरबीच आईपीओ निष्काशन सम्बन्धी सम्झौता",
+   "url": "https://arthasarokar.com/2026/12/agreement-on-ipo-issue-between-citizens-capital-and-divyajyoti-hydropower.html",
+   "summary": "काठमाडौँ । सिटिजन्स क्यापिटल लिमिटेड र दिव्यज्योति हाइड्रोपावर लिमिटेडबीच साधारण सेयर (आईपीओ) निष्काशन सम्बन्धी सम्झौता सम्पन्न भएको छ । मंसिर २५ गते दिव्यज्योति हाइड्रोपावर लिमिटेडको कार्यालयमा भएको उक्त सम्झौतामा दिव्यज्योति हाइड्रोपावर लिमिटेडका तर्फबाट प्रबन्ध सञ्चालक इन्द्रमणि त्रिताल तथा सिटिजन्स क्यापिटल लिमिटेडका तर्फबाट प्रमुख कार्यकारी अधिकृत सबिर बादे श्रेष्ठले हस्ताक्षर गरेका छन् । सम्",
+   "published": "2026-12-13T11:36:41+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "ef363c923f31197e",
+   "title": "सुनिल र सुधनलाई रास्वपा सचेतक क्रान्तिशिखाले भनिन्- साथीहरु अति गर्दा खति होला",
+   "url": "https://bizmandu.com/content/20261213171902.html",
+   "summary": "काठमाडौं। सत्तारुढ राष्ट्रिय स्वतन्त्र पार्टीकी सचेतक क्रान्तिशिखा धितालले कर्मचारीको मोबाइल नियन्त्रणमा लिएकोदेखि कर्मचारीलाई शौचालयमा थिनिएको विषयमा सार्वजनिकरुपमै असन्तुष्टि जनाएकी छन्। उनले आइतबार सामाजिक सञ्जालमार्फत शक्तिको अति प्रयोग गर्दा खति हुन सक्ने चेतावनी दिएकी छन्। उनले कानुनी राज्यमा थुनेर, तर्साएर र धम्क्याएर शक्ति प्रदर्शन नगर्न तथा सत्ता र शक्तिको मर्यादा ख्याल गर्न आग्रह गरेकी छ",
+   "published": "2026-12-13T11:34:02+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "953aae739b55aec7",
+   "title": "राइड सेयरिङको न्यूनतम र अधिकतम भाडादर निर्धारण गर्न पठाओको माग",
+   "url": "https://arthasarokar.com/2026/12/demand-for-send-to-determine-minimum-and-maximum-ride-sharing-rates.html",
+   "summary": "काठमाडौं । राइड सेयरिङ सेवामा मनपरी भाडा असुल गरिएको भन्दै विभिन्न सञ्चारमाध्यममा समाचार प्रकाशित भइरहेका बेला पठाओ नेपालले आफ्नो भाडादरबारे स्पष्टीकरण दिएको छ । कम्पनीले आफूले आधार भाडादरको अधिकतम १.५ गुणासम्म मात्रै भाडा समायोजन गर्ने व्यवस्था गरेको स्पष्ट पारेको छ । पठाओ नेपालले जारी गरेको प्रेस विज्ञप्तिमा आफूले सुरुवातदेखि नै इन्जिनियरिङ अध्ययन संस्थान (आईओई) को Continue reading \"राइड सेयरिङक",
+   "published": "2026-12-13T11:32:00+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "3639dd38e1e161bf",
+   "title": "माछापुच्छ्रे दौड २०२६ भव्य रूपमा सम्पन्न",
+   "url": "https://clickmandu.com/2026/12/512051.html",
+   "summary": "काठमाडौं । माछापुच्छ्रे बैंक लिमिटेड तथा हिमालयन ट्रेल रनिङको संयुक्त आयोजनामा आयोजित ‘माछापुच्छ्रे दौड २०२६’ पोखरामा उत्साहजनक सहभागिताका साथ सफलतापूर्वक सम्पन्न भएको छ । नेपालको प्राकृतिक सौन्दर्य, साहसिक खेलकुद तथा स्वस्थ जीवनशैलीलाई प्रवद्र्धन गर्ने उद्देश्यसहित आयोजना गरिएको यस दौडमा विभिन्न दूरीका प्रतियोगितामा जम्मा ५४९ बढी महिला तथा पुरुष धावकहरूले उत्साहपूर्वक सहभागिता जनाएका थिए । प्रतिय",
+   "published": "2026-12-13T11:29:48+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "78c1cff16819382f",
+   "title": "मुग्लिन-नारायणगढ सडक खण्ड बन्दको समय संशोधन, दिउँसो ५ घण्टामा आधा घण्टा खुल्ने",
+   "url": "https://bizmandu.com/content/20261213170341.html",
+   "summary": "काठमाडौं। मुग्लिन-नारायणगढ सडक खण्ड दिउँसो आधा घण्टाका लागि खुला गरिने भएको छ। तुइन खोलाको पहिरो रोकथाम्बन्धी कामका लागि भन्दै यसअघि बिहान ११ बजेदेखि अपराह्न ४ बजेसम्म सडक बन्द गरिंदै आएकामा अब अपराह्न १ देखि १:३० बजेसम्म खुला गरिने भएको हो। जिल्ला प्रशासन कार्यालय चितवनले यात्रुलाई असुविधा परेको गुनासोका आधारमा सोमबारबाट लागू हुने गरी कार्यतालिका संशोधन […] The post मुग्लिन-नारायणगढ सडक खण्ड बन्द",
+   "published": "2026-12-13T11:18:41+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "6c353535ff1e18bc",
+   "title": "जलवायु परिवर्तनः एल निनोले बढायो वैज्ञानिकहरुको चिन्ता, भयंकर गर्मी अनुमान",
+   "url": "https://insurancekhabar.com/climate-change-el-nino-raises-scientists-concerns-severe-heat-forecast/",
+   "summary": "काठमाडौं । विश्वव्यापी तापक्रमले जलवायु इतिहासमा नयाँ र चिन्ताजनक रेकर्ड कायम गरेको छ। युरोपको कोपर्निकस जलवायु परिवर्तन सेवाका अनुसार नोभेम्बर २०२६ मा पृथ्वीको औसत सतह तापक्रम १८५०–१९०० को औसत औद्योगिक–पूर्व स्तरभन्दा २.०५ डिग्री सेल्सियस बढी थियो। यो पहिलोपटक हो कि एक महिनाका लागि विश्वव्यापी तापक्रमले यो आधारभूत रेखालाई २ डिग्री सेल्सियसले पार गरेको छ। यो […]",
+   "published": "2026-12-13T11:16:00+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "af8f29984f6b7176",
+   "title": "चार महिनापछि युनाइटेड अजोडले पायो नयाँ नेतृत्व, पोखरेल सीईओ नियुक्त",
+   "url": "https://bankingkhabar.com/archives/171277",
+   "summary": "बैंकिङ खबर / करिब चार महिनादेखि प्रमुख कार्यकारी अधिकृत (सीईओ) को नेतृत्व परिवर्तनको प्रक्रियामा रहेको युनाइटेड अजोड इन्स्योरेन्स लिमिटेडले नयाँ नेतृत्व पाएको छ । कम्पनीको सञ्चालक समितिले प्रद्युम्न पोखरेललाई प्रमुख कार्यकारी अधिकृतमा नियुक्त गर्ने निर्णय गरेको हो । कम्पनीको मंसिर २५ गते शुक्रबार बसेको सञ्चालक समिति बैठकले पोखरेललाई सीईओ नियुक्त गर्ने निर्णय गरेको हो । यससँगै […] The post चार महिन",
+   "published": "2026-12-13T11:10:52+00:00",
+   "source": "bankingkhabar",
+   "source_name": "Banking Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "e4fa4c37e485d5ba",
+   "title": "यूनाइटेड अजोड इन्स्योरेन्सको सिइओमा प्रद्युम्न पोखरेल नियुक्त",
+   "url": "https://arthasarokar.com/2026/12/pradyumna-pokharel-appointed-as-ceo-of-united-azod-insurance.html",
+   "summary": "काठमाडौँ । यूनाइटेड अजोड इन्स्योरेन्स लिमिटेडको प्रमुख कार्यकारी अधिकृत (सिइओ)मा प्रद्युम्न पोखरेल नियुक्त भएका छन् । कम्पनीको शुक्रबार बसेको सञ्चालक समितिको बैठकले पोखरेललाई सिइओ नियुक्त गर्ने निर्णय गरेको हो । पोखरेलसँग बैंकिङ क्षेत्रमा काम गरेको ३५ वर्षको अनुभव छ । उनले सन् १९९१ मा नबिल बैंकबाट बैंकिङ करियर सुरु गरेका थिए । उनले सन् २०१० Continue reading \"यूनाइटेड अजोड इन्स्योरेन्सको सिइओमा प्र",
+   "published": "2026-12-13T10:58:36+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "2fbf972e9253e564",
+   "title": "अस्ट्रेलियामा भीषण साइबर हमला: बैंकदेखि सुपरमार्केटसम्म निशानामा, वित्तीय प्रणाली संकटमा",
+   "url": "https://clickmandu.com/2026/12/512039.html",
+   "summary": "एजेन्सी । अस्ट्रेलियामा पछिल्लो दुई सातायता कम्तीमा २० वटा प्रमुख कम्पनी र दुई सरकारी विभागमाथि भीषण साइबर आक्रमण भएपछि देशभर चिन्ता र आक्रोश फैलिएको छ । प्रभावित हुनेहरूमा प्रमुख चार बैंकमध्येको एक नेसनल अस्ट्रेलिया बैंक (एनएबी), सुपरमार्केट दिग्गज वुल्वर्थ्स, अस्ट्रेलिया पोस्ट, हार्डवेयर चेन बनिङ्स, मोनास आईभीएफ, होटल तथा स्वास्थ्य कम्पनीहरू र शुक्रबारसम्ममा संघीय महान्यायाधिवक्ताको विभागसमेत […",
+   "published": "2026-12-13T10:44:49+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "f231cfd76c7e4ffa",
+   "title": "वीर अस्पतालमा अध्याधिक दुर्गन्ध, सफाइको जिम्मा पाएको कम्पनीका सुपरभाइजरलाई गृहमन्त्रीले शौचालयमा थुने !",
+   "url": "https://arthasarokar.com/2026/12/excessive-stench-at-veer-hospital-supervisor-of-the-company-responsible-for-cleaning-was-locked-in-the-toilet-under-the-home-ministers-instructions.html",
+   "summary": "काठमाडौँ । गृहमन्त्री सुधन गुरुङले वीर अस्पतालको सरसफाइको जिम्मा लिएको कम्पनीका सुपरभाइजरलाई शौचालयमै थुनिदिएका छन् । इन्फोटेक कम्पनीका सुपरभाइजरलाई गृहमन्त्रीको निर्देशनमा अस्पतालको शौचालयमै थुनिएको हो । ती सुपरभाइजरलाई आधा घण्टा अस्पतालको बाथरुममा थुनिएको अस्पताल स्रोतले बताएको छ । स्रोतका अनुसार सरसफाइको जिम्मा लिए पनि सरसफाइमा ध्यान नदिएको पाइएपछि गृहमन्त्रीको निर्देशनमा उनलाई शौचालयमा थुनिएको",
+   "published": "2026-12-13T10:41:02+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "4c5c6156f3944841",
+   "title": "माछापुच्छ्रे दौडमा सुमन कुलुङ र पुष्पा शेर्मालाई ४२ किलोमिटरको उपाधि",
+   "url": "https://bizmandu.com/content/20261213161619.html",
+   "summary": "काठमाडौं। माछापुच्छ्रे बैंक र हिमालयन ट्रेल रनिङको संयुक्त आयोजनामा पोखरामा सम्पन्न ‘माछापुच्छ्रे दौड २०२६’ मा ५४९ भन्दा बढी धावकले सहभागिता जनाएका छन्। शनिबार आयोजित प्रतियोगितामा ४२, २१, १२ र ५ किलोमिटर गरी चार विधामा महिला तथा पुरुष धावकले प्रतिस्पर्धा गरेका थिए। ४२ किलोमिटर पुरुषतर्फ सुमन कुलुङले ३ घण्टा ३९ मिनेट ५० सेकेन्डमा दूरी पूरा गर्दै […] The post माछापुच्छ्रे दौडमा सुमन कुलुङ र पुष्पा ",
+   "published": "2026-12-13T10:31:19+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "6ce4bc770400f34b",
+   "title": "सार्वभौम ऋण संकट, वित्तीय दमन र सुनचाँदी बजारको गतिशीलता",
+   "url": "https://clickmandu.com/2026/12/512025.html",
+   "summary": "एजेन्सी । सन् २०२६ मा अमेरिकाको कुल राष्ट्रिय ऋण ४०० खर्ब डलर नाघे पनि सुरक्षित लगानीको माध्यम मानिने सुनचाँदीको मूल्यमा भारी गिरावट आएको छ । सामान्यतया सरकारी ऋण बढ्दा सुनको मूल्य उकालो लाग्नुपर्ने अपेक्षा गरिन्छ तर सार्वभौम ऋण संकटको अर्थशास्त्रले दुई फरक चरणमा काम गर्छ । पहिलो चरणमा ऋणदाताहरूले उच्च जोखिमबापत बढी प्रतिफल माग गर्दा […]",
+   "published": "2026-12-13T10:28:11+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "ee1f7142751cfb80",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "summary": "Comments",
+   "published": "2026-12-12T21:18:38+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "d5dcd0e4ed406aae",
+   "title": "The first week of 23/5 overnight trading",
+   "url": "https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading",
+   "summary": "Comments",
+   "published": "2026-12-11T14:56:38+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "bc42fed9de94884f",
+   "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+   "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+   "summary": "Comments",
+   "published": "2026-12-10T15:54:36+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "8dd1b97f1ea8113b",
+   "title": "नारायणगढ–मुग्लिन सडक अब दिउँसो ३० मिनेट खुल्ने, बन्द हुने समय संशोधन",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133528",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "fecbc2056b62e6e4",
+   "title": "प्रतिरोध क्षेत्र नजिक दोल्ती पावर, हेरौँ कम्पनी विश्लेषण",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133524",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "bd44c91d0b81f89f",
+   "title": "पार्टीलाई एकतावद्ध बनाएर अघि बढाउँछुः डा. शशांक कोईराला",
+   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133527",
+   "summary": "",
+   "published": null,
+   "source": "merolagani",
+   "source_name": "Merolagani",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "7a873e0fe339f0f6",
+   "title": "बैंक/बिमा/स्टक प्रद्युम्न पोखरेल युनाइटेड अजोड इन्स्योरेन्सको सिइओ नियुक्त",
+   "url": "https://www.setopati.com/kinmel/banking/404757",
+   "summary": "",
+   "published": null,
+   "source": "setopati",
+   "source_name": "Setopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
+   "id": "a8a6e58fd99f64fc",
+   "title": "बैंक/बिमा/स्टक माछापुच्छ्रे दौड २०२६ सम्पन्न",
+   "url": "https://www.setopati.com/kinmel/banking/404756",
+   "summary": "",
+   "published": null,
+   "source": "setopati",
+   "source_name": "Setopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-14",
+   "is_new": true
+  },
+  {
    "id": "8c8a8873829d22fc",
    "title": "नाफिजको नेतृत्वमा खेमराज श्रेष्ठ, यस्तो बन्यो नयाँ कार्यसमिति",
    "url": "https://bankingkhabar.com/archives/171272",
@@ -982,7 +1892,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "df2361fc5c987697",
@@ -996,7 +1906,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "64182cf26d7f26da",
@@ -1010,7 +1920,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "254ca73b259c9cbe",
@@ -1024,7 +1934,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0df1016c453548a4",
@@ -1038,7 +1948,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fb312d223c63ebe6",
@@ -1052,7 +1962,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2420549ead3a918c",
@@ -1066,7 +1976,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "30585ddb0e8248df",
@@ -1080,7 +1990,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d06ddfa179150fc4",
@@ -1094,7 +2004,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "06ca5d955a51c094",
@@ -1108,7 +2018,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3aa6c636432a77c7",
@@ -1122,7 +2032,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f633afce55226a5a",
@@ -1136,7 +2046,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "929cb4d1dd19906c",
@@ -1150,7 +2060,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b7c0875b88d71c84",
@@ -1164,7 +2074,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "89421c148087d652",
@@ -1178,7 +2088,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b03e90408f874f31",
@@ -1192,7 +2102,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aeb4f8f18e00cd0c",
@@ -1206,7 +2116,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c2e8258edf70724d",
@@ -1220,7 +2130,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ddce24791934afed",
@@ -1234,7 +2144,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "834bb4e7ca493893",
@@ -1248,7 +2158,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7f97bd2c220f1142",
@@ -1262,7 +2172,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2cac925f128fea15",
@@ -1276,7 +2186,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e028966027c9b20a",
@@ -1290,7 +2200,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "27111031b65f897a",
@@ -1304,7 +2214,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d9c0cee44d008242",
@@ -1318,7 +2228,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "38b56fc888a8da56",
@@ -1332,7 +2242,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cc661a6b1ecce8aa",
@@ -1346,7 +2256,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ba33446bef0be648",
@@ -1360,7 +2270,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ae9de3d2dc7d5ec0",
@@ -1374,7 +2284,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aaa4fc20030e8b57",
@@ -1388,7 +2298,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "07f15667d5ffc911",
@@ -1402,7 +2312,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c7dfefae0b1c0a41",
@@ -1416,7 +2326,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8ca6c9f3c46af18d",
@@ -1430,7 +2340,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "67b0c9d7dae999d2",
@@ -1444,7 +2354,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4db20a3562aeda95",
@@ -1458,7 +2368,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "36fcdcc68230bfdc",
@@ -1472,7 +2382,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "044352a2d7d80922",
@@ -1486,7 +2396,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c5b47314106ed584",
@@ -1500,7 +2410,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9ad088dc46d262e2",
@@ -1514,7 +2424,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "57dc5c697fe4835f",
@@ -1528,7 +2438,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b996e01349088eac",
@@ -1542,7 +2452,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ac05fb98d9596301",
@@ -1556,7 +2466,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "12ec2c500a2b0661",
@@ -1570,7 +2480,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2d6c5d4bb0a8f8ec",
@@ -1584,7 +2494,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6cf2029cf74d34fe",
@@ -1598,7 +2508,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0e2b4ab727a79615",
@@ -1612,7 +2522,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b9116ee3f3dccadd",
@@ -1626,7 +2536,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "91d40e991a3f6e21",
@@ -1640,7 +2550,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "19cb0a7270378b20",
@@ -1654,7 +2564,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6fd36bbdecf1942f",
@@ -1668,7 +2578,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d1738a19a584e19a",
@@ -1682,7 +2592,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a120872fe3568106",
@@ -1696,7 +2606,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "53c0c006d1dbc6d1",
@@ -1710,7 +2620,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "68fdf1db916f3da4",
@@ -1724,7 +2634,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3a982759bb8387ef",
@@ -1738,7 +2648,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f093ba09b3d4b357",
@@ -1752,7 +2662,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "679382565d1f5e1f",
@@ -1766,7 +2676,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0fff09ca727b9f8d",
@@ -1780,7 +2690,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b9d45c58ba5a6fa1",
@@ -1794,7 +2704,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c3b25d6048e31061",
@@ -1808,7 +2718,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7d5704d07f7242f7",
@@ -1822,7 +2732,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "823369f21822ae5f",
@@ -1836,7 +2746,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3d2d6f776f43eca1",
@@ -1850,7 +2760,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7b624d213304cd55",
@@ -1864,7 +2774,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ec5519f183d7a6f9",
@@ -1878,7 +2788,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "957bd4cb2da7fdd4",
@@ -1892,7 +2802,7 @@
    "is_document": true,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5faa8bf25cb709a7",
@@ -1906,7 +2816,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d95f9d78343282c9",
@@ -1920,7 +2830,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cce5f057d9d72c1a",
@@ -1934,7 +2844,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c27eae513527e850",
@@ -1948,7 +2858,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "51591ad9207fe0dc",
@@ -1962,7 +2872,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "643a29c8fd1b31fc",
@@ -1976,7 +2886,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "36c802bf1b54a345",
@@ -1990,7 +2900,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9e819be5dd5ba0ac",
@@ -2004,7 +2914,7 @@
    "is_document": true,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "193c13be990071d2",
@@ -2018,7 +2928,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ee1018f779f54831",
@@ -2032,7 +2942,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ed49b77523ffc6c2",
@@ -2046,7 +2956,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0c7a6bfb74738c2d",
@@ -2060,7 +2970,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8c1aab9e06f68b9b",
@@ -2074,7 +2984,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bcdfe34ac9cafe46",
@@ -2088,7 +2998,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9d1ffb75bc4ac107",
@@ -2102,7 +3012,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3483ab90e7feaf81",
@@ -2116,7 +3026,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e07b6bf12ccbeab3",
@@ -2130,7 +3040,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1a1c988c9a9fc741",
@@ -2144,7 +3054,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9a348a52ed022687",
@@ -2158,7 +3068,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d17eb6454df5b833",
@@ -2172,7 +3082,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d05498c2e014a5d8",
@@ -2186,7 +3096,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b6c31bd98059450",
@@ -2200,7 +3110,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2e27502fc9e4b0f3",
@@ -2214,7 +3124,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "63ac7c9019b147c2",
@@ -2228,7 +3138,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e9d35cd896c28315",
@@ -2242,7 +3152,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "246054760df3305a",
@@ -2256,7 +3166,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9934ae8d93d11c30",
@@ -2270,7 +3180,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "65fcec0ff0c9f2d0",
@@ -2284,7 +3194,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "10862e49ca91c678",
@@ -2298,7 +3208,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "115ba2bbc8e29e69",
@@ -2312,7 +3222,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "73ca407a253bede8",
@@ -2326,7 +3236,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4a4bd27b8267a41c",
@@ -2340,7 +3250,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fa1f23e06c2bab3a",
@@ -2354,7 +3264,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e8f0192dce0e480e",
@@ -2368,7 +3278,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "117cfaf1e367cdcd",
@@ -2382,7 +3292,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cd3e8def23918cc0",
@@ -2396,7 +3306,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "04f68c414f78a25f",
@@ -2410,7 +3320,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4a5976a6fdfeba58",
@@ -2424,7 +3334,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "65bd3687dba3d923",
@@ -2438,7 +3348,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d35e461ae8b53532",
@@ -2452,7 +3362,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8dcf9ec783458642",
@@ -2466,7 +3376,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "10aa37ddeb830e8a",
@@ -2480,7 +3390,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b0257c1199b6af5",
@@ -2494,7 +3404,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0d68918f75debc1f",
@@ -2508,7 +3418,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "afe58fbb3b965174",
@@ -2522,7 +3432,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fc7acc521bd98e77",
@@ -2536,7 +3446,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "787ff5ed27c58091",
@@ -2550,7 +3460,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "df7784e85025668b",
@@ -2564,7 +3474,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6a50f9a5a08408c9",
@@ -2578,7 +3488,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f12aaf12e3989579",
@@ -2592,7 +3502,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d669ced28f51b4a1",
@@ -2606,7 +3516,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "626779d5a878d489",
@@ -2620,7 +3530,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1ba8daf03eb3c1a1",
@@ -2634,7 +3544,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "54084a32e70c5933",
@@ -6851,6 +7761,20 @@
    "is_new": false
   },
   {
+   "id": "8774abebbc1ea740",
+   "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+   "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+   "summary": "Comments",
+   "published": "2026-12-11T11:08:44+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
    "id": "d0f5e3c761850e5d",
    "title": "अर्थ मन्त्रालयमा ठूलो प्रशासनिक फेरबदल, भन्सार विभागका महानिर्देशकसहित ६ सहसचिव सरुवा",
    "url": "https://bankingkhabar.com/archives/171203",
@@ -8298,20 +9222,6 @@
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
    "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
    "published": "2026-12-09T19:24:38+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "id": "8774abebbc1ea740",
-   "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-   "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-   "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-   "published": "2026-12-09T19:11:57+00:00",
    "source": "arstechnica",
    "source_name": "Ars Technica",
    "category": "technology",
@@ -32468,2358 +33378,6 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-11-29",
-   "is_new": false
-  },
-  {
-   "id": "447d38e0f3c586b5",
-   "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-   "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-   "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]",
-   "published": "2026-11-28T17:15:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "f0ec8ed259bbc684",
-   "title": "This new sports app is designed specifically for women’s sports",
-   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-   "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-   "published": "2026-11-28T16:43:39+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6d3ab39f79b3372e",
-   "title": "Here’s what other Verge readers bought during Black Friday",
-   "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-   "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
-   "published": "2026-11-28T16:17:05+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "75d73ff37c5a2c01",
-   "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-   "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-   "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
-   "published": "2026-11-28T16:04:47+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b5ebb8d96146db3e",
-   "title": "संविधानले दियो निःशुल्क आधारभूत स्वास्थ्यको हक, सरकार भन्छ- बजेटले धान्दैन",
-   "url": "https://www.onlinekhabar.com/2026/11/2066578/the-constitution-provides-the-right-to-free-basic-healthcare-but-the-government-says-the-budget-cannot-cover-it",
-   "summary": "२२४ आधारभूत सेवा लक्षित पहुँचमा पुर्‍याउन वार्षिक ६५ अर्ब ८० करोड रुपैयाँ आवश्यक पर्ने तर हाल २२ अर्ब ४० करोड मात्रै खर्च भइरहेको देखाउँदै स्वास्थ्य मन्त्रालयको अध्ययनले बजेट सीमितताका कारण आधारभूत सेवालाई तीन प्राथमिकता समूहमा बाँडेर चरणबद्ध लागु गर्न सिफारिस गरेको छ।",
-   "published": "2026-11-28T15:43:02+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "46c6b302ef333501",
-   "title": "एमसीसी कम्प्याक्टको म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान",
-   "url": "https://www.onlinekhabar.com/2026/11/2066964/ministry-of-finance-granted-authority-to-extend-mcc-compact-by-one-year",
-   "summary": "अर्थ मन्त्रालय स्रोतका अनुसार मन्त्रिपरिषद्को बैठकले लागत नबढ्ने गरी एमसीसी कम्प्याक्ट अन्तर्गतका परियोजना सम्पन्न गर्ने म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान गरेको हो ।",
-   "published": "2026-11-28T15:42:02+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6b3455ff14b78f62",
-   "title": "बीमा प्राधिकरणका अध्यक्ष बने राष्ट्र बैंकको आइटी विभाग प्रमुख, दोहोरो संलग्नताले सुशासनमा चुनौती",
-   "url": "https://insurancekhabar.com/chairman-of-the-insurance-authority-appointed-head-of-rastra-banks-it-department-dual-involvement-poses-challenges-to-good-governance/",
-   "summary": "काठमाडौं । नेपाल सरकार मन्त्रिपरिषद् बैठकबाट कात्तिक १८ गते नेपाल बीमा प्राधिकरणको अध्यक्षमा नियुक्त भएका राजनविक्रम थापाले नेपाल राष्ट्र बैंकमा सूचना प्रविधि (आईटी) विभागको समेत जिम्मेवारी पाएका छन्। राष्ट्र बैंकको बहालवाला कार्यकारी निर्देशक पदमा रहँदै कात्तिक १९ गते अर्थमन्त्री डा. स्वर्णिम वाग्लेबाट शपथ लिएर काजमा प्राधिकरणको नेतृत्व सम्हाल्न पुगेका थापालाई गभर्नर डा. विश्वनाथ पौडेलले राष्ट्र ",
-   "published": "2026-11-28T15:20:47+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "cce4056b685ac8b9",
-   "title": "Almost every great Black Friday deal is still happening this weekend",
-   "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-   "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-   "published": "2026-11-28T15:17:57+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "3e8c787028d79f62",
-   "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-   "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-   "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves […]",
-   "published": "2026-11-28T15:13:51+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "f4a02f8652f21520",
-   "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-   "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-   "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can […]",
-   "published": "2026-11-28T14:03:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "e1cf3663122a48c9",
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-   "published": "2026-11-28T14:00:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "a977208ae7cc676c",
-   "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-   "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-   "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in […]",
-   "published": "2026-11-28T14:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "0934c3b9ea24d8c6",
-   "title": "एनपीएलका उत्कृष्ट नेपाली खेलाडी, ब्याटर, बलर र उदीयमान खेलाडी छैनन् नेपाली टोलीमा",
-   "url": "https://bizmandu.com/content/20261128193953.html",
-   "summary": "काठमाडौं। नेपाल क्रिकेट संघ (क्यान)ले विश्वकप क्वालिफायर प्लेअफका लागि टोली घोषणा गरेको छ। ८ टोली सहभागी रहने यो प्लेअफमा शीर्ष चार टोलीले ग्लोबल क्वालिफायरमा स्थान बनाउने छ। नेपाली टोली घोषणा हुँदा नेपाल प्रिमियर लिग (एनपीएल)का विभिन्न विधाका उत्कृष्ट खेलाडी टोलीमा परेनन्। एनपीएलको उत्कृष्ट खेलाडी बन्दै कार, सर्वाधिक विकेट लिने खेलाडी बन्दै मोटरसाइकल रिजन ढकाल थिए। […] The post एनपीएलका उत्कृष्ट ",
-   "published": "2026-11-28T13:54:53+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b12f01a3bfa32c02",
-   "title": "रामेछापका ६४ वडाको २२६ गाउँबस्तीमा ‘जनतामाझ जनप्रतिनिधि’ कार्यक्रमको पहिलो चरण सम्पन्न",
-   "url": "https://insurancekhabar.com/the-first-phase-of-the-peoples-peoples-representative-program-was-completed-in-226-villages-across-64-wards-of-ramechhap/",
-   "summary": "काठमाडौं । रामेछापका आठवटै स्थानीय तहका ६४ वटै वडा तथा करिब २२६ गाउँबस्ती समेटिएको ‘जनतामाझ जनप्रतिनिधि’ कार्यक्रमको पहिलो चरण सफलतापूर्वक सम्पन्न भएको छ। प्रतिनिधिसभा सदस्य तथा सङ्घीय संसद्को अर्थ समिति सभापति डा। कृष्णहरि बुढाथोकीले विगत छ महिनादेखि सञ्चालन गर्दै आएको उक्त अभियानमार्फत जिल्लाका विभिन्न गाउँबस्तीमा पुगेर नागरिकसँग प्रत्यक्ष भेटघाट, अन्तरक्रिया र छलफल गरेका हुन्। रामेछापबाट […]",
-   "published": "2026-11-28T13:33:23+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b29d3ae3ce9b3129",
-   "title": "सम्पत्ति व्यवस्थापन कम्पनीसम्बन्धी कानुनको मस्यौदा अड्कियो अर्थमा, स्वर्णिमको घोषणा अलपत्र!",
-   "url": "https://bizmandu.com/content/20261128190001.html",
-   "summary": "काठमाडौं। बैंक तथा वित्तीय संस्थामा थुप्रिएको गैरबैंकिङ सम्पत्ति व्यवस्थापनका लागि पुसभित्र कम्पनी सञ्चालनमा ल्याउने घोषणा गरेको सरकारले कानुनको मस्यौदा भने अड्काएर राखेको छ। सम्पत्ति व्यवस्थापन कम्पनी स्थापना सम्बन्धी कानुनको मस्यौदा तयार पारेर नेपाल राष्ट्र बैंकले डेढ महिनाअघि नै अर्थ मन्त्रालयमा बुझाएकामा अहिलेसम्म कुनै प्रगति नभएका कारण अर्थमन्त्री स्वर्णिम वाग्लेको घोषणा अलपत्र पर्ने देखिएको ",
-   "published": "2026-11-28T13:15:01+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "f770eb5e414cec76",
-   "title": "झापा-इलाम सीमा क्षेत्रको जंगलमा प्रहरीले फेला पार्‍यो साढे १९ टन फर्सीको बियाँ",
-   "url": "https://bizmandu.com/content/20261128184832.html",
-   "summary": "काठमाडौं। झापा र इलामको सीमा क्षेत्रस्थित जंगलबाट सशस्त्र प्रहरीले करिब साढे १९ टन फर्सीको बियाँ बरामद गरेको छ। मेची नगरपालिका-१ स्थित भालुखोपको जंगलबाट प्रहरीले १९ हजार ४०० किलोग्राम फर्सीको बियाँ बरामद गरेको हो। सशस्त्र प्रहरीले शनिबार विशेष सूचनाका आधारमा उक्त परिमाणको फर्सीको बियाँ फेला पारेको हो। ४८५ बोरामा राखिएको बियाँ जंगल क्षेत्रमा बेवारिसे अवस्थामा लुकाएर […] The post झापा-इलाम सीमा क्षे",
-   "published": "2026-11-28T13:03:32+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "51af615098934b07",
-   "title": "Here’s how to make that new Black Friday TV look its best",
-   "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-   "summary": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
-   "published": "2026-11-28T13:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b078b081ec184679",
-   "title": "एमसीसी परियोजनाको कार्यान्वयन अवधि एक वर्ष थप्ने सरकारको निर्णय, थप खर्च नलाग्ने",
-   "url": "https://bizmandu.com/content/20261128183024.html",
-   "summary": "काठमाडौं। सरकारले मिलेनियम च्यालेन्ज अकाउन्ट नेपाल (एमसीए-नेपाल) अन्तर्गत संचालन भइरहेका परियोजनाको समयसीमा १ वर्ष बढाउने निर्णय गरेको छ। यो अवधि थप्दा सरकारलाई अतिरिक्त आर्थिक भार नपर्ने जनाइएको छ। परियोजनाको वास्तविक कार्यान्वयन अवधि भने ५ वर्ष नै रहनेछ। सरकारले गरेको निर्णयबारे अमेरिकी मिलेनियम च्यालेन्ज कर्पोरेसन (एमसीसी) लाई जानकारी दिन अर्थ मन्त्रालयलाई जिम्मेवारी दिइएको छ। केही साताअघि […] ",
-   "published": "2026-11-28T12:45:24+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "0275dbe669caba0e",
-   "title": "विश्वकप क्वालिफायर प्लेअफका लागि नेपाली टोलीको घोषणा, सोमपाल छैनन्, यस्तो छ टोली",
-   "url": "https://bizmandu.com/content/20261128180808.html",
-   "summary": "काठमाडौं। आईसीसी क्रिकेट विश्वकप क्वालिफायर प्लेअफका लागि नेपाली टोलीको घोषणा भएको छ। नेपाल क्रिकेट संघ (क्यान)ले सन्दीप लामिछानेको कप्तानीमा १५ सदस्यीय टोली घोषणा गरेको हो। टोलीमा एनपीएलमा उत्कृष्ट प्रदर्शन गरेका राशिद खान र अभिशेष गौतमले स्थान बनाउँदा नेपाली टोलीका अनुभवी खेलाडी सोमपाल कामी छैनन्। यसअघि राइजिङ स्टार्स एसिया कपमा पनि उनी चोटका कारण थिएनन्। ८ […] The post विश्वकप क्वालिफायर प्लेअफ",
-   "published": "2026-11-28T12:23:08+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "4d8cbf2e675b819c",
-   "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-   "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-   "summary": "Kindles are getting costlier faster than they're getting better.",
-   "published": "2026-11-28T12:00:20+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "eaff34f7f336d475",
-   "title": "शिखर इन्स्योरेन्सलाई लगातार दोस्रो वर्ष साफा ‘सर्टिफिकेट अफ मेरिट’ अवार्ड",
-   "url": "https://insurancekhabar.com/shikhar-insurance-receives-safa-certificate-of-merit-award-for-the-second-consecutive-year/",
-   "summary": "काठमाडौं । शिखर इन्स्योरेन्स कम्पनी लिमिटेडले ‘साउथ एसियन फेडेरेसन अफ एकाउन्टेन्ट्स’ (साफा) द्वारा निर्जीवन बीमा विधामा ‘सर्टिफिकेट अफ मेरिट’ प्राप्त गरेको छ। बेस्ट प्रिजेन्टेड एनुअल रिपोर्ट अवार्ड्स, इन्टिग्रेटेड रिपोर्टिङ अवार्ड्स तथा कर्पोरेट गभर्नेन्स डिस्क्लोजर २०२५ अन्तर्गत यो.सम्मान् प्राप्त गरेको हो व बंगलादेशको ढाकामा आज आयोजित एक विशेष समारोहका बीच इन्स्योरेन्सका नायब महाप्रबन्धक सुरज रा",
-   "published": "2026-11-28T11:13:27+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b7088c534c0070c1",
-   "title": "कुश्मा पुगेर ऊर्जामन्त्री श्रेष्ठले भने- जलविद्युत् आयोजनामा स्थानीयको हक सुनिश्चित गर्छौँ",
-   "url": "https://bizmandu.com/content/20261128163805.html",
-   "summary": "पोखरा। ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले जलविद्युत् आयोजनामा स्थानीयको हक सुनिश्चितताका निम्ति आफ्नो मन्त्रालयले हरसम्भव प्रयत्न गर्ने बताएका छन्। राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा), पर्वत जिल्ला शाखाले शनिबार कुश्मामा आयोजना गरेको कार्यकर्ता भेटघाटमा उनले उक्त कुरा बताएका हुन्। सिँचाइ, कृषि उद्यम, स्थानीय जलविद्युत् आयोजनामा स्थानीयको हक तथा विपद् व्यवस्थापन लगायतका विषय सम्ब",
-   "published": "2026-11-28T10:53:05+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6d3bf3cd537baf59",
-   "title": "गौतमबुद्ध रंगशाला: फ्लडलाइट र प्यारापिट थप्न तीन महिनाभित्र लागत पेस गर्न मन्त्री लम्सालको निर्देशन",
-   "url": "https://clickmandu.com/2026/11/508359.html",
-   "summary": "चितवन । चितवनको निर्माणाधीन गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रंगशालालाई राति पनि अन्तर्राष्ट्रिय प्रतियोगिता सञ्चालन गर्न मिल्ने बनाउने तयारी अघि बढेको छ। रंगशालामा फ्लडलाइट जडान र प्यारापिट निर्माणका लागि आवश्यक लागत तयार गर्न भौतिक पूर्वाधारमन्त्री सुनिल लम्सालले निर्देशन दिएका छन्। तीन महिनाभित्र विस्तृत लागत अनुमान तयार गरेर मन्त्रालयमा पठाउन निर्देशन दिँदै उनले आवश्यक बजेट विनियोजन गर्ने प्र",
-   "published": "2026-11-28T10:41:56+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b7d1db4b620ead36",
-   "title": "खसीको मासु भन्दै बाख्रीको मासु बेच्ने ८ जना पक्राउ, ५६७ किलो मासु बरामद",
-   "url": "https://clickmandu.com/2026/11/508356.html",
-   "summary": "काठमाडौं । काठमाडौंमा खसीको मासु भन्दै बाख्री तथा पाठीको मासु बिक्री गरेको आरोपमा ८ जना पक्राउ परेका छन्। जिल्ला प्रहरी परिसर काठमाडौंका अनुसार शनिबार बिहान करिब ४ बजे काठमाडौं महानगरपालिका २८ स्थित टुकुचा खसी बजारमा बाख्री र पाठीको मासुलाई खसीको मासु भन्दै बिक्री गर्ने गरिएको सूचनाका आधारमा प्रहरीले चेकजाँच गरेको थियो। चेकजाँचका क्रममा ५६७ किलो […]",
-   "published": "2026-11-28T10:32:22+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "486dd12be72d66ff",
-   "title": "ढोरपाटनमा केन्द्रीय विद्युत् प्रसारण लाइन विस्तार, १८ करोडको लागतमा ३५ किमि",
-   "url": "https://bizmandu.com/content/20261128161557.html",
-   "summary": "बागलुङ। पर्यटकीय क्षेत्र ढोरपाटनमा केन्द्रीय विद्युत् प्रसारण लाइन विस्तार भएको छ। ढोरपाटन उपत्यका अब बिजुलीको राष्ट्रिय प्रसारण प्रणालीमा जोडिएको हो। बुर्तिबाङदेखि ढोरपाटनको नवी हुँदै छेन्तुङसम्म विस्तार गरिएको ११ केभी प्रसारण लाइन नियमित सञ्चालनमा आएको नेपाल विद्युत् प्राधिकरण बागलुङ वितरण शाखा प्रमुख दिलिप मरासिनीलेले जानकारी दिए। प्राधिकरणको १८ करोड रुपैयाँको लागतमा निर्माण गरिएको उक्त प्रसारण",
-   "published": "2026-11-28T10:30:57+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "8a20d40da4b87c48",
-   "title": "कर्णाली डेभलपमेन्ट बैंक जोगाउन राष्ट्र बैंकको नौलो योजना: दोषी संस्थापकको सेयर १ प्रतिशतमा झार्ने, निक्षेपकर्तालाई ८५ करोडको सेयर",
-   "url": "https://clickmandu.com/2026/11/508329.html",
-   "summary": "काठमाडौं । सर्वसाधारणको ४ अर्ब ६४ करोड रुपैयाँ निक्षेप अड्किएको कर्णाली डेभलपमेन्ट बैंकलाई बचाउन नेपाल राष्ट्र बैंकले बैंकिङ क्षेत्रमै नयाँ प्रयोग गर्न लागेको छ। बैंक डुबाउन भूमिका खेलेका संस्थापक तथा सञ्चालकको सेयर स्वामित्व १ प्रतिशतमा सीमित गरेर नयाँ पुँजी भित्र्याउने र निक्षेपकर्तालाई नै बैंकको सेयरधनी बनाउने रणनीति अघि सारिएको छ। यसका लागि बैंकको अधिकृत पुँजी […]",
-   "published": "2026-11-28T08:18:18+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "c6cb92a28bbd0250",
-   "title": "साढे दुई वर्षको ब्रेकपछि इन्स्योरेन्स इण्डष्ट्रिमा कमब्याक गर्दै विवेक झा",
-   "url": "https://insurancekhabar.com/vivek-jha-making-a-comeback-in-the-insurance-industry-after-a-two-and-a-half-year-break/",
-   "summary": "काठमाडौं । बैंकिङ क्षेत्रमा व्यक्तिगत ब्राण्ड बनाएका अनिल केशरी शाह जस्तै नेपालको जीवन बीमा क्षेत्रमा व्यक्तिगत ब्राण्ड बनाएका विवेक झा पुनः प्रमुख कार्यकारी अधिकृत (सीईओ) को भूमिकामा फर्किने भएका छन् । अब उनी एशियन लाइफ इन्स्योरेन्समा सीईओको भूमिकामा देखिने भएका हुन् । नेपाल लाइफबाट बाहिरिएको झण्डै ६ वर्ष र बीमकको सञ्चालक समितिबाट बाहिरिएको साढे २ […]",
-   "published": "2026-11-28T07:49:00+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ed673bb50cdde832",
-   "title": "केरुङको डेढ लाखको ढुवानी कोरलाबाट पाँच लाख, चिनियाँ सामानको मूल्य २० प्रतिशत बढ्यो",
-   "url": "https://bizmandu.com/content/20261128120158.html",
-   "summary": "काठमाडौं। प्रमुख दुई उत्तरी नाका चार महिनादेखि बन्द हुँदा चीनबाट जाडोयामका लागि आयात गरिने लुगा-कपडा लगायतका फेन्सी सामान महँगिएका छन्। तातोपानी र रसुवा नाका सञ्चालनमा नआएपछि व्यवसायीले मुस्ताङको कोरला नाका हुँदै सामान ल्याइरहेका छन्। लामो दूरी, महँगो ढुवानी भाडा र चिनियाँ मुद्रा युआनको मूल्यवृद्धिका कारण जाडोका सामानको मूल्य गत वर्षको तुलनामा २० प्रतिशतसम्म बढेको व्यवसायीले […] The post केरुङको ड",
-   "published": "2026-11-28T06:16:58+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "bf6f30542cb9ab7c",
-   "title": "एनपिएलको मुख्य प्रायोजक सिद्धार्थ बैंकका यी हुन् ठूला शेयरधनी, कसको स्वामित्व कति?",
-   "url": "https://insurancekhabar.com/these-are-the-major-shareholders-of-siddharth-bank-the-main-sponsor-of-npl-who-owns-how-much/",
-   "summary": "काठमाडौं । नेपाल प्रिमियर लिग (एनपिएल) को मुख्य प्रायोजक समेत रहेको सिद्धार्थ बैंक लिमिटेडमा ०.५ प्रतिशत वा सोभन्दा बढी शेयर स्वामित्व धारण गर्ने कुल ३५ जना शेयरधनीहरू रहेका छन्। ठूला शेयरधनीहरूमध्ये प्रुडेन्सियल इन्भेष्टमेण्ट कं. प्रा. लि. सबैभन्दा अगाडि रहेको छ, जसको बैंकमा ३.२३ प्रतिशत अर्थात ४७ करोड ८० लाख ८९ हजार ९ सय रुपैयाँ बराबरको […]",
-   "published": "2026-11-28T06:02:57+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "e5648e3ee129174e",
-   "title": "रुपाताल आयोजनामा पुगे ऊर्जामन्त्री श्रेष्ठ, विद्युत् चुहावट घटाउन र काठका पोल हटाउन निर्देशन",
-   "url": "https://bizmandu.com/content/20261128113424.html",
-   "summary": "गण्डकी। ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले शुक्रबार कास्कीको रूपाताल संरक्षण तथा एकीकृत विकास आयोजनाको अनुगमन गरेका छन्। उनलाई आयोजना व्यवस्थापनका तर्फबाट हालसम्म ६५ प्रतिशतभन्दा बढी भौतिक प्रगति भएको र आर्थिक वर्ष २०८५/८६ भित्र सम्पन्न गर्ने लक्ष्य लिइएको जानकारी गराइएको थियो। आयोजनास्थलमा देखिएको रुख कटानसम्बन्धी समस्या समाधान गरी आयोजनाको कामलाई थप गति दिन मन्त्रालयका तर्फबाट ",
-   "published": "2026-11-28T05:49:24+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ee483931527c72a2",
-   "title": "२९ करोडमा झर्‍यो कर्णाली बैंकको पुँजी, पाँच अर्ब पुर्‍याउन राष्ट्र बैंकले ल्यायो पुनर्पुँजीकरण योजना",
-   "url": "https://bizmandu.com/content/20261128112143.html",
-   "summary": "काठमाडौं । समस्याग्रस्त कर्णाली डेभलपमेन्ट बैंकमा भएको वित्तीय अपचलनपछि नेपाल राष्ट्र बैंकले बैंकको स्वामित्व संरचना नै परिवर्तन गर्ने गरी पुनर्संरचना योजना अघि सारेको छ। अपचलनमा संलग्न संस्थापक सेयरधनी तथा सञ्चालकको सेयर स्वामित्व एक प्रतिशतमा सीमित गरेर नयाँ लगानीकर्ता भित्र्याउने र बैंकको चुक्ता पुँजी पाँच अर्ब रुपैयाँ पुर्‍याउने रणनीति राष्ट्र बैंकले स्वीकृत गरेको हो। राष्ट्र बैंक […] The post",
-   "published": "2026-11-28T05:36:43+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "d23ee7c66868a250",
-   "title": "वरिष्ठ अर्थशास्त्री तथा पूर्वउपकुलपति प्रा.डा. सुवर्णलाल बज्राचार्य उज्यालो नेपाल पार्टीमा आबद्ध",
-   "url": "https://www.ratopati.com/story/608114/senior-economist-and-former-vice-chancellor-prof-dr-subarnalal-bajracharya-is-affiliated-with-ujjaya-nepal-party",
-   "summary": "काठमाडौँ । लुम्बिनी बौद्ध विश्वविद्यालयका पूर्वउपकुलपति, वरिष्ठ अर्थशास्त्री तथा विकास विज्ञ प्रा.डा. सुवर्णलाल बज्राचार्य उज्यालो नेपाल पार्टीको केन्द्रीय नेतृत्वमा आबद्ध भएका छन् । शिक्षा, अर्थतन्त्र, अनुसन्धान तथा संस्थागत सुशासनका क्षेत्रमा लामो अनुभव हासिल गरेका उनलाई पार्टी",
-   "published": "2026-11-28T04:55:54+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b743985ea60fad7e",
-   "title": "इनमको आरोप: १५ असोजसम्म बन्धक बनाइयो, चोलेन्द्र र गगनविरुद्ध बयान दिन धम्की दिइयो",
-   "url": "https://clickmandu.com/2026/11/508315.html",
-   "summary": "काठमाडौं । पूर्वप्रधानन्यायाधीश चोलेन्द्रशमशेर जबरासँगको सम्पर्कका कारण प्रहरी अनुसन्धानमा तानिएका ३० वर्षीय इनम सापकोटाले आफूलाई अज्ञातस्थलमा राखेर विभिन्न उच्चपदस्थ व्यक्ति तथा व्यवसायीविरुद्ध बयान दिन दबाब दिइएको आरोप लगाएका छन्। कांग्रेस सभापति गगन थापादेखि पूर्वप्रधानन्यायाधीश जबरा र व्यवसायीहरूसम्मको नाम लिएर बयान दिन धम्की दिइएको, आँखामा पट्टी बाँधेर मानसिक यातना दिएको र घर खानतलासीका क्रमम",
-   "published": "2026-11-28T04:52:14+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "f096ed6797c6a681",
-   "title": "सेतो चरा देखिएपछि मात्रै सुरू हुने नरदेवीको १२ वर्षे नाचको कथा",
-   "url": "https://www.setopati.com/social/403548",
-   "summary": "काठमाडौंको पुरानो बजार नरदेवीमा यति बेला त्यही शताब्दीयौं पुरानो परम्पराको रौनक छ। बाजागाजाको गुञ्जनबीच मुकुट, गरगहना र आयुधले सुसज्जित देवीदेवता डबलीमा ओर्लिन्छन्। उनीहरूको नाच हेर्न डबली वरिपरि सर्वसाधारणको भीड लाग्छ।",
-   "published": "2026-11-28T04:50:50+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ffe3356dfcbb1b31",
-   "title": "स्वास्थ्य व्यवसायी परिषद् नियमावली संशोधन गरिने",
-   "url": "https://www.ratopati.com/story/608111/health-professional-council-regulations-to-be-amended",
-   "summary": "काठमाडौँ । स्वास्थ्य तथा खाद्य स्वच्छता मन्त्रालय र आन्दोलनरत डेन्टल साइन्स हाइजेनिष्ट एसोसिएसन नेपालबिच भएको आठ बुँदे सहमतिसँगै नेपाल स्वास्थ्य व्यवसायी परिषद् नियमावली संशोधनको तयारी अगाडि बढाइने भएको छ। सहमतिअनुसार नेपाल स्वास्थ्य व्यवसायी परिषद् ऐन, २०५३",
-   "published": "2026-11-28T04:23:02+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ff5785f818ff856c",
-   "title": "दूधको मूल्य प्रतिलिटर ८० रूपैयाँ कायम गर्न किसानको माग",
-   "url": "https://www.setopati.com/social/403559",
-   "summary": "दूध उत्पादन किसानको जीविकोपार्जनसँगै ग्रामीण अर्थतन्त्र र राष्ट्रिय अर्थतन्त्रसँग पनि जोडिएकाले यसलाई गम्भीरतापूर्वक लिनुपर्ने बरालको भनाइ छ।",
-   "published": "2026-11-28T04:22:00+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "31997363e4ba7291",
-   "title": "नेपालमा अमेरिकी लगानी बढाउन कर प्रणालीको पूर्वानुमानयोग्यता र पारदर्शी कानुन आवश्यक: अमेरिकी दूतावास",
-   "url": "https://www.ratopati.com/story/608110/predictability-of-tax-system-and-transparent-laws-essential-to-increase-us-investment-in-nepal-us-embassy",
-   "summary": "काठमाडौँ । नेपालमा अमेरिकी लगानी तथा व्यापार विस्तारका लागि कर प्रणालीमा पूर्वानुमानयोग्यता, बौद्धिक सम्पत्ति अधिकारको संरक्षण र सार्वजनिक खरिद प्रक्रियामा पारदर्शिता आवश्यक रहेको अमेरिकी दूतावासले जनाएको छ । नेपालस्थित अमेरिकी दूतावासका उपप्रमुख स्कट अर्बोमले नेपाल–अमेरिका आर्थिक",
-   "published": "2026-11-28T04:18:58+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "2af015a92442f3c3",
-   "title": "दशमध्ये चारवटा उपचार सेवामा मात्र सरकारलाई लगानी अनुसारको उच्च प्रतिफल",
-   "url": "https://insurancekhabar.com/only-four-out-of-ten-treatment-services-provide-the-government-with-a-high-return-on-investment/",
-   "summary": "काठमाडौं । स्वास्थ्य तथा खाद्य स्वच्छता मन्त्रालयले प्रकाशन गरेको बेसिक हेल्थ सर्भिसेज विषयक प्रतिवेदनको भूमिकामा मूल्याङ्कन गरिएका अधिकांश उपचार सेवाहरू निकै किफायती रहेको दाबी गरिएको छ। तर, २०४ वटा उपचार सेवामध्ये जम्मा ८१ वटाको मात्र लागत प्रभावकारिता अनुमान गर्न सकिएको छ। तीमध्ये ६८ वटा सेवामा एक स्वस्थ जीवन वर्ष बचाउन लाग्ने खर्च प्रतिव्यक्ति कुल गार्हस्थ्य […]",
-   "published": "2026-11-28T04:17:18+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5a48001c9380741b",
-   "title": "धनकुटामा किबीबाट वाइन, किसानलाई बजार",
-   "url": "https://www.onlinekhabar.com/2026/11/2066761/wine-from-kibi-in-dhankuta-market-for-farmers",
-   "summary": "किसानका कम मूल्यमा बिक्री हुने र बजार नपाउने किबी प्रशोधन गरेर वाइन उत्पादन गरिएको हो । अहिले १५ करोडभन्दा बढी लगानी भएको छ ।",
-   "published": "2026-11-28T04:16:55+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "51604a41bd09c9fa",
-   "title": "गृहद्वारा ६ जिल्लाका सिडिओ सरुवा, अध्यागमनका डीजी तिवारी पुगे विपद् व्यवस्थापनमा",
-   "url": "https://bizmandu.com/content/20261128095132.html",
-   "summary": "काठमाडौं। गृहमन्त्रालयले पाँच जिल्लाका प्रमुख जिल्ला अधिकारी (सिडिओ)को सरुवा गरेको छI गृहमन्त्रालयले शुक्रबार नौ जना सहसचिवको सरुवा तथा पदस्थापन गर्दा ६ जिल्लाका प्रजिअ फेरिएका हुन्। प्रजिअ फेरिएका जिल्लामा पर्सा, सिन्धुपाल्चोक रामेछाप, दैलेख, महोत्तरी, प्यूठान छन्। गृहमन्त्रालयमा रहेका सहसचिव एकदेव अधिकारीलाई पर्सामा पठाइएको छ। त्यहाँ कार्यरत सहसचिव भोला दाहाललाई गृह तानिएको छ। सिन्धुपाल्चोक दीपक",
-   "published": "2026-11-28T04:06:32+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "c451a8fe5b9c3e1e",
-   "title": "दाना–चोकरको मूल्य २५ प्रतिशतले बढ्यो, किसानले तीन वर्षदेखि पाएनन् दूधको भाउ: प्रतिलिटर ८० रुपैयाँ माग",
-   "url": "https://clickmandu.com/2026/11/508308.html",
-   "summary": "पोखरा । पशुपालनमा लाग्ने खर्च निरन्तर बढ्दै जाने तर दूध बिक्रीबाट पाउने मूल्य तीन वर्षदेखि नबढेपछि कास्कीका दुग्ध उत्पादक किसानले आन्दोलनको चेतावनीसहित सरकारसँग नयाँ मूल्य निर्धारण गर्न माग गरेका छन्। दाना र चोकरको मूल्य मात्रै २५ प्रतिशतभन्दा बढी बढिसकेको अवस्थामा किसानले प्रतिलिटर ६८ देखि ७१ रुपैयाँसम्ममा दूध बेच्नुपरेको छ। उत्पादन लागत र श्रमको उचित मूल्य […]",
-   "published": "2026-11-28T04:05:08+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6be63c0fffefc03c",
-   "title": "ऊर्जामन्त्री श्रेष्ठले गरे विभिन्न आयोजनाको अनुगमन",
-   "url": "https://www.setopati.com/social/403558",
-   "summary": "हिउँदमा आन्तरिक विद्युत् उत्पादन, बढ्दो माग र अन्तरदेशीय विद्युत् व्यापारबीच तालमेल मिलाएर आपूर्ति व्यवस्थापन गर्नुपर्ने मन्त्री श्रेष्ठले बताए।",
-   "published": "2026-11-28T04:04:19+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6a580700f208deac",
-   "title": "उपत्यकाको खानेपानी र ढल व्यवस्थापन सुधार्न एडीबीले ५० मिलियन डलर ऋण दिने",
-   "url": "https://bizmandu.com/content/20261128092013.html",
-   "summary": "काठमाडौं। काठमाडौं उपत्यकाको खानेपानी तथा ढल व्यवस्थापन प्रणाली सुधारका लागि एसियाली विकास बैंक (एडीबी) ले ५० मिलियन अमेरिकी डलर (करिब ७ अर्ब रुपैयाँ) ऋण स्वीकृत गरेको छ। एडीबीले यससँगै सुधार कार्यक्रम कार्यान्वयनका लागि ७ लाख ५० हजार अमेरिकी डलर प्राविधिक सहायता अनुदानसमेत उपलब्ध गराउने भएको छ। एडीबीले बिहीबार स्वीकृत गरेको ‘काठमाडौं उपत्यका खानेपानी क्षेत्र सुधार […] The post उपत्यकाको खानेपानी ",
-   "published": "2026-11-28T03:35:13+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "8fadb7915e19e823",
-   "title": "अमेरिकी डलर साप्ताहिक वृद्धितर्फ उन्मुख",
-   "url": "https://www.ratopati.com/story/608106/us-dollar-headed-for-weekly-growth",
-   "summary": "न्युयोर्क । जोखिम लिने प्रवृत्तिमा सुधार आएपछि शुक्रबार अस्ट्रेलियन डलरसहित जोखिमप्रति संवेदनशील मुद्रा बलियो बनेका छन् भने अमेरिकी डलर साप्ताहिक वृद्धितर्फ उन्मुख रहेको छ। थ्याङ्क्सगिभिङ बिदापछि लगानीकर्ता बजारमा फर्किएर घटेका एआई सम्बद्ध सेयर खरिदमा केन्द्रित हुँदा",
-   "published": "2026-11-28T03:31:52+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "a7c4984799e4eac6",
-   "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-   "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-   "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
-   "published": "2026-11-28T03:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "880a426f1f88e0cb",
-   "title": "The absolute best Black Friday deals you can still get",
-   "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-   "summary": "Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new post, and this one will no longer be updated. Black Friday is nearly over, but many of this year’s best deals are still […]",
-   "published": "2026-11-28T03:28:32+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "7da9871cec97ff89",
-   "title": "इन्गेजमेन्टकै दिन विराटनगर पुगेका गृहमन्त्री गुरुङ मध्यरातसम्म स्कुटर चढेर सीमा क्षेत्र निरीक्षणमा",
-   "url": "https://bizmandu.com/content/20261128090815.html",
-   "summary": "विराटनगर। आफ्नो विवाहको इन्गेजमेन्टकै दिन पारेर शुक्रबार बेलुकी ७ बजे अचानक विराटनगर विमानस्थलमा अवतरण गरेका गृहमन्त्री सुधन गुरुङले राति नै स्कुटर चढेर सीमानाकाको अवलोकन गरेका छन्। प्रहरी स्रोतका अनुसार उनी शुक्रबार मध्यरातसम्म सीमानाकाको निरीक्षणमा थिए। आज (शनिबार) उनको जिल्ला प्रशासन कार्यालय र मोरङ कारागार जाने कार्यक्रम छ। जिल्ला प्रशासनका एक अधिकारीले ‘मन्त्रीज्यू आउने खबरले कार्यालयमा […] T",
-   "published": "2026-11-28T03:23:15+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "172244d5a14d19ea",
-   "title": "डलर, युरो र पाउण्डसँगै चिनियाँ युआन पनि बलियो, सुनचाँदीको मूल्यमा क्रमिक बढोत्तरी",
-   "url": "https://bizmandu.com/content/20261128080532.html",
-   "summary": "काठमाडौं। अमेरिकी डलर, युरोपियन युरोसँगै पाउण्ड स्टर्लिङ बढेको छ। प्रमुख तीन मुद्रा बलियो हुँदा नेपाली रुपैयाँका तुलनामा सबैजसो मुद्राको मूल्यमा बढोत्तरी छ। विश्वबजारमा गत साता एकाएक घटेर लगानीकर्तामाझ चिन्ता बढाएको सुनको भाउ पुनः क्रमिक बलियो हुन थालेको छ। पछिल्लो २४ घण्टामा ८५.३३ डलर बढ्दै प्रति औंस ३६५३.९७ भएको छ। चाँदी पनि २.२२ डलर बलियो हुँदै […] The post डलर, युरो र पाउण्डसँगै चिनियाँ युआन प",
-   "published": "2026-11-28T02:20:32+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "435bcee6fe6b8516",
-   "title": "We found 60-odd Black Friday deals we love for $100 or less",
-   "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-   "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]",
-   "published": "2026-11-28T01:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "c656bc5e677c3efe",
-   "title": "‘एन्टी–फासिस्ट इकोनोमिक्स’ समीक्षा: जनताको सहज जीवनयापन कसरी सुनिश्चित गर्ने ?",
-   "url": "https://clickmandu.com/2026/11/508213.html",
-   "summary": "काठमाडौं । समकालीन विश्व राजनीति र अर्थतन्त्र यतिबेला गहिरो अनिश्चितता र उथलपुथलको दोसाँधमा उभिएको छ । एकातिर निरन्तर बढ्दो महँगी, असमानता र जीवनयापनको संकटले आम नागरिकको दैनिकी कष्टकर बन्दै गएको छ भने अर्कोतिर लोकतान्त्रिक संस्थाहरूप्रतिको जनविश्वास खस्कँदै जाँदा विश्वभरि नै उग्रदक्षिणपन्थी र अधिनायकवादी प्रवृत्तिहरू बलियो हुँदै गइरहेका छन् । यस्तो संकटपूर्ण घडीमा प्रचलित बजारमुखी अर्थशास्त्रले [",
-   "published": "2026-11-28T01:26:47+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "574003e7d48161b0",
-   "title": "बैंकिङ सुधार र दिगो वित्तको अभ्यासमा योगदान पुर्‍याएका पौडेल बैंकर्स संघद्वारा सम्मानित",
-   "url": "https://bizmandu.com/content/20261128070952.html",
-   "summary": "काठमाडौं । बैंकर उपेन्द्र पौडेललाई सम्मानित भएका छन्। नेपालको बैंकिङ तथा वित्तीय क्षेत्रको विकास, आधुनिकीकरण र सुधारमा पुर्‍याएको योगदानको कदर गर्दै नेपाल बैंकर्स संघले सम्मान गरेको हो। पौडेलले नेपाल बैंकर्स संघको अध्यक्ष, नबिल बैंक लिमिटेडको अध्यक्ष, एनएमबि बैंक लिमिटेडको प्रमुख कार्यकारी अधिकृत तथा ग्लोबल एलायन्स फर बैंकिङ अन भ्यालुज (जीएबीभी) एसिया प्यासिफिकको क्षेत्रीय प्रतिनिधि लगायतका […] Th",
-   "published": "2026-11-28T01:24:52+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "2bbea62ef4d6f7c0",
-   "title": "१३ हजार फिटमाथि उडेको हेलिकप्टरबाट खस्ने‘एड्भेन्चर’को लोभलाग्दो मिसन",
-   "url": "https://bizmandu.com/content/20261128070037.html",
-   "summary": "काठमाडौं । पर्वतको ‘द क्लिफ’मा बन्जी गर्दा ‘भय’ नै भएन भन्ने मेरो गुनासोपछि पत्रकार विष्णुकान्त घिमिरेले भनेका थिए, ‘तपाईँ अब स्काइडाइभ गर्नुस्।’ एड्भेन्चरको सौखले मलाई चारपटक भोटेकोसीको खोच र एकपटक कालीगण्डीमा बन्जी गरायो। तीनपटक पोखराको आकाशमा प्याराग्लाइडिङ। तीन पटक खुम्बुको यात्रा। एकपटक कैलाश परिक्रमा पनि। ट्रेकिङसहित यस्ता सूचीहरू क्रमश: कट्दै गए पनि मेरो बकेट लिस्टमा […] The post १३ हजार फि",
-   "published": "2026-11-28T01:15:37+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b56099af7dc011d4",
-   "title": "म्याग्दीको सुर्केमेलामा सुन्तलाखेतीको लहर, नगदे बालीको आम्दानीमा किसान खुसी",
-   "url": "https://bizmandu.com/content/20261128063853.html",
-   "summary": "म्याग्दी। कुनै समय धान, कोदो, मकै र गहुँ फल्ने म्याग्दीको बेनी नगरपालिका–४ सुर्केमेलाका खेतबारी अहिले सुन्तलाका बगैँचामा परिणत भएका छन्। परम्परागत अन्नबालीबाट गुजारा चलाउन कठिन हुँदै गएपछि विकल्प खोजेका यहाँका किसानले सुन्तलाखेती अपनाएका हुन्। एउटै खेतबाट वर्षमा केही मुरी अन्न उत्पादन गर्ने किसान अहिले त्यही जमिनमा सुन्तला बेचेर लाखौँ रुपैयाँ आम्दानी गर्न थालेका छन्। सुन्तलाखेतीले […] The post म्य",
-   "published": "2026-11-28T00:53:53+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "78a379121ce525d9",
-   "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-   "url": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-   "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on electricity. It's called […]",
-   "published": "2026-11-28T00:02:49+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ffd6102cbd3eca76",
-   "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-   "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-   "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised […]",
-   "published": "2026-11-27T23:53:19+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "08090c4132d32553",
-   "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-   "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-   "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a […]",
-   "published": "2026-11-27T23:32:17+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "1aba3af649d6e839",
-   "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-   "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-   "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black Friday at Amazon, Best Buy, […]",
-   "published": "2026-11-27T23:32:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "cefd8ac719a33649",
-   "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-   "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-   "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the foreseeable future.\" In a statement posted on X, Playtronic said that […]",
-   "published": "2026-11-27T23:30:32+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "7dea9352759bea52",
-   "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-   "url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-   "summary": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. Watching them doesn’t feel all that different, but deciding which movie to watch feels less annoying; sifting through a movie collection on your shelf or in a storage binder is so much more fun […]",
-   "published": "2026-11-27T23:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6347eff2d34e12bd",
-   "title": "The new iPad Mini is getting its first major discount for Black Friday",
-   "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-   "summary": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for Black Friday. Right now, Amazon and Walmart are both selling the 2026 iPad Mini with Wi-Fi and […]",
-   "published": "2026-11-27T22:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "99a94eed187ad434",
-   "title": "‘गगन थापाविरुद्ध बोल्न धम्की र यातना दिइयो’ : इनम सापकोटाद्वारा मानव अधिकार आयोगमा उजुरी (पत्रसहित)",
-   "url": "https://www.ratopati.com/story/608070/threatened-and-tortured-for-speaking-out-against-gagan-thapa-inam-sapkota-files-complaint-with-human-rights-commission-with-letter",
-   "summary": "काठमाडौँ । नेपाली कांग्रेसका सभापति गगनकुमार थापालगायत शीर्ष नेता, व्यवसायी र पूर्वप्रधानन्यायाधीशविरुद्ध झुटा बयान दिन दबाब दिँदै शारीरिक तथा मानसिक यातना दिइएको दाबीसहित इनम सापकोटाले राष्ट्रिय मानव अधिकार आयोगमा उजुरी दर्ता गराएका छन् । आफू",
-   "published": "2026-11-27T18:22:33+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "1cdaaa4b0451c3a2",
-   "title": "‘यतीमा जन्ती’ : बेहुला–बेहुलीलाई निःशुल्क टिकट",
-   "url": "https://www.ratopati.com/story/608069/yetima-janti-free-tickets-for-the-bride-and-groom",
-   "summary": "काठमाडौँ । विवाहको मौसमलाई लक्षित गर्दै निजी क्षेत्रको वायुसेवा कम्पनी यती एयरलाइन्सले ‘यतीमा जन्ती’ नामक विशेष योजना सार्वजनिक गरेको छ । यस योजनाअन्तर्गत १५ जनाभन्दा बढीको समूह बुकिङ गर्दा बेहुला र बेहुलीलाई निःशुल्क हवाई टिकट",
-   "published": "2026-11-27T18:02:38+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "273ccc9bfa0fbe7d",
-   "title": "Here are the best Black Friday deals you can grab for $30 or less",
-   "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-   "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug will let you control the Christmas tree lights from your phone. You […]",
-   "published": "2026-11-27T17:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "accbff884df0ca5f",
-   "title": "The absolute best Black Friday deals we’ve found (so far)",
-   "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-   "summary": "This year’s Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can’t guarantee a deal you’ve had […]",
-   "published": "2026-11-27T17:07:08+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "2b6795cdaf4c0fca",
-   "title": "The best Black Friday deals Ars could find",
-   "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-   "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-   "published": "2026-11-27T17:05:37+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "8fb74649c498174b",
-   "title": "पश्चिम एसियामा तनाव चर्किएसँगै तेलको मूल्य फेरि बढ्यो",
-   "url": "https://www.ratopati.com/story/608064/oil-prices-rise-again-as-tensions-escalate-in-west-asia",
-   "summary": "सिएनएन । पश्चिम एसियामा सैन्य तनाव पुनः चर्किएपछि अन्तर्राष्ट्रिय बजारमा कच्चा तेलको मूल्य फेरि बढ्न थालेको छ । इरानसँग सम्बन्धित आक्रमण, साउदी अरबका तेल प्रशोधन केन्द्रमा भएका हमला र स्ट्रेट अफ होर्मुजमा तेल ट्याङ्करमाथि निरन्तर",
-   "published": "2026-11-27T16:37:53+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "17a7529a85916722",
-   "title": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear",
-   "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-   "summary": "Black Friday is one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised the cost of some of its most popular gear. Some […]",
-   "published": "2026-11-27T16:30:37+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "15b3595f5d3c4b2a",
-   "title": "कृष्णभीरको विकल्पसहित गोरखाका सडक आयोजनामा साढे ५ अर्ब बजेट",
-   "url": "https://www.ratopati.com/story/607957/home-ministers-power-budget-of-rs-55-billion-rained-in-gorkha-flood-hit-tuin-relies-on-it",
-   "summary": "काठमाडौँ । भोटेकोशी–त्रिशूली नदीमा आएको विनाशकारी बाढीले रसुवागढी नाकासहित रसुवा, नुवाकोट र धादिङको जनजीवन अस्तव्यस्त बनेको तीन महिना बितिसकेको छ। बाढीले बगाएका ३३ वटा पक्की पुलको नामनिसान छैन। घरबारविहीन पीडितले अझै स्थायी बास पाएका छैनन्",
-   "published": "2026-11-27T16:06:06+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5a605918a6e8da36",
-   "title": "सरकारले सेल्टर खाली गर्न निर्देशन दिएपछि सुकुमवासीहरू भयभित",
-   "url": "https://www.onlinekhabar.com/2026/11/2066243/slum-dwellers-panic-after-government-orders-evacuation-of-shelters",
-   "summary": "बोडेस्थित कृषि विकास बैंकको भवनमा अस्थायी सेल्टरमा बस्दै आएका सुकुमवासीलाई हट्न निर्देशन दिएपछि उनीहरु सरकारसँग रुष्ट बनेका छन् । बोडेमा बसेकालाई ठाउँ खाली गर्न उर्दी जारी भएपछि अन्य स्थानमा बसेकाहरू पनि संशकित बनेका छन् ।",
-   "published": "2026-11-27T15:51:32+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "fcebb5d6e991359e",
-   "title": "बाढीबाट बस्ती जोगाउन बिरुवा रोपियो, अहिले त्यही वन बन्दैछ समृद्धिको आधार",
-   "url": "https://www.onlinekhabar.com/2026/11/2066324/saplings-were-planted-to-protect-settlements-from-floods-and-now-that-forest-is-becoming-the-basis-for-prosperity",
-   "summary": "कुमरोजवासी कुनै समय बाढीको जोखिमले थातथलो नै छाड्नुपर्ने अवस्थामा पुगेका थिए । त्यही बाढीबाट जोगिन सुरु गरेको वृक्षरोपणलाई आज उनीहरूले आर्थिक समृद्धिको आधार बनाएका छन् ।",
-   "published": "2026-11-27T15:47:45+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "9a5a06046d32a38e",
-   "title": "साना व्यापारीका लागि ‘व्यवसाय सुरक्षा लघुबीमा’, १५० रुपैयाँमै व्यापार बन्दको क्षतिपूर्ति",
-   "url": "https://insurancekhabar.com/business-protection-microinsurance-for-small-traders-compensation-for-business-closures-as-early-as-150-rupees/",
-   "summary": "काठमाडौं । थोरै पूँजीमा आफैँ खटिएर व्यवसाय चलाउने लघु व्यवसायीका लागि नेपाल बीमा प्राधिकरणले ‘व्यवसाय सुरक्षा लघु बीमालेख’ जारी गरेको छ। बीमाङ्क रकमको १ प्रतिशतमात्रै शुल्क तिरेर यो योजनामा सहभागी हुन सकिनेछ। लघु व्यवसायीले १५ हजार, ३० हजार र ४५ हजार रुपैयाँ बीमाङ्क छनोट गर्न सक्नेछन्। जसका लागि क्रमशः १५०, ३०० र ४५० रुपैयाँ बीमाशुल्क […]",
-   "published": "2026-11-27T15:42:25+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "0b84a3d9f95b09c9",
-   "title": "कहाँ हरायो ८४ करोड ६८ लाख कित्ता कागजी सेयर ?",
-   "url": "https://www.onlinekhabar.com/2026/11/2066283/where-did-846-8-million-paper-shares-disappear-to",
-   "summary": "सेयर बजारमा हाल सूचीकृत कुल सेयर संख्या २० अर्ब ८७ करोड ८९ लाख ६३ हजार ६६६ कित्ता रहेको छ । तर त्यो सेयरमध्ये ८४ करोड ६८ लाख ४९ हजार २१५ कित्ता सेयरको अत्तोपत्तो छैन ।",
-   "published": "2026-11-27T15:40:21+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "d318260bc574ba65",
-   "title": "You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24",
-   "url": "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale",
-   "summary": "If you’re picking up any gifts that require AA batteries, it’s not a bad idea to buy a set you can keep using long after the holidays. Thankfully, you can currently get a 12-pack of Zepath’s rechargeable 3,000mWh AAs on Amazon with a charger for $23.99 ($8 off) for Black Friday, which is a new […]",
-   "published": "2026-11-27T15:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "d2ab4e1abae5d28f",
-   "title": "Apple’s AirPods Pro 3 are a whopping $100 off for Black Friday",
-   "url": "https://www.theverge.com/gadgets/1039978/airpods-pro-3-apple-earbuds-black-friday-2026-deal-sale",
-   "summary": "The AirPods Pro 3 are cheaper than ever. Despite receiving an early discount last week, Apple’s latest flagship wireless earbuds are still on sale for just $149 at Amazon, Best Buy, and Walmart. They originally sold for $249, but are commonly available for $199 outside major deal events. The best price that we’ve previously seen […]",
-   "published": "2026-11-27T15:15:28+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "633af8b720b04ec6",
-   "title": "ठेकेदार सम्पूर्ण जोखिम लघुबीमा प्रचलनमा, कति लाग्छ बीमाशुल्क",
-   "url": "https://insurancekhabar.com/contractor-full-risk-microinsurance-in-practice-how-much-insurance-charges-apply/",
-   "summary": "काठमाडौं । साना निर्माण कार्य गर्ने लघु व्यवसायीको जोखिम कम गर्न नेपाल बीमा प्राधिकरणले ‘ठेकेदार सम्पूर्ण जोखिम लघुबीमालेख’ कार्यान्वयनमा ल्याएको छ। यो योजनाले बहुवर्षीय सहित अधिकतम ५० लाख रुपैयाँसम्मका साना परियोजनालाई समेट्नेछ। यो बीमा गरेपछि निर्माण अवधिभर कार्यस्थलमा रहेका भवन, संरचना वा अन्य सामग्रीमा क्षति पुगेमा वा हराएमा बीमाङ्क बराबरकै क्षतिपूर्ति पाइनेछ। निर्माणका क्रममा तेस्रो […]",
-   "published": "2026-11-27T14:47:29+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "25d6318bdf5aa372",
-   "title": "मर्चेण्ट बैंकर्स संघको अध्यक्षमा नबिल इन्भेस्टमेन्ट बैंकिङ्गका जोशी",
-   "url": "https://insurancekhabar.com/joshi-of-nabil-investment-banking-as-president-of-the-merchant-bankers-association/",
-   "summary": "काठमाडौं । नेपाल मर्चेण्ट बैंकर्स संघको १७औँ वार्षिक साधारण सभाले नबिल इन्भेस्टमेन्ट बैंकिङ्ग लिमिटेडका प्रमुख कार्यकारी अधिकृत मनिष नारायण जोशीको अध्यक्षतामा नयाँ कार्य समिति चयन गरेको छ। शुक्रबार सम्पन्न साधारण सभाबाट चयन गरिएको कार्य समितिको उपाध्यक्ष दिपेश कुमार बैद्य (एनएमबी क्यापिटल लिमिटेड), महासचिव शिवान्त बहादुर पाँडे (एनआईएमबी एस क्यापिटल लिमिटेड), कोषाध्यक्ष पुष्प शर्मा (कुमारी क्यापिटल",
-   "published": "2026-11-27T14:32:09+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "897828748bde1a9f",
-   "title": "Buying a laptop right now is rough, but these Black Friday deals help",
-   "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-   "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last-gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. But thankfully, Black Friday can offer a tiny […]",
-   "published": "2026-11-27T14:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6601fd63ffa1d272",
-   "title": "इनम सापकोटाको जीवन रक्षाको माग गर्दै उनकी श्रीमतिले गुहारिन् मानव अधिकार आयोग",
-   "url": "https://insurancekhabar.com/inam-sapkotas-wife-appeals-for-protection-of-his-life-human-rights-commission/",
-   "summary": "काठमाडौं । प्रहरी हिरासतमा रहेका इनम सापकोटाको जीवन रक्षा र मानव अधिकार संरक्षणको माग गर्दै उनकी पत्नी कविता पाण्डेले शुक्रबार ललितपुरस्थित राष्ट्रिय मानव अधिकार आयोगमा निवेदन दर्ता गराएकी छन्। काठमाडौँ जिल्लाको बुढानीलकण्ठ नगरपालिका वडा नं २ निवासी सापकोटाको तर्फबाट नेपालको संविधानको धारा २४९ तथा राष्ट्रिय मानव अधिकार आयोग ऐन, २०६८ को दफा १० बमोजिम उक्त […]",
-   "published": "2026-11-27T14:28:01+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b9bea5e02469b014",
-   "title": "दीर्घ रोग र मानसिक स्वास्थ्य उपचार सेवा : सरकारलाई घच्घच्याइरहेको अदालतको आदेश",
-   "url": "https://insurancekhabar.com/chronic-illness-and-mental-health-treatment-services-court-order-pressuring-the-government/",
-   "summary": "काठमाडौं । खोप र प्रसूति (आमा तथा शिशु) सेवा नेपालमा वर्षौँदेखि चलिरहेको पुरानै संयन्त्रबाट सजिलै चलिरहेका छन्। तर, दीर्घ रोग र मानसिक स्वास्थ्य सेवाको हकमा त्यस्तो संरचना नै छैन। त्यसैले परिमार्जित आधारभूत स्वास्थ्य सेवा प्याकेज व्यवहारमा लागू गर्दा सबैभन्दा बढी चुक्ने सम्भावना यिनै दुई क्षेत्रमा देखिन्छ। यता, मानसिक स्वास्थ्यको पाटोमा त २०८१ सालमा सर्वोच्च अदालतले […]",
-   "published": "2026-11-27T14:03:05+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "291f00f67b29ea6e",
-   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-   "published": "2026-11-27T14:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "2dca59edf7009f07",
-   "title": "This gaming mouse should be a Logitech-killer, but it has one big flaw",
-   "url": "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions",
-   "summary": "When Keychron announced its $90 G6 HE gaming mouse, I immediately thought, \"Cool! A cheaper alternative to the pricey $180 Logitech G Pro X2 Superstrike.\" Logitech's innovation with the Superstrike is using magnetic Hall effect switches for a user-adjustable mouse click depth, with haptic vibrations mimicking the tactile click feel. The Keychron G6 HE, as […]",
-   "published": "2026-11-27T14:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "145e23766593f3c2",
-   "title": "हुन्डीको बदलिँदो स्वरूप : बैंक खातादेखि क्रिप्टोकरेन्सी सम्मको प्रयोग, युवा बढी संलग्न",
-   "url": "https://www.setopati.com/kinmel/economy/403544",
-   "summary": "अवैध रूपमा एक देशबाट अर्को देशमा पैसा पठाउन प्रयोग हुने हुन्डी कारोबारको स्वरूप फेरिँदै गएको नेपाल राष्ट्र बैंकको एक अध्ययनले देखाएको छ।",
-   "published": "2026-11-27T13:37:23+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "de0fb92007b01ef7",
-   "title": "The Oura Ring 5 just got its biggest discount ever for Black Friday",
-   "url": "https://www.theverge.com/gadgets/1041299/oura-ring-5-black-friday-2026-deal-sale",
-   "summary": "If you’ve been curious about smart rings but have been put off by their high price tags, Black Friday is a good time to consider giving one a try. That’s because the Oura Ring 5, which we consider the best smart ring you can buy, has dropped to an all-time low of $299 ($100 off) […]",
-   "published": "2026-11-27T13:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "631e01689c624830",
-   "title": "एनएफएलका तीन टोली किन्ने कर्पोरेट दौड टुंगियो, कुन-कुन कम्पनीले कतिमा मारे बाजी?",
-   "url": "https://bizmandu.com/content/20261127191007.html",
-   "summary": "काठमाडौं। नेपाल फुटबल लिग (एनएफएल) खेल्ने तीन टोली हात पार्न चलेको कर्पोरेट रेस सकिएको छ। यो प्रतिस्पर्धामा हिमालय टेलिभिजन, अल स्टार स्पोर्ट्स म्यानेजमेन्ट र एलाइड कन्टिनेन्टलले बाजी मारेका छन्। एनएफएलका अध्यक्ष कल्याण गुरुङका अनुसार २० टोलीले बोलपत्र पेस गरेकामा धरान, वीरगञ्ज र सुर्खेतका टोली छनोट भएका छन्। थप तीन नयाँ टोली छनोट भएसँगै एनएफएलको पहिलो […] The post एनएफएलका तीन टोली किन्ने कर्पोरे",
-   "published": "2026-11-27T13:25:07+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "4d59f99813458e84",
-   "title": "Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending",
-   "url": "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
-   "summary": "In most Grand Theft Auto games, and most open-world games for that matter, the world is left open for you to explore once the credits roll. It could be Los Santos or a twisted take on Manhattan, but the idea is that the main story is just one part of the experience. After that's done, […]",
-   "published": "2026-11-27T13:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "3cede2654dee0743",
-   "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-   "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
-   "published": "2026-11-27T13:00:00+00:00",
-   "source": "mittech",
-   "source_name": "MIT Technology Review",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5a150b09790c5aaa",
-   "title": "नेपाल बैंकर्स एशोसिएशनको अध्यक्षमा चुनिए ग्लोबल आइएमइका सीइओ रेग्मी",
-   "url": "https://insurancekhabar.com/regmi-ceo-of-global-ime-elected-as-president-of-the-nepal-bankers-association/",
-   "summary": "काठमाडौं । ग्लोबल आइएमइ बैंकका प्रमुख कार्यकारी अधिकृत (सीइओ) सुरेन्द्र राज रेग्मी नेपाल बैंकर्स एशोसिएशनको अध्यक्ष निर्वाचित भएका छन्। संघको शुक्रबार सम्पन्न ४० औं वार्षिक साधारण सभाबाट रेग्मी निर्विरोध निर्वाचित भएका हुन्। उनी यसअघि संघको उपाध्यक्ष थिए।",
-   "published": "2026-11-27T12:38:00+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "fb590f40c806954e",
-   "title": "बैंकदेखि वालेटसम्म फैलियो हुण्डी कारोबार, ५ वर्षमा २ अर्ब ७३ करोड रुपैयाँ जफत",
-   "url": "https://bizmandu.com/content/20261127181719.html",
-   "summary": "काठमाडौं। नेपालमा अवैध हुण्डीको कारोबार बैंक खाता, डिजिटल वालेट, रेमिटेन्स एजेन्ट हुँदै क्रिप्टोकरेन्सीसम्म फैलिएको पाइएको छ। राष्ट्र बैंकको वित्तीय सूचना इकाई (एफआईयू)ले सार्वजनिक गरेको प्रतिवेदन अनुसार कारोबारीले अन्य व्यक्तिका नाममा खोलिएका बैंक खाता, नक्कली कम्पनी र डिजिटल भुक्तानी प्रणाली प्रयोग गरेर हुण्डी गर्ने गरेको पाइएको हो। एफआईयूको प्रतिवेदन अनुसार पछिल्लो ५ वर्षमा हुण्डीसम्बन्धी १९० व",
-   "published": "2026-11-27T12:32:19+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "432fdc10c9e6e103",
-   "title": "एटीएमबाट पैसा ननिस्किएर खाताबाट काटियो ? रकम फिर्ता पाउने यस्तो छ प्रक्रिया",
-   "url": "https://bankingkhabar.com/archives/170675",
-   "summary": "बैंकिङ खबर / एटीएमबाट रकम निकाल्न खोज्दा मेसिनले पैसा नदिने तर खाताबाट भने रकम काटिने समस्या कहिलेकाहीँ देखिने गरेको छ । यस्तो अवस्थामा धेरै ग्राहक अन्योलमा पर्ने गर्छन् । पैसा फिर्ता आउँछ कि आउँदैन, कहाँ उजुरी गर्ने र कति समयमा रकम खातामा फर्किन्छ भन्ने विषयमा ग्राहकलाई स्पष्ट जानकारी नहुन सक्छ । तर, एटीएमबाट नगद ननिस्किए […] The post एटीएमबाट पैसा ननिस्किएर खाताबाट काटियो ? रकम फिर्ता पाउने यस्त",
-   "published": "2026-11-27T12:24:59+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "3342fb812562bcd1",
-   "title": "टाटा पावरसँग विद्युत खरिद बिक्री प्रक्रिया होल्ड, जरिवाना तिर्नपर्ने भयले हच्किए दीर्घायु",
-   "url": "https://bizmandu.com/content/20261127180854.html",
-   "summary": "काठमाडौं। नेपाल विद्युत प्राधिकरणले भारतको ‍टाटा पावर ट्रेडिङ कम्पनी लिमिटेड (टीपीटीसीएल)मार्फत विद्युत खरिद बिक्री सम्झौता प्रक्रिया तत्कालका लागि होल्ड गरेको छ। प्राधिकरणका कार्यकारी निर्देशक दीर्घायुकुमार श्रेष्ठले सम्झौताको प्रक्रिया होल्ड गरेका हुन्। दीर्घायुले सम्झौताको फाइल तत्काल अगाडि नबढाउन विद्युत व्यापार विभागलाई निर्देशन दिएको स्रोतले बतायो। ‘हामीले खरिद प्रक्रिया अगाडि बढाएका थियौं। ",
-   "published": "2026-11-27T12:23:54+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "8511e8c4ee3ef103",
-   "title": "यामाहा फ्यासिनो १२५ एफआई हाइब्रिड स्कुटर नेपाली बजारमा, मूल्य ३ लाखदेखि ३.६० लाखसम्म",
-   "url": "https://bizmandu.com/content/20261127180516.html",
-   "summary": "काठमाडौं। यामाहाको नेपालका लागि आधिकारिक बिक्रेता एमएडब्लू राइड्सले बजारमा नयाँ स्कुटर ल्याएको छ। कम्पनीले यामाहा फ्यासिनो १२५ एफआई हाइब्रिड स्कुटर शुक्रबार सार्वजनिक गरेको छ। एमएडब्लूका संस्थापक विष्णु कुमार अग्रवालले एक समारोहबीच स्कुटर सार्वजनिक गरेका हुन्। यो स्कुटर नेपालमा ३ वटा भेरियन्टमा उपलब्ध रहेको कम्पनीले जनाएको छ। कम्पनीले फ्यासिनो ड्रमको मूल्य २ लाख ९९ हजार ९००, […] The post यामाहा फ्",
-   "published": "2026-11-27T12:20:16+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "445669ffac9a6381",
-   "title": "स्याफ्रुबेसीमा मंसिर मसान्तसम्म बेलिब्रिज सञ्चालनमा आउने, वारिपट्टि सकियो फाउन्डेसनको काम",
-   "url": "https://bizmandu.com/content/20261127175300.html",
-   "summary": "काठमाडौं। रसुवाको स्याफ्रुबेसीमा मंसिर मसान्तसम्म बेलिब्रिज सञ्चालनमा आउने भएको छ। बेलिब्रिज जडानका लागि पुलको वारितर्फ फाउन्डेसन निर्माणको काम सकिएको छ भने पारिपट्टि पुलको जग ढलानको काम अघि बढाइएको छ। पूर्वाधार विकासमन्त्री सुनिल लम्सालले अर्को शुक्रबारदेखि बेलिब्रिज जडानको काम सुरु गर्ने तालिका रहेको जानकारी दिए। ‘स्याफ्रुबेसीमा पुलको वारितर्फ फाउन्डेसन निर्माणको काम सकेका छौं। अब बेलिब्रिजका सा",
-   "published": "2026-11-27T12:08:00+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "148cf3ba05c3e75b",
-   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-   "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-   "published": "2026-11-27T12:05:01+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "74150f341a94aa51",
-   "title": "राष्ट्र बैंकको प्रतिवेदन: नेपालमा हुण्डी फस्टाउनुको ७ कारण",
-   "url": "https://clickmandu.com/2026/11/508290.html",
-   "summary": "काठमाडौं । मुलुकको औपचारिक बैंकिङ प्रणालीलाई नै चुनौती दिँदै समानान्तर अर्थतन्त्रका रूपमा हुण्डी कारोबार किन यति डरलाग्दो गरी फस्टाइरहेको छ ? सरकारले २०८१ पुस १८ मा हुण्डीलाई सम्पत्ति शुद्धीकरणको सम्बद्ध कसुर घोषणा गरी मुलुकी अपराध संहिताको दफा १२५क अन्तर्गत कठोर कानुनी प्रतिबन्ध लगाउँदा समेत यो अवैध सञ्जाल झन्–झन् ‘हाइटेक’ र संगठित बन्दै गएको छ । […]",
-   "published": "2026-11-27T11:48:57+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5e1617867376d94e",
-   "title": "सानिमा बैंकमा सर्जुकुमार थापा नायब प्रमुख कार्यकारी अधिकृतमा बढुवा, निरज बने सहायक सीइओ",
-   "url": "https://bizmandu.com/content/20261127173132.html",
-   "summary": "काठमाडौं। सानिमा बैंकले दुई वरिष्ठ कर्मचारीको बढुवा गरेको छ। बैंकको सञ्चालक समितिको बैठकले सर्जु कुमार थापालाई सहायक प्रमुख कार्यकारी अधिकृतबाट नायब प्रमुख कार्यकारी अधिकृतमा बढुवा गर्ने निर्णय गरेको हो। थापा सानिमा बैंकको स्थापनाकालदेखि नै बैंकिङ क्षेत्रमा कार्यरत छन्। उनले बीचमा करिब १० वर्ष माछापुच्छ्रे बैंकमा काम गरे। पछिल्लो दुई वर्षदेखि उनी सानिमा बैंकमा नै कार्यरत […] The post सानिमा बैंकमा",
-   "published": "2026-11-27T11:46:32+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "678868074ad2d564",
-   "title": "हुण्डीको अखडा बन्दै विद्यार्थी र गृहिणीको बैंक खाता",
-   "url": "https://clickmandu.com/2026/11/508288.html",
-   "summary": "काठमाडौं । कुनै समय कागजको चिट र आपसी विश्वासका भरमा चल्ने परम्परागत ‘हुण्डी’ कारोबार अहिले नेपालको औपचारिक बैंकिङ प्रणाली, डिजिटल वालेट, कनेक्ट–आईपीएस र अभौतिक मुद्रा (क्रिप्टोकरेन्सी) सँग गाँसिएर खतरनाक संगठित अपराधको सञ्जालमा रूपान्तरण भएको खुलासा भएको छ । नेपाल राष्ट्र बैंकअन्तर्गतको वित्तीय जानकारी एकाइले नोभेम्बर २०२६ मा सार्वजनिक गरेको ‘रणनीतिक विश्लेषण प्रतिवेदन, २०२६ (हुण्डी)’ ले […]",
-   "published": "2026-11-27T11:44:39+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5926eaee610fbb1e",
-   "title": "राष्ट्र बैंकद्वारा हुण्डीसम्बन्धी रणनीतिक विश्लेषण प्रतिवेदन सार्वजनिक: युवा र विप्रेषण सब-एजेण्ट बढी संलग्न",
-   "url": "https://clickmandu.com/2026/11/508284.html",
-   "summary": "काठमाडौं । नेपालमा हुने अवैध हुण्डी कारोबारमा २५ देखि ४४ वर्ष उमेर समूहका युवा, खुद्रा व्यापारी र रेमिट्यान्सका सब-एजेण्टहरूको संलग्नता बढी देखिएको छ । नेपाल राष्ट्र बैंक अन्तर्गतको वित्तीय जानकारी इकाई (एफआईयू-नेपाल) ले आज सार्वजनिक गरेको ‘स्ट्राटेजिक एनालाइसिस रिपोर्ट, २०२६: हुण्डी’ शीर्षकको रणनीतिक विश्लेषण प्रतिवेदनले यस्तो देखाएको हो। वित्तीय जानकारी इकाईको ‘गो-एएमएल’ प्रणालीमा सन् २०२५, […]",
-   "published": "2026-11-27T11:36:50+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "71013a56e2d6f215",
-   "title": "७० प्रतिशतको ज्यान नसर्ने रोगबाटै जान्छ, तर रोकथामको बजेट अत्यन्तै न्यून",
-   "url": "https://insurancekhabar.com/seventy-percent-die-from-non-communicable-diseases-but-prevention-budgets-are-extremely-low/",
-   "summary": "काठमाडौं । सन् २०२३ मा ७०.२ प्रतिशत मृत्यु नसर्ने रोग (एनसिडी) का कारण भएको छ। नसर्ने रोगमध्ये मुटु रोगका कारण मृत्यु हुनेको संख्या सातवटै प्रदेशमा सर्वाधिक रहेको छ। तर, रोगको यो भार अनुसारको खर्च भने पटक्कै छैन। सुर्ती, मदिरा र नसर्ने रोगको जोखिम कम गर्ने कार्यक्रमहरूले स्वास्थ्य प्रवर्द्धन बजेटको जम्मा १.४ प्रतिशत मात्र पाउँछन्। स्वास्थ्य […]",
-   "published": "2026-11-27T11:33:48+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "eef91c49a8f3f03a",
-   "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-   "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-   "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-   "published": "2026-11-27T11:30:04+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "aac28ecb6c943ab5",
-   "title": "अर्को साताबाट मार्जिन कारोबारको विवरण नेप्सेको वेबभसाइटमा, सबैले हेर्न सकिने",
-   "url": "https://insurancekhabar.com/details-of-margin-trading-from-next-week-on-nepses-website-available-for-all-to-view/",
-   "summary": "काठमाडौं । शेयर बजारको मार्जिन कारोबारसम्बन्धी विवरण अब नेपाल स्टक एक्सचेन्ज (नेप्से)को वेबसाइटमा हेर्न सकिने भएको छ। नेप्सेले आगामी साताबाट मार्जिन कारोबारको विवरण सबैले देख्ने गरी व्यवस्था मिलाएको हो। ‘यो फिचर नेप्सेले वेबसाइटमा व्यवस्था गरिसकेको छ। आगामी साताबाटै सबैले हेर्न सक्नुहुन्छ’, नेप्सेका प्रवक्ता मुराहरि पराजुलीले भने, ‘व्यक्तिगत तथ्यांक भने प्रकाशित हुने छैन। नेप्सेका अनुसार सूचीकृत [",
-   "published": "2026-11-27T11:25:05+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "14a423c42bbb3b43",
-   "title": "मार्जिन कारोबारको हिसाब अब सार्वजनिक हुने, लगानीकर्ताले नेप्सेको वेबसाइटबाटै हेर्न पाउने",
-   "url": "https://bankingkhabar.com/archives/170671",
-   "summary": "बैंकिङ खबर / नेपाल स्टक एक्सचेन्ज (नेप्से) ले सेयर बजारमा हुने मार्जिन कारोबारको विवरण दैनिक रूपमा सार्वजनिक गर्नुपर्ने व्यवस्था गरेको छ । यससँगै लगानीकर्ताले कुन कम्पनीको सेयरमा कति मार्जिन कारोबार भइरहेको छ भन्ने विवरण नेप्सेको वेबसाइटमार्फत हेर्न पाउने भएका छन् । नेप्सेको ‘मार्जिन कारोबार सुविधा सम्बन्धी कार्यविधि, २०८२’ मा मार्जिन कारोबारको विवरण सार्वजनिक गर्नुपर्ने व्यवस्था गरिएको […] The po",
-   "published": "2026-11-27T11:22:26+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "a52d67c93a15655e",
-   "title": "सानिमा बैंकका दुई सिनियर कर्मचारी थापा र ढकालको बढुवा",
-   "url": "https://clickmandu.com/2026/11/508278.html",
-   "summary": "काठमाडौं । सानिमा बैंकले दुई वरिष्ठ कर्मचारीको बढुवा गरेको छ । बैंकको सञ्चालक समितिको बैठकले सर्जु कुमार थापालाई सहायक प्रमुख कार्यकारी अधिकृतबाट नायब प्रमुख कार्यकारी अधिकृतमा बढुवा गर्ने निर्णय गरेको हो । त्यसैगरी, निरज ढकाललाई सहायक महाप्रबन्धकबाट सहायक प्रमुख कार्यकारी अधिकृतमा बढुवा गरिएको छ । थापाले सानिमा बैंकको स्थापनाकालदेखि नै बैंकिङ क्षेत्रमा काम गरेका थिए […]",
-   "published": "2026-11-27T11:11:12+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "07e5222dfa270de5",
-   "title": "नागढुंगा सुरूङमार्गमा यात्रा गर्न आवश्यक एनट्याग कार्ड सिद्धार्थ बैंकबाट लिन मिल्ने",
-   "url": "https://clickmandu.com/2026/11/508299.html",
-   "summary": "काठमाडौं । नागढुंगा सुरूङमार्गमा यात्रा गर्न आवश्यक एनट्याग कार्ड सिद्धार्थ बैंकबाट लिन मिल्ने भएको छ । सिद्धार्थ बैंकले सडक बोर्ड नेपालसँगको सहकार्यमा नागढुङ्गा–सिस्नेखोला सुरुङमार्ग भएर आवतजावत गर्ने निजी तथा व्यावसायिक चारपाङ्ग्रे सवारी साधनका लागि ‘एन–ट्याग’ सेवा सञ्चालनमा ल्याएको हो । सुरुङमार्गको टोल बुथमा नगद तिर्न सवारी साधन रोकेर लामो लाइन बस्नुपर्ने झन्झट अन्त्य गर्दै यात्रालाई […]",
-   "published": "2026-11-27T11:07:00+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "555e11e0dd12b4c9",
-   "title": "पूर्वमुख्यसचिव अर्यालमाथि अनुसन्धान गर्न प्रहरीलाई ४ दिनको म्याद",
-   "url": "https://arthasarokar.com/2026/11/police-given-4-days-to-investigate-former-chief-secretary-aryal.html",
-   "summary": "काठमाडौँ । पूर्वमुख्यसचिव एकनारायण अर्यालमाथि अनुसन्धान गर्न ४ दिनको म्याद दिइएको छ । काठमाडौँ जिल्ला अदालतले अर्यालमाथि अनुसन्धान गर्न प्रहरीको केन्द्रीय अनुसन्धान ब्युरो (सीआईबी)लाई ४ दिनको म्याद दिएको हो । योसँगै मलेसिया रोजगारीका नाममा भएको ठगी प्रकरणमा अर्यालमाथि अनुसन्धान गर्न सीर्आइबीलाई बाटो खुलेको छ । अर्याललाई सीआईबीले मोरङको विराटनगरस्थित नेपाल-भारत सीमा क्षेत्रबाट पक्राउ गरेको थियो Con",
-   "published": "2026-11-27T10:58:52+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "c21c5162bc3f072e",
-   "title": "श्रमिकको दैनिक ज्याला न्यूनतम १७४० रुपैयाँ तोकिएकामा निजी क्षेत्रको आपत्ति, ‘कहाँबाट ल्याएर दिने?’",
-   "url": "https://bizmandu.com/content/20261127164111.html",
-   "summary": "काठमाडौं। निजी क्षेत्रले अदक्ष श्रमिकको दैनिक ज्याला १७४० रुपैयाँ तोकेर सरकारले ल्याएको सार्वजनिक खरिदमा आबद्ध श्रमिकको पारिश्रमिक तथा सामाजिक सुरक्षासम्बन्धी कार्यविधिको विरोध गरेको छ। निजी क्षेत्रको प्रतिनिधिमूलक संस्था नेपाल उद्योग वाणिज्य महासंघ (एफएनसीसीआई)ले सरकारले हालै ल्याएको कार्यविधिले गम्भीर चुनौती खडा गर्ने भन्दै विरोध गरेको हो। एफएनसीसीआईका उपाध्यक्ष एवं रोजगारदाता परिषद्‍का सभापति प",
-   "published": "2026-11-27T10:56:11+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6d75abcaa09c9715",
-   "title": "Our 2027 Innovators Under 35 competition is now open",
-   "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-   "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…",
-   "published": "2026-11-27T10:48:47+00:00",
-   "source": "mittech",
-   "source_name": "MIT Technology Review",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b6a380779e07866f",
-   "title": "जनकपुरधाम-अयोध्या रेलले जोड्दै आस्था र संस्कृति, धार्मिक पर्यटनमा उत्साह",
-   "url": "https://arthasarokar.com/2026/11/janakpurdham-ayodhya-train-connects-faith-culture-and-enthusiasm-for-religious-tourism.html",
-   "summary": "काठमाडौँ । त्रेतायुगीन रामायणकालीन सभ्यतासँग जोडिएका दुई ऐतिहासिक धार्मिक नगरी जनकपुरधाम र अयोध्याबीच अब रेलमार्गबाट प्रत्यक्ष सम्पर्क स्थापित भएको छ । माता सीताको जन्मभूमि जनकपुरधाम र भगवान् रामको जन्मभूमि अयोध्यालाई जोड्ने रेल सेवाले नेपाल–भारतबीच सदियौँदेखि कायम धार्मिक, सांस्कृतिक तथा भावनात्मक सम्बन्धलाई नयाँ उचाइमा पुर्याउने जनकपुरधामवासीको अपेक्षा छ । रामायणमा वर्णित राम–सीताको प्रेम, आदर्श",
-   "published": "2026-11-27T10:45:58+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "62a6a5af2e09d20d",
-   "title": "आइएमई लाइफको व्यतीत बीमालेख नवीकरणमा ४०% जरिवाना शुल्क छुट",
-   "url": "https://insurancekhabar.com/40-discount-when-reviving-ime-lifes-expense-insurance-policy/",
-   "summary": "काठमाडौं । आइएमई लाइफ इन्स्योरेन्स कम्पनीले व्यतीत बीमालेख नवीकरणमा लाग्ने जरिवारना शुल्कमा ४० प्रतिशत छुट दिने भएको छ। कम्पनीले एउटा सूचना जारी गर्दै व्यतीत बीमालेख नवीकरण लाग्ने जरिवाना शुल्कमा छुट दिने घोषणा गरेको हो। यो छुट सुविधा यही मंसिर २२ गतेसम्म उपभोग गर्न पाइनेछ। कम्पनीका अनुसार मंसिर २२ गतेसम्म व्यतीत बीमालेखको नवीकरण गर्दा जरिवाना शुल्कमा […]",
-   "published": "2026-11-27T10:43:08+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "378845261aa88d40",
-   "title": "नबिलको पाँच वर्षे सामाजिक उद्यमशीलता अभियान : ३१८ उद्यम, १९ हजारलाई रोजगारी",
-   "url": "https://bankingkhabar.com/archives/170667",
-   "summary": "बैंकिङ खबर / नबिल बैंक लिमिटेडको सामाजिक उद्यमशीलता प्रवर्द्धन कार्यक्रम ‘नबिल स्कुल अफ सोसल इन्टरप्रेन्योरसिप’ (नबिल एसएसई) ले पाँच वर्षको अवधिमा ३१८ वटा सामाजिक उद्यम स्थापना गर्न सहयोग गरेको छ । यी उद्यममार्फत १९ हजार ३०३ भन्दा बढी प्रत्यक्ष तथा अप्रत्यक्ष रोजगारी र जीविकोपार्जनका अवसर सिर्जना भएका छन् । सन् २०२१ नोभेम्बर २६ मा सुरु […] The post नबिलको पाँच वर्षे सामाजिक उद्यमशीलता अभियान : ३१८",
-   "published": "2026-11-27T10:33:07+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "a0e821634dfa3d33",
-   "title": "नेपाल बैंकले सञ्चालनमा ल्यायो फोनपे भर्चुअल क्रेडिट कार्ड, मोबाइल एपबाटै आवेदन दिन सकिने",
-   "url": "https://bankingkhabar.com/archives/170664",
-   "summary": "बैंकिङ खबर / नेपाल बैंक लिमिटेडले फोनपे पेमेन्ट सर्भिस लिमिटेडसँगको सहकार्यमा भर्चुअल क्रेडिट कार्ड सेवा सञ्चालनमा ल्याएको छ । यस सेवामार्फत बैंकका ग्राहकले मोबाइल बैंकिङ एपबाटै भर्चुअल क्रेडिट कार्डका लागि आवेदन दिन सक्ने भएका छन् । नेपाल बैंक र फोनपेबीच मंसिर १० गते काठमाडौंस्थित बैंकको प्रधान कार्यालयमा भर्चुअल क्रेडिट कार्ड सेवा सञ्चालनसम्बन्धी सम्झौता भएको हो […] The post नेपाल बैंकले सञ्चालन",
-   "published": "2026-11-27T10:19:51+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "3140093a22b148f7",
-   "title": "अनिल कुमार साहः क्रिकेट छाडेर व्यवसाय, परम्परा तोड्दै स्थापित",
-   "url": "https://clickmandu.com/2026/11/508143.html",
-   "summary": "विराटनगर । स्थापनाको ७५ वर्ष लामो इतिहास बोकेको मोरङ उद्योग व्यापार संघको नेतृत्वमा पुग्न कुनै बेला ठूला कर्पोरेट घरानाको पारिवारिक विरासत अनिवार्यजस्तै मानिन्थ्यो । तर, त्यही साढे ७ दशकको परम्परालाई तोड्दै सामान्य व्यवसायबाट उदाएका अनिल कुमार साह संघको निर्विरोध अध्यक्ष बनेका छन् । आज एक सफल हार्डवेयर व्यवसायी तथा उद्योगी–व्यापारीको शीर्ष नेताका रूपमा चिनिने साहको […]",
-   "published": "2026-11-27T10:18:28+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "9765ca29b8e894ee",
-   "title": "चितवनका ८३ परिवारलाई जग्गाधनी प्रमाणपत्र वितरण",
-   "url": "https://arthasarokar.com/2026/11/land-ownership-certificates-distributed-to-83-families-in-chitwan.html",
-   "summary": "काठमाडौँ । चितवन जिल्लाका ८३ भूमिहीन सुकुम्बासी, भूमिहीन दलित तथा अव्यवस्थित बसोबासी परिवारले जग्गाधनी प्रमाणपुर्जा प्राप्त गरेका छन् । गत जेठ २५ गते समिति गठन भएको जिल्ला भूमि समस्या समाधान समितिले बिहीबार उनीहरूलाई जग्गाधनी प्रमाणपुर्जा वितरण गरेको हो । समितिका सदस्यसचिव श्रीधर ढुङ्गानाका अनुसार इच्छाकामना गाउँपालिकाका ६६ र रत्ननगर नगरपालिका–१२ का पाँच भूमिहीन सुकुम्बासी तथा Continue reading \"चि",
-   "published": "2026-11-27T10:11:57+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "48c14e23af3cbb11",
-   "title": "How cutting-edge prosthetics can help probe the human mind",
-   "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-   "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…",
-   "published": "2026-11-27T10:00:00+00:00",
-   "source": "mittech",
-   "source_name": "MIT Technology Review",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "a571f14bfe4cb2a0",
-   "title": "रित्ता थाल बोकेर प्रदर्शनमा उत्रिए सुकुमबासी… (तस्वीरहरु)",
-   "url": "https://arthasarokar.com/2026/11/squatters-took-to-the-protest-carrying-empty-plates-photos.html",
-   "summary": "काठमाडौँ । भक्तपुरको बोडेस्थित होल्डिङ सेन्टरमा बसिरहेका सुकुम्बासीहरुले रित्तो थालसहित विरोध प्रदर्शन गरेका छन् । सरकारले खाना दिन बन्द गरेपछि उनीहरुले रित्तो थाल बजाउँदै विरोध जनाएका हुन् । उनीहरुले सरकार विरोधी प्लेकार्ड पनि प्रदर्शन गरेका थिए। सरकारले सूचना जारी गरी आजदेखि होल्डिङ सेन्टर खाली गर्न भनेको थियो । बाँकी तस्वीरमा हेर्नुहोस्ः",
-   "published": "2026-11-27T09:58:41+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "aa63715b9d67b08a",
-   "title": "शुक्रबार ८.५७ अंकले घट्यो नेप्से परिसूचक, बजार २६२८.१७ बिन्दुमा",
-   "url": "https://arthasarokar.com/2026/11/on-friday-the-nepse-index-dropped-by-8-57-points-with-the-market-at-2628-17-points.html",
-   "summary": "काठमाडौँ । साताको कारोबारको अन्तिम दिन शुक्रबार सेयर बजार मापक नेप्से परिसूचक घटेको छ । शुक्रबार नेप्से परिसूचक ८.५७ अंकले घटेर २६२८.१७ बिन्दुमा पुगेको हो । नेप्सेमा कुल ३५३ कम्पनीको १ करोड ३१ लाख ९८ हजार ७५७ कित्ता सेयर खरिद बिक्री हुँदा रू. ४ अर्ब ८२ करोडमाथिको सेयर कारोबार भएको छ । आज सबैभन्दा धेरै Continue reading \"शुक्रबार ८.५७ अंकले घट्यो नेप्से परिसूचक, बजार २६२८.१७ बिन्दुमा\"",
-   "published": "2026-11-27T09:49:00+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "db977af6a6794714",
-   "title": "बैंकर्स संघको अध्यक्ष बने ग्लोबल आइएमईका सिइओ रेग्मी, उपाध्यक्षमा कुमारीका सिइओ खनाल निर्विरोध",
-   "url": "https://arthasarokar.com/2026/11/regmi-became-ceo-of-global-ime-as-president-of-the-bankers-association-and-kumari-ceo-khanal-was-elected-unopposed-as-vice-president.html",
-   "summary": "काठमाडौँ । नेपाल बैंकर्स संघको अध्यक्षमा ग्लोबल आइएमई बैंकका प्रमुख कार्यकारी अधिकृत (सिइओ) सुरेन्द्रराज रेग्मी निर्वाचित भएका छन् । संघमा अघिल्लो कार्यकालका उपाध्यक्षलाई नै अध्यक्षमा निर्विरोध निर्वाचित गर्ने प्रचलन छ । सोही अनुसार रेग्मी संघको अध्यक्षमा निर्वाचित भएका हुन् । उनलाई संघको शुक्रबार साँझको साधारण सभाले औपचारिक रुपमा अध्यक्षमा निर्विरोध निर्वाचित गर्नेछ । त्यस्तै, संघको Continue read",
-   "published": "2026-11-27T09:44:54+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "fa025d05bd41d845",
-   "title": "सन् २०२७ मा एआईले कोभिडभन्दा ठूलो विनाश निम्त्याउने, रासन र पैसा सञ्चित गर्न चेतावनी",
-   "url": "https://insurancekhabar.com/in-2027-ai-will-cause-destruction-greater-than-covid-warning-to-save-rations-and-money/",
-   "summary": "काठमाडौं । आज कृत्रिम बुद्धिमत्ता (एआई) व्यापक रुपमा प्रयोग भइरहेको छ। यसले हाल मानिसहरुको जीवनलाई सजिलो बनाउँदै गर्दा एक एआई अनुसन्धानकर्ताले एउटा ठूलो खतराको चेतावनी दिएका छन्। अनुसन्धानकर्ताले भनेका छन् कि सन् २०२७ मा एआईले कोभिडभन्दा पनि खतरनाक साबित हुन सक्ने विनाश निम्त्याउन सक्छ। एआई सुरक्षा अनुसन्धानकर्ता निकोला जुर्कोभिकले एक्स प्लेटफर्ममा एउटा लामो पत्र पोस्ट […]",
-   "published": "2026-11-27T09:42:59+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "30e0e309e7809551",
-   "title": "सेयर बजारमा २०३ कम्पनीको मूल्य ओरालो, सूचक ८.५७ अंक घट्दा ४.८२ अर्बको किनबेच",
-   "url": "https://bizmandu.com/content/20261127152653.html",
-   "summary": "काठमाडौं। सेयर बजार लगातार दोस्रो दिन घटेको छ। नेप्से परिसूचक शुक्रबार ८.५७ प्रतिशतले घटेर २६२८.१७ विन्दुमा झरेको छ। कारोबारमा आएका बैंकिङ र निर्जीवन बीमा कम्पनी बाहेकका उपसमूहले बजार घटाएका हुन्। डेभलपमेन्ट बैंकको सूचक सबैभन्दा धेरै ०.७६ प्रतिशतले घटेको छ। बजारमा २०३ कम्पनीका लगानीकर्ताले गुमाएका छन्। सोपान फर्मास्युटिकल्सको सेयर मूल्य सबैभन्दा धेरै ५.३७ प्रतिशतले घटेको छ। […] The post सेयर बजारम",
-   "published": "2026-11-27T09:41:53+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "8f9e2afd4b893b3f",
-   "title": "रविको सुझावपछि प्रधानमन्त्री बालेनले भेटे राष्ट्रपति, भारत भ्रमणबारे गराए जानकारी",
-   "url": "https://bizmandu.com/content/20261127152506.html",
-   "summary": "काठमाडौं। राष्ट्रपति रामचन्द्र पौडेलसँग प्रधानमन्त्री बालेन्द्र शाहले भेटवार्ता गरेका छन्। बालेनले शुक्रबार अपराह्न शीतल निवास पुगेर राष्ट्रपति पौडेलसँग भेटवार्ता गरेका हुन्। बालेनले राष्ट्रपति पौडेललाई भारत भ्रमणबारे जानकारी गराएको पौडेलका प्रेस सल्लाहकार किरण पोखरेलले जानकारी दिए। बालेनले मंसिर ६ र ७ गते भारतको राजकीय भ्रमण गरेका थिए। उनले भारत भ्रमणमा जानुअघि राष्ट्रपति पौडेललाई भेटेका थिएनन्। ",
-   "published": "2026-11-27T09:40:06+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "7970ef4f35453aea",
-   "title": "बैंकर्स संघमा नयाँ नेतृत्व अध्यक्षमा सुरेन्द्रराज रेग्मी रेग्मी, उपाध्यक्षमा रामचन्द्र खनाल !",
-   "url": "https://bankingkhabar.com/archives/170658",
-   "summary": "बैंकिङ खबर / नेपाल बैंकर्स संघको अध्यक्षमा ग्लोबल आइएमई बैंकका प्रमुख कार्यकारी अधिकृत (सीईओ) सुरेन्द्रराज रेग्मी निर्विरोध निर्वाचित भएका छन् । संघको आज शुक्रबार सम्पन्न ४०औँ वार्षिक साधारणसभाले रेग्मीलाई आगामी कार्यकालका लागि अध्यक्ष चयन गरेको हो । त्यस्तै, संघको उपाध्यक्षमा कुमारी बैंकका प्रमुख कार्यकारी अधिकृत (सीईओ) रामचन्द्र खनाल निर्विरोध निर्वाचित भएका छन् । यसअघि संघको […] The post बैंकर्",
-   "published": "2026-11-27T09:37:42+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "fd15002c36f5d835",
-   "title": "दिल्लीमा बालेनका प्रमुख सल्लाहकार बेनको ‘लुज टक’, जसले देखाउँछ कसरी चल्दैछ राज्यसत्ता?",
-   "url": "https://bizmandu.com/content/20261127151850.html",
-   "summary": "काठमाडौं। प्रधानमन्त्री बालेन्द्र शाहको पहिलो राजकीय भ्रमणका क्रममा दिल्लीमा महत्वपूर्ण छलफलमा रहँदा उच्च कूटनीतिक चरित्र देखाउनु पर्ने प्रमुख सल्लाहकार कुमार व्यञ्जनकार (बेन)ले होटलको लबीमा गरेको टिप्पणी यतिबेला काठमाडौंमा चर्चाको विषय बनेको छ। भारत भ्रमणमा रहेका प्रधानमन्त्रीका सबैभन्दा नजिकका सल्लाहकार बेनले सरकारको राजनीतिक स्थायित्वसँग जोडिएका संवेदनशील विषयमा मात्र होइन, प्रतिपक्षी दलका नेता",
-   "published": "2026-11-27T09:33:50+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "a7beb5ff08be11ec",
-   "title": "नेप्से ८.५७ अंकले घट्यो, ४ अर्ब ८२ करोडको कारोबार",
-   "url": "https://clickmandu.com/2026/11/508262.html",
-   "summary": "काठमाडौं । सेयर बजारमा ८.५७ अंकको गिरावट आएको छ । साताको कारोबारको अन्तिम दिन शुक्रबार सेयर बजार परिसूचक नेपाल स्टक एक्सचेञ्ज (नेप्से) ८.५७ अंकले घटेर २६२८.१७ बिन्दुमा खुम्चिएको छ । अघिल्लो कारोबार दिन बिहीबार भने नेप्से १०.८९ अंकले घटेर २६३६.७५ बिन्दुमा कायम भएको थियो । आज नेप्सेमा कुल ४ अर्ब ८२ करोड रुपैयाँ बराबरको कारोबार […]",
-   "published": "2026-11-27T09:29:27+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "979d0f68eb37b6c7",
-   "title": "भोजराजले औंल्याए निर्वाचन प्रणालीमा सुधारको आवश्यकता, ‘खर्च पारदर्शी बनाउनुपर्छ’",
-   "url": "https://bizmandu.com/content/20261127151048.html",
-   "summary": "काठमाडौं। पूर्वप्रमुख निर्वाचन आयुक्त भोजराज पोखरेलले निर्वाचन प्रणालीमा व्यापक सुधारको आवश्यकता औंल्याएका छन्। निर्वाचन आयोगले आफ्नो चौथो पञ्चवर्षीय रणनीतिक योजनाको मध्यावधि मूल्याङ्कनका लागि शुक्रबार ललितपुरमा गरेको कार्यक्रममा पोखरेलले निर्वाचन व्यवस्थापन प्रणालीलाई विकेन्द्रीकरण गर्नुपर्ने बताए। उनले बदर मत घटाउने ध्यान केन्द्रित गर्नुपर्ने भन्दै विदेशमा रहेका नेपाली तथा आफ्नो निर्वाचन क्षेत्र",
-   "published": "2026-11-27T09:25:48+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "86203ebf62487a4a",
-   "title": "स्रोत नखुलेको १६ लाख रुपैयाँ र ६६ हजार युआनसहित २ चिनियाँ नागरिक पक्राउ",
-   "url": "https://bizmandu.com/content/20261127145501.html",
-   "summary": "काठमाडौं। नियमित गस्तीमा रहेको प्रहरी टोलीले भोटेकोशी गाउँपालिका-२ बाट स्रोत नखुलेको १६ लाख ६ हजार ८०० नेपाली रुपैयाँ र ६६ हजार ९५० युआनसहित २ जना चिनियाँ नागरिकलाई पक्राउ गरेको छ। कोदारीस्थित इलाका प्रहरी कार्यालय कोदारीबाट परिचालन भएको प्रहरी टोलीले काठमाडौंतर्फ आउँदै गरेको बीएसी ५२९३ नम्बरको स्कारपियो जाँच गर्ने क्रममा उक्त रकम फेला पारेको हो। The post स्रोत नखुलेको १६ लाख रुपैयाँ र ६६ हजार युआ",
-   "published": "2026-11-27T09:10:01+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "2323a7ca396fe079",
-   "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-   "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-   "summary": "There’s just one thing we still don’t know: How much will they cost?",
-   "published": "2026-11-27T08:00:53+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "6c51f9e9fd401d14",
-   "title": "आन्तरिक टर्मिनलमा दुईवटा ढोका र स्क्यानर हुँदाहुँदै एउटा मात्रै सञ्चालनमा, यात्रुलाई सास्ती ! (तस्वीरहरु)",
-   "url": "https://arthasarokar.com/2026/11/despite-having-two-doors-and-a-scanner-in-the-internal-terminal-only-one-is-operational-causing-trouble-for-passengers-photos.html",
-   "summary": "काठमाडौँ । काठमाडौँस्थित त्रिभुवन अन्तराष्ट्रिय विमानस्थलको आन्तरिक टर्मिनलमा यात्रु प्रवेश गर्ने दुईवटा ढोका र दुईवटै स्क्यानर व्यवस्था भए पनि अधिकांश समय एउटा मात्रै ढोका सञ्चालनमा रहने गरेको यात्रुहरूले गुनासो गरेका छन् । दुईवटा ढोका र स्क्यानर उपलब्ध हुँदाहुँदै पनि अर्को ढोका प्रायः बन्द गरिँदा विमानस्थल प्रवेश गर्ने यात्रुहरूले अनावश्यक सास्ती खेप्नुपरेको छ । एउटै ढोकाबाट Continue reading \"आन",
-   "published": "2026-11-27T07:57:28+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "546dec79fffcb5eb",
-   "title": "स्रोत नखुलेको १७ लाख बढी रकमसहित दुई चिनियाँ नागरिक पक्राउ",
-   "url": "https://arthasarokar.com/2026/11/two-chinese-nationals-arrested-with-over-1-7-million-rupees-undisclosed.html",
-   "summary": "काठमाडौँ । स्रोत नखुलेको रकमसहित दुई जना चिनियाँ नागरिक पक्राउ परेका छन् । सिन्धुपाल्चोकको भोटेकोशी गाउँपालिका-२ बाट दुई जना चिनियाँ नागरिक पक्राउ परेका हुन् । पक्राउ पर्नेमा ५१ वर्षीय सिरेनौ ओजी र ४३ वर्षीय वुजियान्दुओजी रहेका छन् । उनीहरुको साथबाट १६ लाख ६ हजार ८ सय नेपाली रुपैयाँ र ६६ हजार ९ सय ५० युआन Continue reading \"स्रोत नखुलेको १७ लाख बढी रकमसहित दुई चिनियाँ नागरिक पक्राउ\"",
-   "published": "2026-11-27T07:25:54+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "8806a02ea6cdda2f",
-   "title": "मिथिला लघुवित्तको १० प्रतिशत लाभांश घोषणा, नगद र बोनस सेयर कति ?",
-   "url": "https://arthasarokar.com/2026/11/declaration-of-10-percent-dividend-of-mithila-laghu-finance-cash-and-bonus-shares.html",
-   "summary": "काठमाडौँ । मिथिला लघुवित्त वित्तीय संस्था लिमिटेडले १० प्रतिशत लाभांश वितरण गर्ने घोषणा गरेको छ । लघुवित्तले गत आर्थिक वर्षको मुनाफाबाट सो लाभांश वितरण गर्ने घोषणा गरेको हो । कम्पनीले घोषणा गरेको सो लाभांशमध्ये ९.५ प्रतिशत बोनस सेयर र ०.५ प्रतिशत नगद लाभांश (कर प्रयोजनार्थ) रहेको छ । कम्पनीले प्रस्ताव गरेको लाभांश अनुसार २ करोड Continue reading \"मिथिला लघुवित्तको १० प्रतिशत लाभांश घोषणा, नगद र बोन",
-   "published": "2026-11-27T06:54:11+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "4ec69e9375d769bf",
-   "title": "भोटेकोशी बाढीः पीडित बालबालिकालाई मासिक १७ हजार ५०० दिइने",
-   "url": "https://arthasarokar.com/2026/11/bhote-koshi-flood-affected-children-to-receive-17500-rupees-monthly.html",
-   "summary": "काठमाडौँ । सरकारले भोटेकोशी बाढीबाट प्रभावित बालबालिकाको दीर्घकालीन संरक्षण, हेरचाह तथा स्याहार योजना रसुवाको आमाछोदिङ्मो गाउँपालिका-५ गोल्जुङबेसीबाट सुरु गरेको छ ।बाढीमा श्रीमान् गुमाएकी २९ वर्षीया सुत्केरी र उनकी नवजात छोरीलाई आर्थिक सहायता प्रदान गर्दै बिहीबारदेखि योजना सुरु भएको हो । महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षामन्त्री सीता वादीले पीडित महिलाको बैंक खातामा ",
-   "published": "2026-11-27T06:45:41+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "678cafec015375fa",
-   "title": "लगानीको वातावरण सुधार्न सरकारको नयाँ पहल, आयकर ऐनका ३० व्यवस्था फेरिँदै",
-   "url": "https://bankingkhabar.com/archives/170655",
-   "summary": "बैंकिङ खबर / लामो समयदेखि लगानीको वातावरण, नीतिगत अनिश्चितता र कर प्रशासनका जटिलताका कारण अपेक्षित रूपमा विस्तार हुन नसकेको निजी लगानीलाई प्रोत्साहन गर्ने उद्देश्यसहित सरकारले कानुनी तथा नीतिगत सुधारको तयारी गरेको छ । लगानी प्रवर्द्धन, व्यवसाय सञ्चालनमा सहजता र कर प्रणालीलाई थप पारदर्शी बनाउने लक्ष्यसहित सरकारले आयकर ऐन, २०५८ का ३० वटा दफा तथा व्यवस्थामा […] The post लगानीको वातावरण सुधार्न सरकारक",
-   "published": "2026-11-27T06:35:48+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "c2bdba7c2a2925a4",
-   "title": "बैंकिङ क्षेत्रमा कर सुधारको तयारी : २ वर्षमै ऋण अपलेखन गर्न सकिने प्रस्ताव",
-   "url": "https://bankingkhabar.com/archives/170652",
-   "summary": "बैंकिङ खबर / सरकारले बैंकिङ क्षेत्रको कर प्रशासनलाई थप व्यवस्थित र व्यावहारिक बनाउने उद्देश्यसहित आयकर ऐन, २०५८ मा संशोधन गर्ने तयारी गरेको छ । आयकर ऐन संशोधनसम्बन्धी अध्यादेशको प्रारम्भिक मस्यौदामा बैंकिङ व्यवसायको लेखाङ्कनलाई कर निर्धारणको आधार बनाउने तथा दुई वर्षसम्म असुल हुन नसकेको ऋण अपलेखन गर्न सकिने व्यवस्थासहितका प्रावधान प्रस्ताव गरिएका छन् । सरकारले लगानी […] The post बैंकिङ क्षेत्रमा कर",
-   "published": "2026-11-27T06:29:29+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5f711fdb44140fb2",
-   "title": "बैंकमा पैसाको थुप्रो : पाँच वर्षमा तरलता अभावदेखि १३ खर्बभन्दा बढी प्रशोचनसम्मको यात्रा",
-   "url": "https://bankingkhabar.com/archives/170648",
-   "summary": "बैंकिङ खबर / नेपालको बैंकिङ प्रणालीमा पाँच वर्षअघि पैसाको अभाव थियो। बैंकहरू कर्जा दिन स्रोत खोजिरहेका थिए। निक्षेपको तुलनामा कर्जा विस्तार तीव्र हुँदा बैंकिङ प्रणाली तरलता दबाबमा थियो । अन्तरबैंक ब्याजदर उच्च थियो र राष्ट्र बैंकले बैंकहरूलाई तरलता उपलब्ध गराउन विभिन्न सुविधा प्रयोग गरिरहेको थियो । तर पाँच वर्षपछि बैंकिङ प्रणालीको अवस्था ठीक उल्टो दिशामा […] The post बैंकमा पैसाको थुप्रो : पाँच वर",
-   "published": "2026-11-27T06:19:15+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "41b977865d82977b",
-   "title": "एक्यानको ४२औँ वार्षिक साधारणसभा पुस ३ गते हुने",
-   "url": "https://casarokar.com/2026/11/27/18191/",
-   "summary": "काठमाडौं । नेपाल चार्टर्ड एकाउन्टेन्ट्स संघ (एक्यान) ले आफ्नो ४२औँ वार्षिक साधारणसभा आयोजना गर्ने भएको छ। संघको साधारणसभा २०८३ साल पुस ३ गते हुने भएको हो। साधारणसभामा कार्यसमितिका तर्फबाट प्रस्तुत वार्षिक प्रतिवेदनमाथि छलफल गरी पारित गर्ने प्रस्ताव रहेको छ। सभामा आर्थिक वर्ष २०८३-८४ का लागि लेखापरीक्षक नियुक्त गर्ने तथा निजको पारिश्रमिक निर्धारण गर्ने प्रस्तावसमेत प्रस्तुत Continue reading \"एक्यान",
-   "published": "2026-11-27T06:03:00+00:00",
-   "source": "casarokar",
-   "source_name": "CA Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "e580c2d272a4f247",
-   "title": "विश्व बजारमा ४७ % शेयर संस्थागत लगानीकर्ताको हातमा हुँदा एसियामा १९% सीमित : नेपालको अवस्था झन् नाजुक, कारोबारमा ९८ % खुद्राकै दबदबा",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132979",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "c3c91feaee430295",
-   "title": "आर्थिक संकटमा स्पाइसजेट : आधाभन्दा बढी उडान ठप्प, ५ हजार ५०० करोड रुपैयाँ जुटाउने तयारी",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132992",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "fbfbac2dde23bcf2",
-   "title": "मार्जिन कारोबारको एकीकृत विवरण आगामी सातादेखि वेबसाइटमा सार्वजनिक गर्ने नेप्सेको घोषणा",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132991",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "244ad67cae2ee4e2",
-   "title": "पूर्वमुख्यसचिव अर्यालमाथि अनुसन्धान गर्न प्रहरीलाई ४ दिनको म्याद",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132988",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "0b1623219dd04d8e",
-   "title": "तल्लो अरुण जलविद्युत आयोजनाको ठेक्का आह्वानः २०३० को डिसेम्बरदेखि विद्युत उत्पादन गर्ने लक्ष्य",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132987",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "edd8da5e8ca11dff",
-   "title": "नेप्से र कारोबार रकम दुबै घट्यो",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132985",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "9a709dc84652e41f",
-   "title": "सामाजिक सुरक्षा कोषको दायरा विस्तार गर्न आगामी बजेटमा पर्याप्त रकम विनियोजन गर्छौंः अर्थमन्त्री वाग्ले",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132984",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "da0d5ca5fafc2e12",
-   "title": "निर्यात अनुदानको विकल्पमा उत्पादनमा आधारित प्रोत्साहन, उद्योगले ८० लाखसम्म पाउने, २२ समूहका वस्तु समेटिए",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132983",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b0d59260544998eb",
-   "title": "generativehistory.substack.com",
-   "url": "https://news.ycombinator.com/from?site=generativehistory.substack.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "76ea1cfe97e4ed6d",
-   "title": "buynothingday.co.uk",
-   "url": "https://news.ycombinator.com/from?site=buynothingday.co.uk",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "04303a049b7f9eb7",
-   "title": "idiotecon.substack.com",
-   "url": "https://news.ycombinator.com/from?site=idiotecon.substack.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "071f78efc6cfd4c5",
-   "title": "डिसेम्बर पहिलो हप्ताभित्र तीन नयाँ एसयूभी सार्वजनिक हुँदै, टोयोटा फर्च्युनरदेखि होन्डा अल्फासम्म",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132989",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "888fce6895d8095f",
-   "title": "अभाव हुन नदिन सुरक्षण मुद्रण केन्द्रमा नियमित छापिँदै लाइसेन्स",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132995",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "1ae3808a0694633f",
-   "title": "नारायणगढ–मुग्लिङ सडक भाेलिदेखि प्रत्येक दिन बिहान ११ देखि अपराह्न ४ बजेसम्म बन्द",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132994",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "5026abd38b63f1c2",
-   "title": "सातामा करिब ७ अंक बढ्यो नेप्से, कुन उपसमूहको परिसूचक कति घटबढ?",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132993",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "80f74dc7837528b5",
-   "title": "यो हप्ता सुनको मूल्यमा सामान्य उतारचढाव, कतिमा हुँदैछ कारोबार ?",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132990",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "07a3e1d311dab9be",
-   "title": "neuralnetworksanddeeplearning.com",
-   "url": "https://news.ycombinator.com/from?site=neuralnetworksanddeeplearning.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "1bbae632e3fb4a48",
-   "title": "drmahfouz.substack.com",
-   "url": "https://news.ycombinator.com/from?site=drmahfouz.substack.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "526422619eb6cc8b",
-   "title": "जनकपुरधाम–अयोध्या रेल व्यावसायिक रूपमा सञ्चालन",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132999",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "3ba631dcffccbd0a",
-   "title": "खस्कँदो अर्थतन्त्र र जनजीविका संकटमा रहँदा सरकार उदासीन भएको नेपाली कांग्रेसकाे निष्कर्ष, यस्ताे छ ९ बुँदे निर्णयकाे पूर्णपाठ",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132998",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "3f910e210e2e73f4",
-   "title": "मुक्तिनाथ मन्दिरको भेटीमा नेपालसहित १२ राष्ट्रका मुद्रा संकलन",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132997",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "b066788f30fdc28a",
-   "title": "जलविद्युत् आयोजनामा स्थानीयको हक सुनिश्चित हुन्छ : ऊर्जामन्त्री श्रेष्ठ",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=132996",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "f92922598c2d64c6",
-   "title": "बढ्यो सुनको भाउ, आज कतिमा हुँदैछ कारोबार ? काठमाडौं । नेपाली बजारमा आज सुनचाँदीको मूल्य बढेको छ । नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुनको मूल्य प्रतितोला ३ हजार ३०० रुपैयाँले बढेर २ लाख ४६ हजार १०० रुपैयाँ पुगेको...",
-   "url": "https://www.ratopati.com/story/607903/the-price-of-gold-has-increased-how-much-is-it-trading-at-today",
-   "summary": "",
-   "published": null,
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ac3f8804c4f5950c",
-   "title": "बैंक/बिमा/स्टक बैंकर पौड्याललाई नेपाल बैंकर्स संघको सम्मान",
-   "url": "https://www.setopati.com/kinmel/banking/403562",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "dc8337305058a34b",
-   "title": "बैंक/बिमा/स्टक नागढुंगा–सिस्नेखोला सुरुङमार्गमा सिद्धार्थ बैंकको एन–ट्याग सेवा सुरू",
-   "url": "https://www.setopati.com/kinmel/banking/403537",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "e7e5a3ca4b93f2a1",
-   "title": "बैंक/बिमा/स्टक नबिल एसएसई: पाँच वर्षमा १५८० जना प्रशिक्षित, ३१८ उद्यम स्थापना, १९ हजारभन्दा बढी रोजगारी सिर्जना",
-   "url": "https://www.setopati.com/kinmel/banking/403512",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "ec7335184c9e8633",
-   "title": "बैंक/बिमा/स्टक मुक्तिनाथ विकास बैंकले घोषणा गऱ्यो लाभांश",
-   "url": "https://www.setopati.com/kinmel/banking/403496",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "52aa62c04f8306b9",
-   "title": "बैंक/बिमा/स्टक ग्लोबल आइएमई बैंक दुई विधामा सम्मानित",
-   "url": "https://www.setopati.com/kinmel/banking/403491",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "9ad76968226f18aa",
-   "title": "बैंक/बिमा/स्टक मिथिला लघुवित्तको लाभांश घोषणा, बोनस सेयर कति?",
-   "url": "https://www.setopati.com/kinmel/banking/403495",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "e66c883fcc00cd22",
-   "title": "बैंक/बिमा/स्टक कस्तो छ बिहीबारदेखि आइपिओ खुलेको यो कम्पनी?",
-   "url": "https://www.setopati.com/kinmel/banking/403462",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "294b947c36179c1d",
-   "title": "बैंक/बिमा/स्टक बढ्यो अमेरिकी डलर, अस्ट्रेलियन डलर र युरोको भाउ",
-   "url": "https://www.setopati.com/kinmel/banking/403480",
-   "summary": "",
-   "published": null,
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "dd04e88051e366fe",
-   "title": "ethanmdavidson.com",
-   "url": "https://news.ycombinator.com/from?site=ethanmdavidson.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "eb33bfb6877c73db",
-   "title": "scriptor-pro.github.io",
-   "url": "https://news.ycombinator.com/from?site=scriptor-pro.github.io",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "1c954696a8700a00",
-   "title": "worldofinteriors.com",
-   "url": "https://news.ycombinator.com/from?site=worldofinteriors.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "id": "1a35aef52f900df0",
-   "title": "quantamagazine.org",
-   "url": "https://news.ycombinator.com/from?site=quantamagazine.org",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-28",
    "is_new": false
   }
  ]
