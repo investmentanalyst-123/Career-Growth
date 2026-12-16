@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T22:48:21.532772+05:45",
- "generated_date": "2026-12-15",
- "new_today": 259,
- "added_this_run": 156,
- "total_items": 2467,
- "sources_working": 26,
+ "generated_at": "2026-12-16T09:41:43.352526+05:45",
+ "generated_date": "2026-12-16",
+ "new_today": 70,
+ "added_this_run": 75,
+ "total_items": 2477,
+ "sources_working": 23,
  "sources_total": 35,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 37.2,
+   "seconds": 21.8,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -23,7 +23,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 8.6,
+   "seconds": 9.9,
    "error": null,
    "discovered_rss": null
   },
@@ -33,7 +33,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 7.3,
+   "seconds": 6.5,
    "error": null,
    "discovered_rss": null
   },
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 4,
    "method": "page scrape",
-   "seconds": 6.7,
+   "seconds": 6.6,
    "error": null,
    "discovered_rss": null
   },
@@ -53,7 +53,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 8.5,
+   "seconds": 8.0,
    "error": null,
    "discovered_rss": null
   },
@@ -63,7 +63,7 @@
    "ok": true,
    "count": 5,
    "method": "configured feed",
-   "seconds": 2.4,
+   "seconds": 1.8,
    "error": null,
    "discovered_rss": null
   },
@@ -73,7 +73,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 11.2,
+   "seconds": 10.1,
    "error": null,
    "discovered_rss": null
   },
@@ -83,7 +83,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 9.5,
+   "seconds": 9.3,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -93,18 +93,18 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 223.2,
+   "seconds": 219.6,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
   {
    "id": "nia",
    "name": "Nepal Insurance Authority",
-   "ok": true,
-   "count": 12,
-   "method": "page scrape",
-   "seconds": 35.6,
-   "error": null,
+   "ok": false,
+   "count": 0,
+   "method": null,
+   "seconds": 219.5,
+   "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
   {
@@ -113,7 +113,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 21.5,
+   "seconds": 18.6,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -123,7 +123,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 35.5,
+   "seconds": 44.9,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -133,7 +133,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 8.7,
+   "seconds": 11.0,
    "error": null,
    "discovered_rss": null
   },
@@ -143,7 +143,7 @@
    "ok": true,
    "count": 10,
    "method": "discovered feed",
-   "seconds": 6.9,
+   "seconds": 6.1,
    "error": null,
    "discovered_rss": "https://www.ippan.org.np/feed"
   },
@@ -153,7 +153,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 17.1,
+   "seconds": 13.0,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -163,18 +163,18 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 4.4,
+   "seconds": 6.8,
    "error": null,
    "discovered_rss": null
   },
   {
    "id": "merolagani",
    "name": "Merolagani",
-   "ok": true,
-   "count": 10,
-   "method": "page scrape",
-   "seconds": 21.8,
-   "error": null,
+   "ok": false,
+   "count": 0,
+   "method": null,
+   "seconds": 219.3,
+   "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
   {
@@ -183,7 +183,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 1.1,
+   "seconds": 1.0,
    "error": null,
    "discovered_rss": null
   },
@@ -193,7 +193,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 0.8,
+   "seconds": 0.3,
    "error": null,
    "discovered_rss": null
   },
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 1.5,
+   "seconds": 1.7,
    "error": null,
    "discovered_rss": null
   },
@@ -211,20 +211,20 @@
    "id": "clickmandu",
    "name": "Clickmandu",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "method": "configured feed",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "error": null,
    "discovered_rss": null
   },
   {
    "id": "bankingkhabar",
    "name": "Banking Khabar",
-   "ok": true,
-   "count": 10,
-   "method": "configured feed",
-   "seconds": 1.0,
-   "error": null,
+   "ok": false,
+   "count": 0,
+   "method": null,
+   "seconds": 10.1,
+   "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
   {
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 2,
    "method": "page scrape",
-   "seconds": 23.4,
+   "seconds": 5.6,
    "error": null,
    "discovered_rss": null
   },
@@ -251,9 +251,9 @@
    "id": "onlinekhabar",
    "name": "Online Khabar",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "method": "configured feed",
-   "seconds": 0.2,
+   "seconds": 0.8,
    "error": null,
    "discovered_rss": null
   },
@@ -263,7 +263,7 @@
    "ok": true,
    "count": 2,
    "method": "configured feed",
-   "seconds": 0.4,
+   "seconds": 0.1,
    "error": null,
    "discovered_rss": null
   },
@@ -273,7 +273,7 @@
    "ok": true,
    "count": 12,
    "method": "page scrape",
-   "seconds": 3.0,
+   "seconds": 1.9,
    "error": null,
    "discovered_rss": null
   },
@@ -283,7 +283,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 14.6,
+   "seconds": 14.3,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -293,7 +293,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 15.3,
+   "seconds": 16.2,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -303,7 +303,7 @@
    "ok": false,
    "count": 0,
    "method": null,
-   "seconds": 6.3,
+   "seconds": 7.1,
    "error": "No items found. Site may block automated access, load content with JavaScript, or need a CSS selector set in sources.json.",
    "discovered_rss": null
   },
@@ -313,7 +313,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 1.0,
+   "seconds": 0.1,
    "error": null,
    "discovered_rss": null
   },
@@ -323,7 +323,7 @@
    "ok": true,
    "count": 12,
    "method": "configured feed",
-   "seconds": 0.1,
+   "seconds": 0.0,
    "error": null,
    "discovered_rss": null
   },
@@ -974,6 +974,986 @@
  "plan_title": "आन्तरिक ऋण निष्कासन तथा बोलकबोल तालिका (आ.व.२०८३/८४)",
  "items": [
   {
+   "id": "2418785749319fd9",
+   "title": "एलआईसी नेपालको ‘विशेष बीमालेख पुनर्जागरण अभियान’ सञ्चालनमा, विलम्ब शुल्कमा ३०%सम्म छुट",
+   "url": "https://insurancekhabar.com/lic-nepal-runs-the-special-insurance-renaissance-campaign-offering-up-to-30-discount-on-late-fees/",
+   "summary": "काठमाडौं । लाइफ इन्स्योरेन्स कर्पोरेसन (एलआईसी नेपाली)ले आज पुस १ गतेदेखि बीमालेख पुनर्जागरण अभियान सञ्चालनमा ल्याएको छ। एलआईसी नेपालबाट जारी भएका र विभिन्न कारणले बीमाशुल्क तिर्न म्याद नाघेका व्यतित बीमालेख पुनः सक्रिया गराउने उद्देश्यले यो अभियान सञ्चालनमा ल्याइएको हो। यो अभियान फागुन ३ गतेसम्म सञ्चालन हुने कम्पनीले जनाएको छ। यस अभियानअन्तर्गत कम्पनीले व्यतित बीमालेख पुनर्जागरण […]",
+   "published": "2026-12-16T04:08:30+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "946c3b91441b78f4",
+   "title": "जलविद्युत् आयोजना विदेशीको हातमा सुम्पिने गरी भित्रियो ‘स्विस च्यालेन्ज’ मोडल",
+   "url": "https://www.ratopati.com/story/612037/swiss-challenge-model-introduced-to-hand-over-hydropower-projects-to-foreigners",
+   "summary": "काठमाडौँ । सरकारले लगानी सहजीकरण र पूर्वाधार विकासका लागि ल्याएको सार्वजनिक–निजी साझेदारी तथा लगानी ऐन अध्यादेशहरूले ऊर्जा क्षेत्रमा तरङ्ग र बहस सिर्जना गरेको छ । अध्यादेशमा निजी क्षेत्रलाई विद्युत् व्यापार, ऊर्जा भण्डारण र प्रसारण लाइन निर्माणमा",
+   "published": "2026-12-16T03:59:25+00:00",
+   "source": "ratopati",
+   "source_name": "Ratopati",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "e0662b0c8a42657e",
+   "title": "अर्थ समितिमा सञ्चय कोषका पदाधिकारीलाई प्रश्न- ५५ अर्ब ऋण कहिले असुल हुन्छ ?",
+   "url": "https://www.onlinekhabar.com/2026/12/2078129/question-to-the-provident-fund-officials-in-the-finance-committee-when-will-the-rs-55-billion-loan-be-recovered",
+   "summary": "१ पुस, काठमाडौं । प्रतिनिधिसभा अन्तर्गतको अर्थ समितिको बैठकमा कर्मचारी सञ्चय कोषको लगानी व्यवस्थापन, सञ्चयकर्ताले पाउने प्रतिफल र नेपाल वायुसेवा निगमलाई दिइएको ऋण असुलीबारे प्रश्न उठेको छ । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) सांसद लिमा अधिकारीले कर्मचारी सञ्चय कोषका पदाधिकारीहरूसँगको छलफलमा कोषको वित्तीय अवस्था, लगानी विविधीकरण, जोखिम व्यवस्थापन र सञ्चयकर्ताको हितसँग सम्बन्धित विषयमा चासो राखेकी",
+   "published": "2026-12-16T03:58:04+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "8a6574cf5dea5280",
+   "title": "डा. केसीलाई आईसीयूमा राख्न चिकित्सकको सुझाव, तर बर्दिबासको सरकारीमा छैन, निजीमा जान मान्दैनन्",
+   "url": "https://www.onlinekhabar.com/2026/12/2078110/doctors-suggest-keeping-dr-kc-in-icu-but-bardibas-is-not-in-the-government-hospital-he-refuses-to-go-to-a-private-one",
+   "summary": "१ पुस, जनकपुरधाम । तीनसूत्रीय माग राख्दै मंसिर २५ गतेदेखि बर्दिबासमा आमरण अनशनमा बसेका डा. गोविन्द केसीको स्वास्थ्य अवस्था जटिल बन्दै गएको छ । बर्दिबास उद्योग वाणिज्य संघमा अनशनरत केसीको स्वास्थ्यमा समस्या देखिएपछि गत मंसिर २८ गते उनलाई बर्दिबास अस्पतालमा भर्ना गरिएको छ । मंगलबार साँझ गरिएको स्वास्थ्य परीक्षणका क्रममा उनको रक्तचाप घट्दै गएको, रगतमा […]",
+   "published": "2026-12-16T03:55:17+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "d987759b4f5a1b6d",
+   "title": "आशा लघुवित्तले घोषणा गर्यो लाभांश",
+   "url": "https://insurancekhabar.com/asha-microfinance-announces-dividend/",
+   "summary": "काठमाडौं । निर्धन उत्थान लघुवित्त वित्तीय संस्थाले आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। संस्थाको सञ्चालक समितिको मंगलबार बसेको बैठकले उक्त आर्थिक वर्षका लागि शेयरधनीहरुलाई हाल कायम चक्तापुँजी ८० करोड २६ लाख ८५ हजार ६७६.६० रुपैयाँ कुल ५ प्रतिशत लाभांश वितरण गर्ने निर्णय गरेको हो। जसमा ४.७५ प्रतिशतले हुन आउने ३ करोड ८१ […]",
+   "published": "2026-12-16T03:51:46+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "7853840970133bc7",
+   "title": "निर्धन उत्थान लघुवित्तको लाभांश घोषणा",
+   "url": "https://insurancekhabar.com/poor-utthan-microfinance-dividend-announcement/",
+   "summary": "काठमाडौं । निर्धन उत्थान लघुवित्त वित्तीय संस्थाले आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। संस्थाको सञ्चालक समितिको मंगलबार बसेको बैठकले उक्त आर्थिक वर्षका लागि शेयरधनीहरुलाई नगद लाभांश वितरण गर्ने निर्णय हो। जसअनुसार संस्थाले हाल कायम चक्तापुँजी २ अर्ब ७४ करोड २६ लाख ८३ हजार ७३७.५० रुपैयाँ कुल ३.१५ प्रतिशतले हुन आउने ८ करोड […]",
+   "published": "2026-12-16T03:44:55+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "1f347251eab18a38",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "summary": "Muse app will be available only on iOS in India at launch",
+   "published": "2026-12-16T03:42:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "275f59a7296009e6",
+   "title": "जनसाङ्ख्यिकीय मोडमा दक्षिण एसिया र नेपाल : सहजताबाट चुनौतीतर्फको यात्रा",
+   "url": "https://www.ratopati.com/story/612034/south-asia-and-nepal-in-the-demographic-turn-a-journey-from-ease-to-challenge",
+   "summary": "विश्व बैंक समूहको एक प्रतिवेदन अनुसार विश्वभरका हरेक पाँच कामदारमध्ये एक जना दक्षिण एसियामा बस्छन्। करिब १.६६ अर्ब जनसङ्ख्या (विश्वको २४ प्रतिशत) र १.१७ अर्ब काम गर्ने उमेरको जनसङ्ख्या (विश्वको २२ प्रतिशत) बोकेको यस क्षेत्रले",
+   "published": "2026-12-16T03:40:19+00:00",
+   "source": "ratopati",
+   "source_name": "Ratopati",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "e11b0e41a4eb8e3a",
+   "title": "सबै ठिकठाक हुँदा पनि ठिकठाक छैन व्यवसायीको मन, ‘लगानी गर्दा जेल जानुपर्ने अवस्था छ’",
+   "url": "https://bizmandu.com/content/20261216092503.html",
+   "summary": "काठमाडौं। पोहोर १७ करोड ७१ लाख रुपैयाँ व्यक्तिगत आयकर तिरेबापत अर्थमन्त्रीबाट सम्मान थापेका व्यवसायी राजबहादुर शाहले दुई साताअघि सार्वजनिक रुपमै भने – ‘पहिले नयाँ व्यवसाय सुरु गर्नुअघि १० पटक सोच्नुपर्थ्यो, अहिले हजार पटक सोच्नुपर्ने अवस्था छ।’ उनको कम्पनी हिमालयन डिस्टिलरीले नियमित कर सहभागिता जनाउने करदातामध्ये सबैभन्दा बढी मूल्य अभिवृद्धि कर तिर्छ। करमा ‘क्लिन रेकर्ड’ भएकै […] The post सबै ठिकठ",
+   "published": "2026-12-16T03:40:03+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "bd64c0b5000785ad",
+   "title": "आवासीय व्यक्तिगत घर कर्जाको माग बढ्दो, बैंकहरुबाट झन्डै रु. ५ खर्ब लगानी",
+   "url": "https://insurancekhabar.com/demand-for-residential-personal-home-loans-is-rising-with-nearly-rs-500-billion-invested-by-banks/",
+   "summary": "काठमाडौं । बैंकहरुमा आवासीय व्यक्तिगत घर कर्जाको माग बढ्दै गएको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको चालु आर्थिक वर्ष २०८३।८४ को पहिलो ४ महिना कात्तिकसम्मको तथ्यांकले बैंकहरुमा आवासीय व्यक्तिगत घर कर्जाको माग बढ्दै गएको देखाएको हो। केन्द्रीय बैंकले २ करोड रुपैयाँ यो शीर्षकमा कर्जा प्रवाह गर्न पाउने व्यवस्था गरेको छ। चालु वर्षको कात्तिकसम्मको तथ्यांक हेर्ने […]",
+   "published": "2026-12-16T03:38:51+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "4cc41cf582332527",
+   "title": "जाजरकोटका किसानलाई बजारसम्म सुन्तला पुर्‍याउन समस्या, ढुवानी गर्न अनुदान माग्दै",
+   "url": "https://www.onlinekhabar.com/2026/12/2078107/farmers-in-jajarkot-face-problems-in-transporting-oranges-to-market-seeking-subsidy-for-transportation",
+   "summary": "१ पुस, सुर्खेत । जाजरकोटको छेडागाड नगरपालिका–२ मा सुन्तला उत्पादन बढ्दै गए पनि बजारसम्म पुर्‍याउने सहज व्यवस्था नहुँदा किसान समस्यामा परेका छन् । बगैँचा विस्तार र प्रवर्द्धनका लागि सरकारी अनुदान तथा सहयोग पाए पनि ढुवानी र बजारीकरणको समस्या समाधान नहुँदा किसानले उत्पादनको उचित मूल्य पाउन सकेका छैनन्। छेडागाड नगरपालिका–२ का किसान हरिबहादुर बुढाको बगैँचामा यस […]",
+   "published": "2026-12-16T03:34:55+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "5a557f7f12fb8ebf",
+   "title": "AI attack tools are making margin calls on tech debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "summary": "Comments",
+   "published": "2026-12-16T03:26:39+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "e23b4c3e3f8d66cc",
+   "title": "बैंकहरुबाट शेयर धितो कर्जा प्रवाह पौने २ खर्ब नजिक, कुन रेन्जको कति ?",
+   "url": "https://insurancekhabar.com/the-flow-of-shares-and-collateral-loans-from-banks-is-close-to-nearly-200-billion-in-which-range-and-what/",
+   "summary": "काठमाडौं । चालु आर्थिक वर्ष २०८३।८४ को पहिलो ४ महिना कात्तिकसम्म बैंकहरुबाट प्रवाह हुने शेयर धितो कर्जा अकार पौन २ खर्ब रुपैयाँ नजिक पुगेको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको तथ्यांकअनुसार चालु आर्थिक वर्षको कात्तिकसम्म बैंकहरुबाट शेयर धितो कर्जाबापत १ खर्ब ७२ अर्ब २८ करोड रुपैयाँ प्रवाह गरेका हुन्। यो अघिल्लो आर्थिक वर्ष २०८२।८३ को […]",
+   "published": "2026-12-16T03:25:50+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "af1b539d00475c24",
+   "title": "स्वास्थ्य बीमा सेवा लिन आजदेखि राष्ट्रिय परिचयपत्र अनिवार्य",
+   "url": "https://www.onlinekhabar.com/2026/12/2078102/national-id-card-mandatory-from-today-to-avail-health-insurance-services",
+   "summary": "विशेषगरी स्वास्थ्य बीमाका सेवालाई डिजिटल बनाउने र कार्डको दुरुपयोग रोक्न पनि यस्तो कार्य अघि बढाइएको उनको भनाइ छ ।",
+   "published": "2026-12-16T03:16:12+00:00",
+   "source": "onlinekhabar",
+   "source_name": "Online Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "6535bd768b4c1a46",
+   "title": "ट्रम्प रणनीति : भारत र भियतनामसँग व्यापार सम्झौता, अमेरिकी निर्यात विस्तार गर्ने लक्ष्य",
+   "url": "https://bizmandu.com/content/20261216084947.html",
+   "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले भारत र भियतनामसँग अन्तरिम व्यापार सम्झौता गरेका छन्। मायामीमा आयोजित जी-२० शिखर सम्मेलनका क्रममा भएको सम्झौताले अमेरिकी निर्यात विस्तार गर्ने र दुई एसियाली अर्थतन्त्रसँगको व्यापारिक सम्बन्ध थप मजबुत बनाउने लक्ष्य राखेको छ। भारतसँग भएको सम्झौताका विस्तृत विवरण सार्वजनिक गरिएको छैन। तर, ट्रम्पले सम्झौताको मूल्य कम्तीमा ५०० अर्ब अमेरिकी डलर बराबर हुने […] The post ",
+   "published": "2026-12-16T03:04:47+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "b2d96278f906f371",
+   "title": "अस्पतालमा ओपिडी शुल्क १३ देखि २७ प्रतिशतसम्म बढ्यो !",
+   "url": "https://arthasarokar.com/2026/12/opd-fees-at-hospitals-increased-by-13-to-27-percent.html",
+   "summary": "काठमाडौँ । अस्पतालमा चिकित्सकको परामर्श शुल्क बढाइएको छ । आज (पुष १ गते)देखि लागू हुनेगरी निजी तथा विभिन्न अस्पतालमा ओपिडी सेवा लिने बिरामीका लागि चिकित्सकको परामर्श शुल्क बढाइएको हो । नेपाल चिकित्सक संघ र एसोसिएसन अफ प्राइभेट हेल्थ इन्स्टिच्युसन अफ नेपाल (अफिन) बीच भएको सहमतिपछि नयाँ शुल्क लागू गरिएको हो । गत मंसिर १५ गते Continue reading \"अस्पतालमा ओपिडी शुल्क १३ देखि २७ प्रतिशतसम्म बढ्यो !\"",
+   "published": "2026-12-16T02:59:17+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "6ad98afb6dfd73fe",
+   "title": "आजबाट स्वास्थ्य बीमा सेवा लिन राष्ट्रिय परिचयपत्र अनिवार्य",
+   "url": "https://insurancekhabar.com/from-today-a-national-identity-card-is-mandatory-to-avail-health-insurance-services/",
+   "summary": "काठमाडौं । स्वास्थ्य बीमा सेवा लिन आज पुस १ गतेबाट राष्ट्रिय परिचयपत्र अनिवार्य गरिएको छ। स्वास्थ्य बीमा बोर्डले गत मंसिर २८ गते स्वास्थ्य बीमा सेवामा आबद्ध सेवा प्रदायक संस्थाहरुका नाममा परिचयपत्र जारी गर्दै सेवा प्रवाह गर्दा राष्ट्रिय परिचयपत्र अनिवार्य रुपमा प्रयोग गर्न निर्देशन दिएको थियो। सोही निर्देशनबमोजिम आजबाट यो सेवा लिन राष्ट्रिय परिचयपत्र अनिवार्य हुने […]",
+   "published": "2026-12-16T02:57:53+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "ca5c30a99ada9d60",
+   "title": "१२ करोड घोटाला प्रकरणः डिडिसीका निमित्त नायब महाप्रबन्धकसहित ६ जना पक्राउ",
+   "url": "https://arthasarokar.com/2026/12/120-million-scam-case-6-arrested-including-deputy-general-manager-for-the-cdc.html",
+   "summary": "काठमाडौँ । दुग्ध विकास संस्थान (डिडिसी)का निमित्त नायब महाप्रबन्धक पक्राउ परेका छन् । प्रहरीको केन्द्रीय अनुसन्धान ब्युरो (सीआईबी)ले डिडिसीका नायब महाप्रबन्धक राजेन्द्र अधिकारीलाई पक्राउ गरेको हो । अधिकारीलाई मंगलबार नै पक्राउ गरिएको सीआईबीका प्रवक्ता तथा एसएसपी अनुपमशमशेर जबराले जनाएका छन् । जबराका अनुसार डिडिसीमा भएको १२ करोड रुपैयाँ हिनामिना प्रकरणमा अनुसन्धानका लागि अधिकारीलाई पक्राउ गरिएको Co",
+   "published": "2026-12-16T02:44:19+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "ce22ab298bffba5b",
+   "title": "आज मन्त्रिपरिषद्को बैठक बस्दै, विभिन्न मन्त्रालयका ‘एजेन्डा’माथि छलफल हुने",
+   "url": "https://bizmandu.com/content/20261216081557.html",
+   "summary": "काठमाडौं। आज मन्त्रिपरिषद्को बैठक बस्ने भएको छ। प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालय सिंहदरबारमा मध्याह्न १२:१५ बजे बैठक बस्ने तय भएको हो। बैठकमा विभिन्न मन्त्रालयका ‘एजेन्डा’ र समसामयिक विषयमा छलफल हुने जनाइएको छ। The post आज मन्त्रिपरिषद्को बैठक बस्दै, विभिन्न मन्त्रालयका ‘एजेन्डा’माथि छलफल हुने appeared first on BIZMANDU .",
+   "published": "2026-12-16T02:30:57+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "5f10e24b932cc30e",
+   "title": "निःशुल्क शिक्षा र स्वास्थ्य, २ सय युनिट बिजुली ‘फ्रि’ र हाइड्रोको १ हजार कित्ता सेयर दिने कुलमानको बाचा !",
+   "url": "https://arthasarokar.com/2026/12/kulmans-promise-to-provide-free-education-and-health-200-units-of-electricity-free-and-1000-units-of-hydro-shares.html",
+   "summary": "काठमाडौँ । उज्यालो नेपाल पार्टी (उनेपा)का अध्यक्ष कुलमान घिसिङले देशभर निःशुल्क शिक्षा र स्वास्थ्य र २ सय युनिटसम्म बिजुली निःशुल्क गर्ने बताएका छन् । रामेछापको खाँडादेवी गाउँपालिकामा आयोजित दुई दिने जनभेला तथा सांस्कृतिक कार्यक्रमलाई सम्बोधन गर्दै घिसिङले यस्तो बताएका हुन् । घिसिङले हरेक नागरिकलाई जलविद्युतको कम्तीमा एक हजार कित्ता सेयर उपलब्ध गराउने पनि प्रतिबद्धता व्यक्त Continue reading \"निःशु",
+   "published": "2026-12-16T02:29:27+00:00",
+   "source": "arthasarokar",
+   "source_name": "Artha Sarokar",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "0127d0370dbdb1c2",
+   "title": "नेपाल एसबिआई बैंकलाई ‘डबल ए प्लस’ रेटिङ, कर्जा अधिकेन्द्रीकरण र न्यून कासा भने चुनौती",
+   "url": "https://clickmandu.com/2026/12/512535.html",
+   "summary": "काठमाडौं । पछिल्लो केही वर्षयता लगातार कमजोर बन्दै गएको साख मूल्यांकन (रेटिङ) मा सुधार देखिन लागेको छ । हालै सार्वजनिक भएको रेटिङमा सिद्धार्थ बैंकको अवस्थामा सुधार देखिएको थियो भने नेपाल एसबिआई बैंकको पनि रेटिङ अपग्रेड भएको इक्रा नेपालले जनाएको छ । क्रेडिट रेटिङ एजेन्सी इक्रा नेपालले नेपाल एसबिआई बैंकको क्रेडिट रेटिङ स्तरोन्नति गरेको हो । […]",
+   "published": "2026-12-16T02:24:27+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "d1d422206f27242a",
+   "title": "कालीमाटी बजार : सिताके च्याउ १ हजार, पार्सले २ हजार, इस्कुस २० रुपैयाँमा",
+   "url": "https://clickmandu.com/2026/12/512628.html",
+   "summary": "काठमाडौं । काठमाडौंको कालीमाटी बजारमा तरकारी तथा फलफूलको मूल्यमा ठूलो अन्तर देखिएको छ। सामान्य इस्कुस प्रतिकिलो २० रुपैयाँमा पाइँदा पार्सलेको मूल्य २ हजार रुपैयाँ पुगेको छ। सिताके च्याउ र सुकेको माछाको मूल्य पनि प्रतिकिलो १ हजार रुपैयाँ कायम भएको छ। कालीमाटी फलफूल तथा तरकारी बजार विकास समितिले सार्वजनिक गरेको थोक मूल्यसूचीमा एउटै बजारमा पाइने कृषिउपजको […]",
+   "published": "2026-12-16T02:23:53+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "715e729885ec29f1",
+   "title": "कुलमानको चुनावी कार्ड : निःशुल्क बिजुलीदेखि शिक्षा, स्वास्थ्य सेवा र जलविद्युतमा १ हजार कित्ता सेयरसम्म",
+   "url": "https://clickmandu.com/2026/12/512625.html",
+   "summary": "काठमाडौं । ऊर्जा क्षेत्रको अनुभवलाई राजनीतिक एजेन्डा बनाएका उज्यालो नेपाल पार्टीका अध्यक्ष कुलमान घिसिङले निःशुल्क शिक्षा, स्वास्थ्यदेखि जलविद्युतमा नागरिकको हिस्सेदारीसम्मका महत्वाकांक्षी प्रतिबद्धता सार्वजनिक गरेका छन्। उनले प्रत्येक नागरिकलाई कम्तीमा एक हजार कित्ता जलविद्युत सेयर दिने घोषणा गरेका छन्। त्यस्तै, २०० युनिटसम्म बिजुली निःशुल्क उपलब्ध गराउने प्रतिबद्धता पनि जनाएका छन्। रामेछापको खाँ",
+   "published": "2026-12-16T02:18:30+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "6e760efd74646422",
+   "title": "आजसम्म शेयर किन्नेले मकर जितुमाया सुरी हाइड्रोपावरको प्रस्तावित लाभांश पाउने",
+   "url": "https://insurancekhabar.com/as-of-today-shareholders-will-receive-the-proposed-dividend-of-makar-jitumaya-suri-hydropower/",
+   "summary": "काठमाडौं । मकर जितुमाया सुरी हाइड्रोपावरको लाभांश सुरक्षित गर्ने आज अन्तिम दिन रहेको छ। साधारण सभा तथा लाभांश वितरण प्रयोजनार्थ कम्पनीले भोली पुस २ गते एक दिनका लागि बुकक्लोज गर्दैछ। यस अनुसार आजसम्म नेप्सेमा कारोबार भइ कायम शेयरधनीहरुले कम्पनीको साधारण सभामा भाग लिनुको साथै प्रस्तावित लाभांश प्राप्त गर्न सक्नेछन्। कम्पनीले पुस १७ गते, शुक्रबार, सुर्य […]",
+   "published": "2026-12-16T02:13:42+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "9ba3892a655c65d4",
+   "title": "दुई कम्पनीको शेयरमूल्य समायोजन, कुनको कति ?",
+   "url": "https://insurancekhabar.com/share-price-adjustments-of-two-companies-how-much-for-each-3/",
+   "summary": "काठमाडौं । नेपाल स्टक एक्सचेञ्जमा दुई कम्पनीको शेयरमूल्य समायोजन भएको छ। नेप्सेमा सोल्टी होटल र सानिमा माई हाइड्रोपावरको शेयरमूल्य समायोजन भएको हो। साधारण सभा तथा लाभांश वितरण प्रयोजनार्थ यी दुई कम्पनीहरुले बुकक्लोज गरेसँगै नेप्सेले शेयरमूल्य समायोजन गरी नयाँ मूल्य निर्धारण गरेको हो। नेप्सेले सोल्टी होटलको २० प्रतिशत र सानिमा माई हाइड्रोपावरको १० प्रतिशत बोनस शेयर […]",
+   "published": "2026-12-16T02:08:40+00:00",
+   "source": "insurancekhabar",
+   "source_name": "Insurance Khabar",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "80a1364ccd75fbbd",
+   "title": "लामो समयपछि अवधी तोकेर तातोपानी नाका खुल्दै",
+   "url": "https://clickmandu.com/2026/12/512620.html",
+   "summary": "काठमाडौं । चीनसँगका प्रमुख व्यापारिक नाका अवरुद्ध हुँदा आयात प्रभावित बनेको अवस्थामा तातोपानी नाका आजदेखि अस्थायी रूपमा सञ्चालनमा आउने भएको छ । यसले लामो समयदेखि नाका अवरुद्ध हुँदा समस्यामा परेका आयातकर्ता र व्यवसायीलाई केही राहत दिने अपेक्षा गरिएको छ । परराष्ट्र मन्त्रालयका अनुसार काठमाडौंस्थित चिनियाँ दूतावासले तातोपानी–झाङमु नाका अस्थायी रूपमा सञ्चालन गर्ने जानकारी दिएको हो […]",
+   "published": "2026-12-16T01:53:42+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "c407188f83f007f7",
+   "title": "स्वास्थ्य बिमा उपचारमा आजदेखि परिचयपत्र अनिवार्य, दोस्रोपटक छुट नपाइने",
+   "url": "https://clickmandu.com/2026/12/512618.html",
+   "summary": "काठमाडौं । स्वास्थ्य बिमामार्फत उपचार गराउन अब राष्ट्रिय परिचयपत्र अनिवार्य भएको छ । आजदेखि १६ वर्षमाथिका बीमितले स्वास्थ्य बिमा कार्डसँगै राष्ट्रिय परिचयपत्र पनि देखाउनुपर्ने नयाँ व्यवस्था लागू भएको हो । स्वास्थ्य बिमा बोर्डले बीमितको विवरण व्यवस्थित र अद्यावधिक गर्ने उद्देश्यले यो व्यवस्था कार्यान्वयनमा ल्याएको हो । यसअनुसार स्वास्थ्य बिमामा आबद्ध १६ वर्षभन्दा माथिका सबै सेवाग्राहीले […]",
+   "published": "2026-12-16T01:47:06+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "d97d3781a81cc64d",
+   "title": "Way faster lossless compression with LLMs",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "summary": "Comments",
+   "published": "2026-12-16T01:42:12+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "2793efa2deab435c",
+   "title": "अघि बढ्यो धौवादी फलाम खानी, परामर्शदातालाई नौ दिनको म्याद थपियो",
+   "url": "https://clickmandu.com/2026/12/512612.html",
+   "summary": "काठमाडौं । नेपालको ठूलो फलाम खानी परियोजना धौवादीको विस्तृत परियोजना प्रतिवेदन (डीपीआर) तयार गर्ने परामर्शदाता छनोट प्रक्रिया अघि बढाउन समय थपिएको छ। प्राविधिक जटिलता र कामको विस्तृत दायरालाई कारण देखाउँदै धौवादी आइरन कम्पनीले इच्छुक परामर्शदाता कम्पनीलाई प्रस्ताव पेस गर्ने समयसीमा बढाएको हो। नेपाल सरकारको स्वामित्वमा रहेको धौवादी आइरन कम्पनी लिमिटेडले सूचना प्रकाशित गर्दै इच्छुक परामर्शदाता […]",
+   "published": "2026-12-16T01:33:43+00:00",
+   "source": "clickmandu",
+   "source_name": "Clickmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "b42b5a8fb8a0e423",
+   "title": "आजको मौसम पूर्वानुमान : हिमाली क्षेत्रका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "url": "https://bizmandu.com/content/20261216071544.html",
+   "summary": "काठमाडौं। पश्चिमी वायुको आंशिक प्रभावका कारण बुधबार देशका हिमाली क्षेत्रमा साधारणतया बादल लाग्ने र केही स्थानमा वर्षा तथा हिमपातको सम्भावना छ। मौसम पूर्वानुमान महाशाखाका अनुसार शुक्रबार कोशी, गण्डकी, कर्णाली र सुदूरपश्चिम प्रदेशका हिमाली भू-भागका थोरै स्थान तथा बागमती प्रदेशका हिमाली भू-भागका एक/दुई स्थानमा हल्का वर्षा र हिमपातको सम्भावना छ। कोशी र गण्डकी प्रदेशका हिमाली भू-भागका […] The post आजको",
+   "published": "2026-12-16T01:30:44+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "c0f949a08ca69686",
+   "title": "स्वीस फ्रयांकसँगै स्वीडिश र डेनिस क्रोनर सस्तियो, यस्तो छ विदेशी मुद्राको आजको विनिमय दर",
+   "url": "https://bizmandu.com/content/20261216065957.html",
+   "summary": "काठमाडौं। बुधबार स्वीस फ्रयांक, स्वीडिश क्रोनर र डेनिस क्रोनरको भाउ घटेको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको विनिमय दरअनुसार स्वीस फ्रयांक १ को खरिददर १६९.२८ रुपैयाँ र बिक्रीदर १६९.९७ रुपैयाँ कायम भएको छ। मंगलबार यसको खरिददर १७०.१६ रुपैयाँ र बिक्रीदर १७०.८६ रुपैयाँ थियो। स्वीडिश क्रोनर १ को खरिददर १३.९२ रुपैयाँ र बिक्रीदर १३.९८ रुपैयाँ कायम […] The post स्वीस फ्रयांकसँगै स्वीडिश र डेनिस क्रोन",
+   "published": "2026-12-16T01:14:57+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "13683d8bc257c168",
+   "title": "Sky blue is the future of LG’s RGB LED TVs",
+   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
+   "published": "2026-12-16T01:00:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "b2f8dc49c307da55",
+   "title": "चीनले नाकाबन्दी गर्दा पोर्टमै थन्किए व्यवसायीका कन्टेनर, ‘कूटनीतिमा आइस-ब्रेक हुन सकेन’",
+   "url": "https://bizmandu.com/content/20261216063000.html",
+   "summary": "काठमाडौं। चीनतर्फको व्यापारिक नाकामा देखिएको अवरोध र निर्यातमा २५ प्रतिशतसम्म अतिरिक्त कर लगाउने चर्चाले नेपाली आयातकर्ता समस्यामा परेका छन्। चीनका विभिन्न पोर्टमा नेपालका लागि सामान बोकेका कन्टेनर रोकिएका छन् भने सडकमार्गबाट सामान ल्याउनसमेत कठिन भएपछि बजारमा आपूर्ति प्रभावित हुने जोखिम बढेको छ। व्यवसायीका अनुसार चीनको गोन्जाओ लगायत पोर्टमा नेपाली व्यवसायीका सामान बोकेका कन्टेनर थुप्रिएका छन्। […",
+   "published": "2026-12-16T00:45:00+00:00",
+   "source": "bizmandu",
+   "source_name": "Bizmandu",
+   "category": "market",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "b110c8ac37245f91",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "summary": "Comments",
+   "published": "2026-12-16T00:36:57+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "d9378cf5b22e40d9",
+   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+   "published": "2026-12-16T00:30:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "40987cd0710c586d",
+   "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+   "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+   "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+   "published": "2026-12-16T00:28:40+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "faf1347f9f8c5e3a",
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "summary": "Comments",
+   "published": "2026-12-16T00:26:59+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "e06049ebdc419af5",
+   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+   "summary": "Comments",
+   "published": "2026-12-16T00:03:43+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "3e75f53aaf729f1b",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "published": "2026-12-15T23:48:41+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "78048fc4f46b99b8",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "published": "2026-12-15T23:35:00+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "7becb36847f24ef8",
+   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+   "published": "2026-12-15T23:33:33+00:00",
+   "source": "arstechnica",
+   "source_name": "Ars Technica",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "15f0d8d5261c6890",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "summary": "Comments",
+   "published": "2026-12-15T22:07:20+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "536b77c0af14efc6",
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+   "published": "2026-12-15T21:45:14+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "7ceefa0414bb6285",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "published": "2026-12-15T21:34:10+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "a267fbd220799af9",
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+   "published": "2026-12-15T21:09:49+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "08f848dc5c8bab1f",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "published": "2026-12-15T20:49:47+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "aeffeeec2dc62873",
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "summary": "Comments",
+   "published": "2026-12-15T20:48:44+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "d188f1c4104a6997",
+   "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+   "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+   "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
+   "published": "2026-12-15T20:30:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "31207903cb1a2907",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "published": "2026-12-15T20:28:45+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "5fd0403b7a5ebbc9",
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "published": "2026-12-15T19:48:51+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "f268b98466c10f02",
+   "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+   "summary": "Cases of the parasitic flies have tripled since the start of November.",
+   "published": "2026-12-15T19:44:38+00:00",
+   "source": "arstechnica",
+   "source_name": "Ars Technica",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "64c41dcdb214c017",
+   "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+   "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+   "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]",
+   "published": "2026-12-15T19:33:05+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "510c14665e998f37",
+   "title": "Bluesky gets an edit button",
+   "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+   "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
+   "published": "2026-12-15T19:15:36+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "67c205b8ee0b9b0e",
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "summary": "Comments",
+   "published": "2026-12-15T19:14:36+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "77329291428408ad",
+   "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+   "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+   "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]",
+   "published": "2026-12-15T19:04:36+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "8b57550b59630813",
+   "title": "Of course the Avengers sat down with Kai Cenat",
+   "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+   "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]",
+   "published": "2026-12-15T19:00:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "3b8a123b6d4ad357",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+   "published": "2026-12-15T19:00:00+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "7773f7190e2aa298",
+   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+   "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+   "published": "2026-12-15T18:55:14+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "3701f0a85b7a113e",
+   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "published": "2026-12-15T18:49:20+00:00",
+   "source": "arstechnica",
+   "source_name": "Ars Technica",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "fbca95833983a0bd",
+   "title": "Muse AI now has a Windows app",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+   "published": "2026-12-15T18:46:25+00:00",
+   "source": "theverge",
+   "source_name": "The Verge",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "05e0462200b690ff",
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "summary": "The fund will value Stripe at $159 billion.",
+   "published": "2026-12-15T18:44:04+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": true,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "eb06b7ef9536df04",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "published": "2026-12-15T18:00:31+00:00",
+   "source": "arstechnica",
+   "source_name": "Ars Technica",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "9a4a21fc4d0295e3",
+   "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+   "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+   "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+   "published": "2026-12-15T17:39:31+00:00",
+   "source": "arstechnica",
+   "source_name": "Ars Technica",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "8254a18748fc00c5",
+   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+   "published": "2026-12-15T17:25:56+00:00",
+   "source": "techcrunch",
+   "source_name": "TechCrunch",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "552e038940ccd6bc",
+   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "summary": "Comments",
+   "published": "2026-12-15T15:10:39+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "e2a173477aa3258b",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "summary": "Comments",
+   "published": "2026-12-15T14:53:47+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "9f1cc589d4594855",
+   "title": "Reverse Engineering an USB mouse (2024)",
+   "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+   "summary": "Comments",
+   "published": "2026-12-13T07:09:40+00:00",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "category": "technology",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "a6d9c6170767e01b",
+   "title": "श्री एभरेष्ट इनर्जी एण्ड इन्फ्रास्टक्चर फण्ड प्रा.लि. च.नं. ७४१",
+   "url": "https://www.doed.gov.np/content/1720/741/",
+   "summary": "",
+   "published": null,
+   "source": "doed",
+   "source_name": "DoED",
+   "category": "regulatory",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "391a9d12be13a7b9",
+   "title": "श्री राम्दिङ बेदिङ्ना हाइड्रोपावर प्रा.लि. च.नं. ६४६",
+   "url": "https://www.doed.gov.np/content/1719/mr--ramding-bedingna-hydropower-pvt-f-no-646/",
+   "summary": "",
+   "published": null,
+   "source": "doed",
+   "source_name": "DoED",
+   "category": "regulatory",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "14646ae757c2f6ef",
+   "title": "श्री फेस वाटर इनर्जी लि. च.नै ७४२",
+   "url": "https://www.doed.gov.np/content/1718/shree-face-water-energy-ltd-ch-nai-742/",
+   "summary": "",
+   "published": null,
+   "source": "doed",
+   "source_name": "DoED",
+   "category": "regulatory",
+   "is_document": false,
+   "priority": false,
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "3ca16b3770c635ac",
    "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
    "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
@@ -985,7 +1965,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2c28997cf10987bd",
@@ -999,7 +1979,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9cdae61a01ca1feb",
@@ -1013,7 +1993,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5c2f0abeaac5b207",
@@ -1027,7 +2007,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "439cd1a05ccaffd9",
@@ -1041,7 +2021,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "03e795698448e766",
@@ -1055,7 +2035,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5b4fcab7c5112824",
@@ -1069,7 +2049,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f2b616479714e1d2",
@@ -1083,7 +2063,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0bae27f0fea0d958",
@@ -1097,7 +2077,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d6af48ddb532c143",
@@ -1111,7 +2091,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "53a7231e798b0d0d",
@@ -1125,7 +2105,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cb6b2fbaa29af695",
@@ -1139,7 +2119,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "af9e84b9687512ca",
@@ -1153,7 +2133,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d60dff76c71601d4",
@@ -1167,7 +2147,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "704620659c2576b8",
@@ -1181,7 +2161,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dc184081d6320bc5",
@@ -1195,7 +2175,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "513c864e94834ea9",
@@ -1209,7 +2189,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bc956abd1df40a8a",
@@ -1223,7 +2203,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d80d9ee16448983a",
@@ -1237,7 +2217,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b9b40ea8116e2526",
@@ -1251,7 +2231,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0f4ca796ac4facea",
@@ -1265,7 +2245,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a6ec9479656a214f",
@@ -1279,7 +2259,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d1e0974a35dc6461",
@@ -1293,7 +2273,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7ab0ff570469a79c",
@@ -1307,7 +2287,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3b053309ddb7545c",
@@ -1321,7 +2301,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "91baf8e8789a87fe",
@@ -1335,7 +2315,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b7c363bce67806fd",
@@ -1349,7 +2329,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4ce6fb16e169e3d2",
@@ -1363,7 +2343,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "08a3b12d059f29de",
@@ -1377,7 +2357,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e196ad37fd067b30",
@@ -1391,7 +2371,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dbb0df64061f29ac",
@@ -1405,7 +2385,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5c2bb366295cbbfc",
@@ -1419,7 +2399,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9d20eaea759228d7",
@@ -1433,7 +2413,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d575444a15b31d7d",
@@ -1447,7 +2427,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9039e047630645a7",
@@ -1461,7 +2441,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "75cd8b492562cce2",
@@ -1475,7 +2455,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0e18c37be3bf41cf",
@@ -1489,7 +2469,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "87da57365a206195",
@@ -1503,7 +2483,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3ef1c12fe59c46eb",
@@ -1517,7 +2497,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5dfd22c9610383b9",
@@ -1531,7 +2511,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b94838843b0fd6c",
@@ -1545,7 +2525,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "433b7d9fa61b889c",
@@ -1559,7 +2539,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "affe3547d31f9aa0",
@@ -1573,7 +2553,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f439e7408ff5e6d0",
@@ -1587,7 +2567,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e1373696243f1d24",
@@ -1601,7 +2581,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "68ed798047cecc85",
@@ -1615,7 +2595,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3dfe47fd7a5db95b",
@@ -1629,7 +2609,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "51b3605fff513701",
@@ -1643,7 +2623,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b8ce88b4eaf99d0b",
@@ -1657,7 +2637,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e7f49d03120d3184",
@@ -1671,7 +2651,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b68d1814f5066560",
@@ -1685,7 +2665,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e87bf47521c82c00",
@@ -1699,7 +2679,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b94abf9aa5183db9",
@@ -1713,7 +2693,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "81648a63f35563a2",
@@ -1727,7 +2707,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5fe8dbafb1024431",
@@ -1741,7 +2721,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "302ee837358f2811",
@@ -1755,7 +2735,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3a5b92d313932e08",
@@ -1769,7 +2749,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1595a8694f687653",
@@ -1783,7 +2763,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "606572cc0524a706",
@@ -1797,7 +2777,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "87cd66e9d7bf4147",
@@ -1811,7 +2791,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "afa62fc2cfb79984",
@@ -1825,7 +2805,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a1c437003c07f08e",
@@ -1839,7 +2819,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b21ffcb8b7c9e75",
@@ -1853,7 +2833,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c428138d8f5bce24",
@@ -1867,7 +2847,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c70df09afaca0ecd",
@@ -1881,7 +2861,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6313960809978bdf",
@@ -1895,7 +2875,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "986c71a18a94630c",
@@ -1909,7 +2889,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e2c70d2cb28f567a",
@@ -1923,7 +2903,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4da6c8be586bb2aa",
@@ -1937,7 +2917,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d9a2d0b6be6ea0f5",
@@ -1951,7 +2931,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "da54c78542728afb",
@@ -1965,7 +2945,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7e370106168c95fe",
@@ -1979,7 +2959,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f6f6bf4487a99558",
@@ -1993,7 +2973,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5b44533952ad5c18",
@@ -2007,7 +2987,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0c9c59a965df23d0",
@@ -2021,7 +3001,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bdd7ed8bd9bf0705",
@@ -2035,7 +3015,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca3553138d07b2e9",
@@ -2049,7 +3029,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1bfbf420714ffbd9",
@@ -2063,7 +3043,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0b0ce6157556f24b",
@@ -2077,7 +3057,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e6df4b95102c1791",
@@ -2091,7 +3071,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f7ad521bddd0f564",
@@ -2105,7 +3085,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2d84386392eafbea",
@@ -2119,7 +3099,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ea43a87d4766704a",
@@ -2133,7 +3113,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c0dbaf4af8cd7cff",
@@ -2147,7 +3127,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cd0a732810cab1bc",
@@ -2161,7 +3141,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9aa589fe43260c80",
@@ -2175,7 +3155,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3ec0bfe0ab1fd278",
@@ -2189,7 +3169,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9900a6c1905fb4d0",
@@ -2203,7 +3183,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e16bfc1376e921f4",
@@ -2217,7 +3197,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f3ac32ac0c11c2c5",
@@ -2231,7 +3211,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "de5041e41f4afe1f",
@@ -2245,7 +3225,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6c1984ab60efb1e6",
@@ -2259,7 +3239,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d91038e5e4e9f842",
@@ -2273,7 +3253,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "132dc6c484e76822",
@@ -2287,7 +3267,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "50ca04a76bb1550d",
@@ -2301,7 +3281,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b1a946a3700014ec",
@@ -2315,7 +3295,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aa4a06acb747a191",
@@ -2329,7 +3309,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b5cc4cbf9ea783b5",
@@ -2343,7 +3323,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8242164d2bf5ef1f",
@@ -2357,7 +3337,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3e7940a2e7e7ec54",
@@ -2371,7 +3351,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "047df812d92bf396",
@@ -2385,7 +3365,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "de0473de02265af7",
@@ -2399,7 +3379,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "14b3d425f05289bf",
@@ -2413,7 +3393,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6645028237a9993e",
@@ -2427,7 +3407,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3217846c6a972233",
@@ -2441,7 +3421,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b306c4b3a777c172",
@@ -2455,7 +3435,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c980977f2cfaeaa2",
@@ -2469,7 +3449,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bd5f18f7d6005075",
@@ -2483,7 +3463,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "604652176b25898b",
@@ -2497,7 +3477,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3c89e6a0db6c1f3a",
@@ -2511,7 +3491,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9b1def05b0e33afd",
@@ -2525,7 +3505,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "addc8ad206cbb8dd",
@@ -2539,7 +3519,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ff5bcd9b6881105a",
@@ -2553,7 +3533,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6da431033bbe7a75",
@@ -2567,7 +3547,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6aaf4f79e926b0ff",
@@ -2581,7 +3561,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4a4ddd7a9b896ad0",
@@ -2595,7 +3575,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3aed0822c8a2380f",
@@ -2609,7 +3589,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "137b948785377b53",
@@ -2623,7 +3603,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a3d4e12acb0fbc8b",
@@ -2637,7 +3617,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "db1ef0209a2b1d2c",
@@ -2651,7 +3631,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bebfcd60bf75e826",
@@ -2665,7 +3645,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "62ca9e5a20433ff7",
@@ -2679,7 +3659,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "223cfbd19db544af",
@@ -2693,7 +3673,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "76aff60c1c188d32",
@@ -2707,7 +3687,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b32c1e75eeef5f1d",
@@ -2721,7 +3701,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0afd7ce83b23f3ef",
@@ -2735,7 +3715,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "349694a84d937410",
@@ -2749,7 +3729,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1a46f72aeb091045",
@@ -2763,7 +3743,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "80dce50db0b0c427",
@@ -2777,7 +3757,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1635d8f413b082ea",
@@ -2791,7 +3771,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cc7b8b015315126c",
@@ -2805,7 +3785,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "562415f52b1ed11f",
@@ -2819,7 +3799,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aabb0d9de9970720",
@@ -2833,7 +3813,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "406de54b55d34e23",
@@ -2847,7 +3827,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "565cbd0235ac6ab4",
@@ -2861,7 +3841,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "463cc3905a257b5d",
@@ -2875,7 +3855,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "21170a90e81b0a7a",
@@ -2889,7 +3869,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8be3f02be00f9beb",
@@ -2903,7 +3883,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f1aceaa610c681b0",
@@ -2917,7 +3897,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3f720fa699d19d11",
@@ -2931,7 +3911,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "19742868e1265108",
@@ -2945,7 +3925,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "94226acf6e1fe416",
@@ -2959,7 +3939,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "02ac0e3c803370bb",
@@ -2973,7 +3953,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "350adff22153a332",
@@ -2987,7 +3967,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0eb0c437c9fc81bc",
@@ -3001,7 +3981,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4668f5d47347edf2",
@@ -3015,7 +3995,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2122127f453ea2ca",
@@ -3029,7 +4009,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fc3b4591ab199a82",
@@ -3043,7 +4023,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7b946593ca94772b",
@@ -3057,7 +4037,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6635a8291fef7605",
@@ -3071,7 +4051,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "906c3c337e13ea11",
@@ -3085,7 +4065,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "352cdcb379c7f9e6",
@@ -3099,7 +4079,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ffea9b5d15657475",
@@ -3113,7 +4093,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "15ff1f50760f7c7f",
@@ -3127,7 +4107,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6aff313d52ba91fd",
@@ -3141,7 +4121,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5f06f485fa420fc8",
@@ -3155,7 +4135,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f195eea6f06762ff",
@@ -3169,7 +4149,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fa31ccb036121d08",
@@ -3183,7 +4163,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c72744374c8e712a",
@@ -3197,7 +4177,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "60c23f1ff44be1e4",
@@ -3211,7 +4191,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0091b09c63746ff2",
@@ -3225,7 +4205,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b991a50e4c580174",
@@ -3239,7 +4219,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b9efe73765a58617",
@@ -3253,7 +4233,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e22a8f59d16b6631",
@@ -3267,7 +4247,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6716835d184fb046",
@@ -3281,7 +4261,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d4d17b9ce7eb1fdc",
@@ -3295,7 +4275,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aa3ab7fc0a9ee49a",
@@ -3309,7 +4289,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8a2028b5a0c4e7c4",
@@ -3323,7 +4303,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1e7c01d7e25e03b6",
@@ -3337,7 +4317,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dab0d71a206e2dca",
@@ -3351,7 +4331,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9236c8cb0433a5be",
@@ -3365,7 +4345,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4955b8f899275f90",
@@ -3379,7 +4359,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "08cb9a570693574c",
@@ -3393,7 +4373,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4a19ad899d28d0d1",
@@ -3407,7 +4387,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7742b7b7f1ae858e",
@@ -3421,7 +4401,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d98f94693f020e26",
@@ -3435,7 +4415,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "637661d885b7f883",
@@ -3449,7 +4429,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f1978e3a305d511e",
@@ -3463,7 +4443,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "78eeba8eb32da142",
@@ -3477,7 +4457,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9040b1c37cf0f1b1",
@@ -3491,7 +4471,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ef42b9b700f87a40",
@@ -3505,7 +4485,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "68584a465889acb1",
@@ -3519,7 +4499,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a4c60ad838b25415",
@@ -3533,7 +4513,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ae4f9b1037153826",
@@ -3547,7 +4527,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ded3f399c6a95505",
@@ -3561,7 +4541,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "677d0b2744060614",
@@ -3575,7 +4555,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c410e2d1e01ce024",
@@ -3589,7 +4569,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cd49eebab20c1c72",
@@ -3603,7 +4583,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "42648b3008d961bc",
@@ -3617,7 +4597,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "94f9d3033ca9ace9",
@@ -3631,7 +4611,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "53af965e22ee0c52",
@@ -3645,7 +4625,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b793a6d01c3eff2e",
@@ -3659,7 +4639,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "28c8b7451063cdbd",
@@ -3673,7 +4653,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ddacc642e1c8bb41",
@@ -3687,7 +4667,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "09fc74d011477950",
@@ -3701,7 +4681,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c4927af0916c9dd4",
@@ -3715,7 +4695,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "521d7d381473527e",
@@ -3729,7 +4709,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ef68a6f028339a1d",
@@ -3743,7 +4723,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6224eec1480d2126",
@@ -3757,7 +4737,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7507e12e1673032a",
@@ -3771,7 +4751,7 @@
    "is_document": true,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9de2c38150a3ddfa",
@@ -3785,7 +4765,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3cde92d914bf4e27",
@@ -3799,7 +4779,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4fe7d1e8e5fc170a",
@@ -3813,7 +4793,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e0e92d3ef2b7a160",
@@ -3827,7 +4807,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7d893e72e0e3b6ca",
@@ -3841,7 +4821,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ac4a5de4c31f421d",
@@ -3855,7 +4835,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "18a20a5204262722",
@@ -3869,7 +4849,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5aa21d7dedff85f1",
@@ -3883,7 +4863,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5d8c27042a787d5f",
@@ -3897,7 +4877,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "11a4a290d56c0a52",
@@ -3911,7 +4891,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f839df6fd9f7077b",
@@ -3925,7 +4905,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b134e41c74fb289d",
@@ -3939,7 +4919,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b37170daff593af9",
@@ -3953,7 +4933,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "eb4db39ab2c260b8",
@@ -3967,7 +4947,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "49d923dc532c693f",
@@ -3981,7 +4961,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8ed5673b8bcd1e7b",
@@ -3995,7 +4975,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4024ba49dd083f88",
@@ -4009,7 +4989,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "816e5ce50262ea03",
@@ -4023,7 +5003,7 @@
    "is_document": true,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b89e8cef4592dd2d",
@@ -4037,7 +5017,7 @@
    "is_document": true,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "af9eb52e971423da",
@@ -4051,7 +5031,7 @@
    "is_document": true,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2524d218f59fca24",
@@ -4065,7 +5045,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2e1765679ed6e386",
@@ -4079,7 +5059,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d927a8e3561df40b",
@@ -4093,7 +5073,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "648b5a6dfaa6bf22",
@@ -4107,7 +5087,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "38049ffc0b822a6c",
@@ -4121,7 +5101,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6a13cc7b17bc0c99",
@@ -4135,7 +5115,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7ed92f7209c43ebe",
@@ -4149,7 +5129,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dc5b837b23cd97c4",
@@ -4163,7 +5143,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "22d53bdeb0864de9",
@@ -4177,7 +5157,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6287ca3c5507c5f8",
@@ -4191,7 +5171,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5905336d46af49a0",
@@ -4205,7 +5185,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "deb03e92f079801e",
@@ -4219,7 +5199,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7fc55e692f805927",
@@ -4233,7 +5213,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "066aafc0b52a54cd",
@@ -4247,7 +5227,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ecf2fb926bbb9f79",
@@ -4261,7 +5241,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a42958405e334dea",
@@ -4275,7 +5255,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "23d082927f4f54c4",
@@ -4289,7 +5269,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "852f99ba156a71d7",
@@ -4303,7 +5283,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d77c6e93896bb706",
@@ -4317,7 +5297,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b1d1051c980b4a54",
@@ -4331,7 +5311,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "57cd156d821d7a51",
@@ -4345,7 +5325,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8c00688000d0d90d",
@@ -4359,7 +5339,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3312b8728e363610",
@@ -4373,7 +5353,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6f3377bfeee1d373",
@@ -4387,7 +5367,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "68497e1d959e1ae0",
@@ -4401,7 +5381,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7c51a3045bd8af33",
@@ -4415,7 +5395,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8ad4eebca4c87bed",
@@ -4429,7 +5409,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a3787aab22cc4920",
@@ -4443,7 +5423,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8a8e7f3dfc6119dd",
@@ -4457,7 +5437,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c0dd4fc055b74036",
@@ -4471,7 +5451,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a27d994dbfcf9ac2",
@@ -4485,7 +5465,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "669b51937a7c070d",
@@ -4499,7 +5479,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3af9a7860bbfd6b7",
@@ -4513,7 +5493,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2650d7d03ecd6458",
@@ -4527,7 +5507,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c447b17e6b7bfe4c",
@@ -4541,7 +5521,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6195d276f2abb63f",
@@ -4555,7 +5535,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "27e281f47fbf6cac",
@@ -4569,7 +5549,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "26ace21b1bf83c0e",
@@ -4583,7 +5563,7 @@
    "is_document": false,
    "priority": true,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "61d528b53275bca4",
@@ -4597,7 +5577,7 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "86f8f7f383f80a79",
@@ -34669,846 +35649,6 @@
    "is_document": false,
    "priority": false,
    "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "id": "fc75705206f7be03",
-   "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-   "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-   "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
-   "published": "2026-11-30T18:50:02+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "b590b17e37f4eab1",
-   "title": "आजसम्म सिटिजन्स सुपर ५० का इकाइहरु खरिदका लागि आवेदन दिन सकिने",
-   "url": "https://insurancekhabar.com/as-of-today-citizens-super-50-units-can-be-applied-for-purchase/",
-   "summary": "काठमाडौं । सिटिजन्स म्युचुअल फन्डअन्तर्गत सञ्चालित हुने ‘सिटिजन्स सुपर ५०’ का इकाइहरु खरिदका लागि आवे दिने आज मंसिर १४ गते अन्तिम दिन रहेको छ। यस योजनाका इकाइहरु गत मंसिर २ गतेदेखि बिक्री खुला गरिएको थियो। योजना व्यवस्थापक सिटिजन्स क्यापिटलले यस योजनाका १० रुपैयाँ अंकित मूल्यका १० करोड इकाइ निष्कासन गरेको छ। त्समध्ये न्यूनतम १ करोड […]",
-   "published": "2026-11-30T04:37:23+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "d6356afe25ca3e48",
-   "title": "नबिल ग्रोथ फन्डमा आवेदन दिने म्याद लम्बियो",
-   "url": "https://insurancekhabar.com/the-deadline-to-apply-for-the-nabil-growth-fund-has-been-extended/",
-   "summary": "काठमाडौं । नबिल म्युचुअल फन्डअन्तर्गत सञ्चालित ‘नबिल ग्रोथ फन्डको इकाइ खरिदका लागि आवेदन दिने अवधि लम्बिएको छ। योजना व्यवस्थापक नबिल इन्भेस्टमेन्ट बैंकिङका अनुसार अब यस योजनाका इकाइ खरिदका लागि अब मंसिर २३ गतेसम्म आवेदन दिन सकिनेछ। यद्यपि, मागभन्दा बढी आवेदन परेमा सोभन्दा अगावै जुनसुकै बेला सूचना प्रकाशित गरी निष्काशन बन्द गरिने क्यापिटलले जनाएको छ। यस […]",
-   "published": "2026-11-30T04:29:23+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "e7b5128b8c336d4f",
-   "title": "खण्डहरबाट ब्युँतिने पर्खाइमा विराटनगर जुट मिल्स",
-   "url": "https://www.ratopati.com/story/608490/biratnagar-jute-mills-awaits-revival-from-ruins",
-   "summary": "विराटनगर । खण्डहर बनेको देशको पहिलो आधुनिक उद्योग विराटनगर जुट मिल्स पुनः सञ्चालनमा ल्याउन सरकारले प्रक्रिया अघि बढाएको छ । ३५ वर्षका लागि सार्वजनिक-निजी साझेदारी (पीपीपी) मोडलमा उद्योग सञ्चालन गर्न गत मंसिर ९ गते सरकारले आशयपत्र माग",
-   "published": "2026-11-30T04:17:41+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "0f4135a8388bc22c",
-   "title": "आशुतोष इनर्जीको आइपीओ आजबाट बिक्री खुला",
-   "url": "https://insurancekhabar.com/ashutosh-energy-ipo-opens-for-sale-today/",
-   "summary": "काठमाडौं। आशुतोष इनर्जीले आज मंसिर १४ गतेदेखि पहिलो चरणको आइपीओ बिक्री खुला गरेको छ। कम्पनीले पहिलो चरणमा आयोजना प्रभावित क्षेत्रका स्थानीय र वैदेशिक रोजगारीमा रहेका नेपालीहरुका लागि आइपीओ जारी गरेको हो। कम्पनीले जारी पुँजी ६० करोड रुपैयाँको २० प्रतिशत अर्थात १२ करोड रुपैयाँबराबरको १२ लाख कित्ता शेयर निष्कासन गर्ने अनुमति पाएको छ। त्यसमध्ये ६ करोड […]",
-   "published": "2026-11-30T04:17:10+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "944338c02969f6dc",
-   "title": "भारतको इन्धन महँगीको असर नेपालमा, खाद्य र यातायातमा मूल्यवृद्धिको दबाब",
-   "url": "https://insurancekhabar.com/impact-of-indias-fuel-inflation-in-nepal-pressure-from-price-hikes-in-food-and-transportation/",
-   "summary": "काठमाडौं। भारतमा इन्धन तथा ऊर्जा मूल्यमा भएको तीव्र वृद्धिले थोक मुद्रास्फीति १२.२९ प्रतिशत पुगेका बेला नेपालमा पनि महँगीको दबाब बढेको छ। नेपालमा खाद्यवस्तुदेखि यातायात र निर्माण सामग्रीसम्मको मूल्यवृद्धि उच्च देखिएको छ। भारतमा बढ्दो इन्धन लागतले नेपालमा आयात हुने वस्तुको मूल्य र ढुवानी खर्चमार्फत थप दबाब सिर्जना गर्न सक्ने जोखिम देखिएको छ। नेपाल राष्ट्र बैंकका अनुसार […]",
-   "published": "2026-11-30T04:12:10+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "704e7551aa256071",
-   "title": "रामायणको आक्रामक कमाइ जारी, ‘धुरन्धर २’ लाई उछिन्दै बन्यो दोस्रो सर्वाधिक कमाउने भारतीय फिल्म",
-   "url": "https://www.ratopati.com/story/608488/ramayanas-aggressive-earnings-continue-surpassing-dhurandhar-2-to-become-the-second-highest-grossing-indian-film",
-   "summary": "मुम्बई । प्रदर्शनको २५औँ दिनमा पनि रणवीर कपुर अभिनित फिल्म ‘रामायण: पार्ट १’ ले बक्स अफिसमा आक्रामक व्यापार जारी राखेको छ । चौथो शुक्रबार ८ करोड ४५ लाख र शनिबार १४ करोड ६५ लाख भारु कमाएको फिल्मले",
-   "published": "2026-11-30T04:09:51+00:00",
-   "source": "ratopati",
-   "source_name": "Ratopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "de7f8c027714bfa2",
-   "title": "एभरेष्ट कलरले डाक्यो वार्षिक साधारणसभा, के-के छन् अजेन्डा ?",
-   "url": "https://insurancekhabar.com/everest-caller-called-the-annual-general-meeting-what-are-the-agendas/",
-   "summary": "काठमाडौं । एभरेष्ट कलरले आफ्नो तेस्रो वार्षिक साधारणसभा आह्वान गरेको छ। कम्पनी सञ्चालक समितिको बैठकले वार्षिक साधारणसभा आउँदो पुस १३ गते आयोजना गर्ने निर्णय गरेको हो। सभा भुक्तपुरको मध्यपुर थिमीस्थित ह्वाइट प्यालेस ब्यांक्वेटमा मध्याह्न १२ः३० बजेबाट सुरु हुनेछ। सभाले कम्पनीले ऐन, २०६३ ले व्यवस्था गरेभन्दा बढीको खर्चलाई पूर्वस्वीकृतिका लागि विशेष प्रस्ताव पारित गर्नेछ। सभाले सर्वसाधारणभाबाट […]",
-   "published": "2026-11-30T04:02:28+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "9f865eef08d07bec",
-   "title": "काठमाडौं महानगरले विद्यालय तहमै जलवायु परिवर्तनसम्बन्धी व्यावहारिक ज्ञान पाठ्यक्रममा समेट्ने",
-   "url": "https://bizmandu.com/content/20261130094044.html",
-   "summary": "काठमाडौं। काठमाडौं महानगरपालिकाले विद्यालय तहदेखि नै जलवायु परिवर्तनसम्बन्धी व्यावहारिक ज्ञान तथा सीपलाई स्थानीय पाठ्यक्रममा समावेश गर्ने भएको छ। बालबालिका र युवाको सहभागितालाई प्राथमिकता दिँदै महानगरले जलवायु सुरक्षालाई प्रत्येक नागरिकको अधिकारका रूपमा स्थापित गर्ने प्रतिबद्धता जनाएको छ। मंसिर ७ देखि १३ गतेसम्म सञ्चालन भएको ‘काठमाडौं जलवायु कार्य सप्ताह’ समापनका अवसरमा महानगरले ‘काठमाडौं जलवायु घ",
-   "published": "2026-11-30T03:55:44+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "bb2702ae0dc65aa6",
-   "title": "डिप्रोक्स लघुवित्तको लाभांश घोषणा, बोनस र नगद कति ?",
-   "url": "https://insurancekhabar.com/how-much-dividend-bonus-and-cash-for-diprox-microfinance/",
-   "summary": "काठमाडौं । डिप्रोक्स लघुवित्त वित्तीय संस्थाले आर्थिक वर्ष २०८२।८३ का लागि लाभांश घोषणा गरेको छ। संस्थाको सञ्चालक समितिको शुक्रबार बसेको बैठकले उक्त आर्थिक वर्षको वितरणयोग्य मुनाफाबाट शेयरधनीहरुलाई हाल कायम चुक्तापुँजी २ अर्ब ५ करोड ५१ लाख १४ हजार २६५.६९ रुपैयाँको कुल १५ प्रतिशतले हुन आउने ३० करोड ८२ लाख ६७ हजार १३९.८५ रुपैयाँबराबरको लाभांश वितरण […]",
-   "published": "2026-11-30T03:51:43+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "6b495394da865067",
-   "title": "नेपाली राष्ट्रिय क्रिकेट टोलीका मुख्य प्रशिक्षक स्टुअर्ट लले पदबाट दिए राजीनामा, कारण पारिवारिक",
-   "url": "https://bizmandu.com/content/20261130093215.html",
-   "summary": "काठमाडौं। नेपाली राष्ट्रिय क्रिकेट टोलीका मुख्य प्रशिक्षक स्टुअर्ट लले पदबाट राजीनामा दिएका छन्। क्रिकेट संघ नेपाल (क्यान) ले सोमबार प्रेस विज्ञप्ति जारी गर्दै उनले अपरिहार्य व्यक्तिगत परिस्थितिका कारण राजीनामा दिएको जनाएको हो। क्यानका अनुसार स्टुअर्टले आफ्नो परिवारसँग सम्बन्धित परिस्थितिका कारण राजीनामा दिँदै परिवारसहित स्वदेश फर्कने निर्णय गरेको क्यानले जनाएको छ। नेपालले यही साताबाट वर्ल्डकप क्व",
-   "published": "2026-11-30T03:47:15+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "fe1d02ce99fe8612",
-   "title": "तीन महिनामा कुन म्युचुअल फन्डको मूल्य बढ्यो, कुनको घट्यो?",
-   "url": "https://www.setopati.com/kinmel/banking/403663",
-   "summary": "कुनै म्युचुअल फन्डको इकाइ मूल्य बढ्दैमा त्यो लगानीका लागि राम्रो हुन्छ भन्ने छैन। पछिल्लो तीन महिनामा केही फन्डको मूल्य उल्लेख्य बढेको छ भने केहीको घटेको छ। लगानी गर्नुअघि मूल्यसँगै अरू के–के कुरा हेर्नुपर्छ?",
-   "published": "2026-11-30T03:42:00+00:00",
-   "source": "setopati",
-   "source_name": "Setopati",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "6ea8c672aa0b3231",
-   "title": "फर्स्ट माइक्रोफाइनान्सको ११.०५% लाभांश सुरक्षित गर्ने आज अन्तिम दिन",
-   "url": "https://clickmandu.com/2026/11/508627.html",
-   "summary": "काठमाडौं । फर्स्ट माइक्रोफाइनान्स लघुवित्त वित्तीय संस्थाको ११.०५२६ प्रतिशत नगद लाभांश सुरक्षित गर्ने आज अन्तिम दिन रहेको छ । संस्थाले साधारण सभा तथा लाभांश वितरण प्रयोजनका लागि मंसिर १५ गते एक दिन बुक क्लोज गर्ने भएपछि आजसम्म नेप्सेमा कारोबार भई कायम रहने शेयरधनीले प्रस्तावित लाभांश प्राप्त गर्न सक्नेछन् । संस्थाले गत आर्थिक वर्षको मुनाफाबाट हाल […]",
-   "published": "2026-11-30T03:38:51+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "69a5c2888800b900",
-   "title": "आशुतोष इनर्जीको आईपीओ खुल्यो, क-कसले दिन पाउँछन् आवेदन ?",
-   "url": "https://arthasarokar.com/2026/11/ashutosh-energys-ipo-opened-who-gets-to-apply.html",
-   "summary": "काठमाडौँ । आशुतोष इनर्जी लिमिटेडले आयोजना प्रभावित क्षेत्रका स्थानीय बासिन्दा र वैदेशिक रोजगारीमा रहेका नेपालीका लागि प्राथमिक सेयर (आईपीओ) निष्कासन तथा बिक्री खुला गरेको छ । कम्पनीले प्रतिकित्ता १०० रुपैयाँ अंकित मूल्यका ६ लाख कित्ता शेयर आयोजना प्रभावित क्षेत्रका स्थानीय बासिन्दाका लागि निष्कासन गरेको हो । त्यसमध्ये ३ लाख कित्ता आयोजनाको अति प्रभावित क्षेत्रका बासिन्दा Continue reading \"आशुतोष इ",
-   "published": "2026-11-30T03:31:57+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "d6e8bbf0c1263217",
-   "title": "नेप्सेमा नयाँ बेन्चमार्क इन्डेक्स आउँदै, कारोबारयोग्य सेयरले पाउनेछ प्राथमिकता",
-   "url": "https://bankingkhabar.com/archives/170721",
-   "summary": "बैंकिङ खबर / नेपालको पुँजीबजारमा बजारको वास्तविक अवस्था मापन गर्ने उद्देश्यसहित नेपाल स्टक एक्सचेन्ज (नेप्से) ले नयाँ बेन्चमार्क इन्डेक्स ल्याउने तयारी गरेको छ। हालको परिसूचकमा कम्पनीको कुल बजार पुँजीकरणलाई आधार बनाइने हुँदा बजारमा वास्तविक रूपमा कारोबारका लागि उपलब्ध नभएका सेयरको प्रभावसमेत सूचकाङ्कमा पर्ने गरेको छ । यसलाई सम्बोधन गर्न नेप्सेले कारोबारयोग्य सेयरलाई प्राथमिकता दिने नयाँ […] The po",
-   "published": "2026-11-30T03:31:52+00:00",
-   "source": "bankingkhabar",
-   "source_name": "Banking Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "47c6665dd67a193e",
-   "title": "अमेरिकामा रिपब्लिक फर्स्टपछि युनाइटेड फिडेलिटी बैंक डुब्यो, निक्षेप फिर्ता गर्न नसकेपछि बन्द भयो बैंक !",
-   "url": "https://arthasarokar.com/2026/11/after-republic-first-in-america-united-fidelity-bank-sank-the-bank-closed-after-failing-to-repay-deposits.html",
-   "summary": "काठमाडौँ । अमेरिकी नियामक निकायले युनाइटेड फिडेलिटी बैंक बन्द गर्दै आफ्नो नियन्त्रणमा लिएको छ । निक्षेपकर्ताको मागअनुसार रकम भुक्तानी गर्न नसक्ने जोखिम बढेपछि बैंक बन्द गरिएको हो । यो सन् २०२४ यताकै सम्पत्तिका आधारमा अमेरिकाको सबैभन्दा ठूलो बैंक विफलता हो । इन्डियानाको इभान्सभिलमा मुख्यालय रहेको बैंकका अमेरिका तथा यूएस भर्जिन आइल्यान्ड्ससहित पाँच क्षेत्रमा २२ वटा Continue reading \"अमेरिकामा रिपब्ल",
-   "published": "2026-11-30T03:22:37+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "725bea53f33f1925",
-   "title": "पाँच हजार तलबी शिक्षकबाट अर्बौ लगानी गर्ने कम्पनीको सीइओसम्म, जसले खोज्दैछन् गाउँका सम्भावना",
-   "url": "https://bizmandu.com/content/20261130090513.html",
-   "summary": "काठमाडौं। बागलुङ जैमिनीमा मासिक पाँच हजार दुई सय रुपैयाँ तलबमा शिक्षकको जागिरबाट व्यावसायिक यात्रा सुरु गरेका बाबुराम शर्मा अहिले अर्बौं रुपैयाँ कर्जा परिचालन गर्ने वित्तीय संस्थाको नेतृत्व गरिरहेका छन्। शिक्षक, बैंकर र अटोमोबाइल व्यवसायको व्यवस्थापक हुँदै उनी आईएमई ग्रुपअन्तर्गतको भेन्चर हायर पर्चेज लिमिटेडको प्रमुख कार्यकारी अधिकृत (सीईओ) छन्। उनको नेतृत्वमा रहेको कम्पनीले अहिलेसम्म करिब ६ […] T",
-   "published": "2026-11-30T03:20:13+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "3186b03184b81517",
-   "title": "सुकुमवासी होल्डिङ सेन्टरका विद्यार्थी लिन गएन सरकारी बस",
-   "url": "https://www.onlinekhabar.com/2026/11/2067666/government-bus-fails-to-pick-up-students-from-bode-sukumvasi-holding-center",
-   "summary": "१४ मंसिर, काठमाडौं । भक्तपुरको बोडे र खरिपाटीस्थित सुकुमवासी सेल्टरमा बस्दै आएका विद्यार्थीलाई विद्यालय पुर्‍याउने र घर फर्काउने सरकारी बस आज विद्यार्थी लिन गएको छैन । बस नआएपछि विद्यार्थी विद्यालय जान पाएका छैनन् । बोडेस्थित कृषि विकास बैंकको तालिम केन्द्रमा बस्दै आएका झवरलाल उराउ र खरिपाटीस्थित विद्युत् प्राधिकरणको तालिम केन्द्रमा बस्दै आएका पवन गुरुङले सरकारी […]",
-   "published": "2026-11-30T03:04:14+00:00",
-   "source": "onlinekhabar",
-   "source_name": "Online Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "c231901ba2024a80",
-   "title": "कोशीको अर्थतन्त्र बदल्ने प्रतिबद्धता, उद्योगीको प्रश्न– उद्योग चलाउने वातावरण खोइ ?",
-   "url": "https://clickmandu.com/2026/11/508618.html",
-   "summary": "विराटनगर । कोशी प्रदेशको अर्थतन्त्र चलायमान बनाउने, उत्पादन र निर्यात बढाउने तथा निजी क्षेत्रको मनोबल उकास्ने प्रतिबद्धता राजनीतिक नेतृत्वले फेरि दोहोर्‍याएको छ । तर, उद्योगी व्यवसायीले भने वर्षौंदेखि भोग्दै आएका समस्या सुनाउँदै प्रतिबद्धताभन्दा परिणाम खोज्नुपर्नेमा जोड दिएका छन् । कुनै समय चामल निर्यात गर्ने कोशी प्रदेश अहिले आयातमा निर्भर हुन थालेको छ । सञ्चालनमा रहेका […]",
-   "published": "2026-11-30T02:58:49+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "00d992a99b0a7200",
-   "title": "चौकी भित्रै तास खेल्ने ४ प्रहरीलाई जिम्मेवारीबाट हटाइयो !",
-   "url": "https://arthasarokar.com/2026/11/four-police-officers-playing-cards-inside-the-outpost-were-removed-from-their-duties.html",
-   "summary": "काठमाडौँ । प्रहरी चौकी भित्रै तास खेल्ने प्रहरीलाई जिम्मेवारीबाट हटाइएको छ । वडा प्रहरी कार्यालय नारायणगढको कार्यालयभित्रै तास खेलिरहेको भेटिएपछि ४ जना प्रहरीलाई जिम्मेवारीबाट हटाइएको हो । उनीहरुमाथि थप छानबिन तथा कारवाही प्रक्रिया अघि बढाउन वडा प्रहरी कार्यालयको जिम्मेवारीबाट हटाएर जिल्ला प्रहरी कार्यालय चितवन तानिएको छ । जिम्मेवारीबाट हटाइएका ४ जना प्रहरीमाथि प्रचलित प्रहरी नियमावली, Continue re",
-   "published": "2026-11-30T02:41:18+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "4eeb8d7b98b4031a",
-   "title": "अर्थतन्त्रको साँचो कडीः संवादबाट परिणामसम्मको यात्रा",
-   "url": "https://clickmandu.com/2026/11/508431.html",
-   "summary": "आर्थिक विकास र समृद्धीको लागि नीतिगत सुधारको घोषणा मात्र पर्याप्त हुँदैन् । त्यसको प्रभाव उद्योगको उत्पादन, लगानीको विस्तार र रोजगारी सिर्जनामा देखिनुपर्छ । सरकार र निजी क्षेत्रबीचको संवाद अब ठोस कार्यान्वयन र परिणाममा रूपान्तरण हुन आवश्यक छ । आजको अवस्थामा एउटा स्वाभाविक प्रश्न उठेको छ त्यो के भने सरकार र निजी क्षेत्र अब साँच्चै संवाद […]",
-   "published": "2026-11-30T02:37:53+00:00",
-   "source": "clickmandu",
-   "source_name": "Clickmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "86c7634d1cf5e47c",
-   "title": "अडिट फर्मको गाडी तस्करीमा प्रयोग, चार्टर्ड एकाउन्टेन्ट पीयूष लुनियाँमाथि अनुसन्धान गर्दै प्रहरी !",
-   "url": "https://arthasarokar.com/2026/11/audit-firms-vehicle-used-in-smuggling-police-investigating-chartered-accountant-piyush-luniya.html",
-   "summary": "काठमाडौँ । चार्टर्ड एकाउन्टेन्ट (सिए)को गाडी तस्करीमा प्रयोग भएको पाइएको छ । सिए एसोसिएसन मोरङका पूर्व अध्यक्ष समेत रहेका सिए पीयूष लुनियाँको अडिट फर्मको नाममा दर्ता रहेको गाडी (डिपल-ईभी) तस्करीमा प्रयोग भएको पाइएको हो । भारतबाट लुकाइछिपाई अगाडीपट्टीको डिक्कीमा कस्मेटिक सामान तस्करी गरिरहेको अवस्थामा सो गाडी नियन्त्रणमा लिइएको मोरङको सशस्त्र प्रहरी बलको सीमा सुरक्षा गुल्म Continue reading \"अडिट फर",
-   "published": "2026-11-30T02:12:24+00:00",
-   "source": "arthasarokar",
-   "source_name": "Artha Sarokar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "9420bbc9823846e8",
-   "title": "उत्पादन र निर्यात बढाउने उद्योगलाई सरकारले पैसा दिने नयाँ नियम ल्यायो",
-   "url": "https://insurancekhabar.com/the-government-introduced-new-rules-to-fund-industries-that-increase-production-and-exports/",
-   "summary": "काठमाडौं । सरकारले देशभित्रै उत्पादन र निर्यात बढाउन ‘उत्पादनमा आधारित प्रोत्साहन कार्यक्रम सञ्चालन कार्यविधि, २०८३’ लागू गरेको छ। उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालयले ल्याएको यो नियमअनुसार तोकिएका सामान बनाउने वा भारतबाहेक अरू देशमा निर्यात गर्ने उद्योगले बढीमा १० प्रतिशतसम्म प्रोत्साहन रकम पाउन सक्छन्। तर, मूल्याङ्कनमा कम्तीमा ५० अङ्क त ल्याउनैपर्छ, अनि एक वर्षमा एउटा उद्योगले […]",
-   "published": "2026-11-30T01:52:35+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "4f5e430842b46f64",
-   "title": "महँगी घटाउने उपाय खोज्न उद्योग मन्त्रालयले बनायो अध्ययन समिति",
-   "url": "https://insurancekhabar.com/the-ministry-of-industry-formed-a-study-committee-to-find-ways-to-reduce-inflation/",
-   "summary": "काठमाडौं । बजारमा खानेकुरा लगायत अत्यावश्यक सामानको भाउ आकासिएर सर्वसाधारणलाई छटपटी भइरहेका बेला उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालयले महँगी कसरी घटाउने भनेर अध्ययन गर्न एउटा समिति बनाएको छ। मन्त्रालयले २०८३ मङ्सिर ११ गते मन्त्रीस्तरीय निर्णयबाट सहसचिव नमराज घिमिरेको संयोजकत्वमा यो समिति गठन गरेको हो। खाद्यान्न लगायत दैनिक चाहिने सामानको मूल्य बढेको कुरामा मन्त्रालयले गम्भीर चासो […]",
-   "published": "2026-11-30T01:45:10+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "3cb5d947982980fd",
-   "title": "आजसम्म शेयर किन्नेले फर्स्ट माइक्रोफाइनान्सको प्रस्तावित लाभांश पाउने, कति दिँदैछ बोनश र नगद ?",
-   "url": "https://insurancekhabar.com/so-far-shareholders-will-receive-the-proposed-dividend-from-first-microfinance-how-much-bonus-and-cash-is-being-given/",
-   "summary": "काठमाडौं । फर्स्ट माइक्रोफाइनान्स लघुवित्त वित्तीय संस्थाको लाभांश सुरक्षित गर्ने आज अन्तिम दिन रहेको छ। साधारण सभा तथा लाभांश वितरण प्रयोजनार्थ लघुवित्तले भोली मंसिर १५ गते एक दिनका लागि बुकक्लोज गर्दैछ। यस अनुसार आजसम्म नेप्सेमा कारोबार भइ कायम शेयरधनीहरुले लघुवित्तको साधारण सभामा सहभागिता जनाउन तथा लघुवित्तले वितरण गर्ने लाभांश प्राप्त गर्न सक्नेछन्। संस्थाले आफ्नो १७ […]",
-   "published": "2026-11-30T01:31:14+00:00",
-   "source": "insurancekhabar",
-   "source_name": "Insurance Khabar",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "2e0e39865d65a378",
-   "title": "स्पेनमा समाजवादी प्रधानमन्त्री सान्चेजको हार, दक्षिणपन्थी शक्तिको उदय",
-   "url": "https://bizmandu.com/content/20261130071520.html",
-   "summary": "स्पेनको आमनिर्वाचनमा दक्षिणपन्थी पिपुल्स पार्टी (पीपी)ले स्पष्ट जित हासिल गरेको छ। मतगणना ९९ प्रतिशतभन्दा बढी सकिँदा सबैभन्दा ठूलो दल बनेको पीपीसँग अति दक्षिणपन्थी दल भोक्सले गठबन्धन गरे संसद्मा बहुमत पुग्ने देखिएको छ। निर्वाचन परिणामपछि समाजवादी प्रधानमन्त्री पेद्रो सान्चेजले पनि हार स्वीकार गरेका छन्। उनले यसलाई दुःखद रात भन्दै प्रगतिशील पक्ष दक्षिणपन्थी शक्तिभन्दा बलियो बन्न नसकेको […] The post",
-   "published": "2026-11-30T01:30:20+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "3b8aa658815a4576",
-   "title": "विदेशी मुद्राको आजको विनिमय दर : कुवेती र बहराइन दिनारसँगै बढ्यो ओमानी रियालको भाउ",
-   "url": "https://bizmandu.com/content/20261130063714.html",
-   "summary": "काठमाडौं। सोमबार कुवेती दिनार, बहराइन दिनार र ओमानी रियालको भाउ बढेको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको विनिमय दरअनुसार आज १ कुवेती दिनारको खरिददर ४८०.७१ रुपैयाँ र बिक्रीदर ४८२.६५ रुपैयाँ छ। आइतबार १ कुवेती दिनारको खरिददर ४८०.६७ रुपैयाँ र बिक्रीदर ४८२.६२ रुपैयाँ थियो। यस्तै, १ बहराइन दिनारको खरिददर आज ३९३.८५ रुपैयाँ कायम भएको छ। बिक्रीदर […] The post विदेशी मुद्राको आजको विनिमय दर : कुवेती र",
-   "published": "2026-11-30T00:52:14+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "99d5716820d5c0c3",
-   "title": "सेयर बजारका विज्ञ अध्यक्ष हुँदा पनि सेबोनको गति उस्तै, सुधारका ठूला घोषणा कार्यान्वयन कमजोर",
-   "url": "https://bizmandu.com/content/20261130061500.html",
-   "summary": "काठमाडौं। आइपीओ अनुमति माग्दै वैशाखयता तीन दर्जन कम्पनी नेपाल धितोपत्र बोर्ड (सेबोन)मा पुगे। २०८२ वैशाखसम्म आइपीओ अनुमतिको सूचीमा ८७ कम्पनी रहेकामा मंसिर दोस्रो सातासम्म यो संख्या ११९ पुगेको छ। तर, वैशाख दोस्रो सातायता आइपीओ बिक्री गर्न आवेदन दिएकामध्ये ३ कम्पनीले मात्रै अनुमति पाएका छन्। सेबोनमा आइपीओ अनुमतिका लागि ३ वर्षदेखिका आवेदन छन्। सबै प्रक्रिया पुर्‍याउँदा […] The post सेयर बजारका विज्ञ अ",
-   "published": "2026-11-30T00:30:00+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "beda499f57485396",
-   "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-   "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-   "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-   "published": "2026-11-30T00:00:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "41be7816f6b5dab9",
-   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-   "published": "2026-11-29T21:54:57+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "07f9056c8e509c4b",
-   "title": "Jensen Huang scheduled to testify before Congress this week",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-   "published": "2026-11-29T21:43:48+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "810c829ac21ebef8",
-   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-   "published": "2026-11-29T21:29:31+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "0848d8022fd219a2",
-   "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-   "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-   "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
-   "published": "2026-11-29T21:01:01+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "b50c63416d154141",
-   "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-   "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-   "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
-   "published": "2026-11-29T20:30:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "b35649bb35527bfc",
-   "title": "Is the newsletter business slowing down?",
-   "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-   "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-   "published": "2026-11-29T20:20:12+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "dea25a1a95b4fcaa",
-   "title": "RuneScape breached, dev says change your password ASAP",
-   "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-   "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
-   "published": "2026-11-29T20:02:26+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "ce5257aada6b3271",
-   "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-   "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-   "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
-   "published": "2026-11-29T20:00:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "7e7169d2f79dd7e3",
-   "title": "These are some of our favorite Cyber Monday deals under $100",
-   "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-   "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]",
-   "published": "2026-11-29T19:48:46+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "625e43599649498e",
-   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-   "published": "2026-11-29T19:46:59+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "3dfb61b99bfde891",
-   "title": "Trump-backed crypto token takes another dive",
-   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-   "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-   "published": "2026-11-29T18:38:49+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "af0f311a1c8ac172",
-   "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-   "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-   "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-   "published": "2026-11-29T18:23:27+00:00",
-   "source": "arstechnica",
-   "source_name": "Ars Technica",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "955e1553b777dc3d",
-   "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-   "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-   "summary": "At over $300, the QuietOn are a pricey purchase.",
-   "published": "2026-11-29T18:00:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "1d9537b6909e6832",
-   "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-   "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-   "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, […]",
-   "published": "2026-11-29T17:53:06+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "eeb6c0a4417bc088",
-   "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-   "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-   "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-   "published": "2026-11-29T17:35:00+00:00",
-   "source": "techcrunch",
-   "source_name": "TechCrunch",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "d1f994f406fba8ed",
-   "title": "पाकिस्तान ‘ए’ लाई १ विकेटले हराउँदै श्रीलंका ‘ए’ एसिया कप राइजिङ स्टार्सको च्याम्पियन",
-   "url": "https://bizmandu.com/content/20261129231526.html",
-   "summary": "काठमाडौं। श्रीलंका ‘ए’ एसिया कप राइजिङ स्टार्सको च्याम्पियन बनेको छ। एसिया कप राइजिङ स्टार्सको आज सम्पन्न फाइनल खेलमा पाकिस्तानलाई १ विकेटले हराएर श्रीलंका च्याम्पियन बनेको हो। कतारको दोहास्थित वेस्ट इण्ड पार्कमा टस जितेर ब्याटिङमा उत्रिएको पाकिस्तानले निर्धारित निर्धारित ५० ओभरमा ९ विकेट गुमाउँदै २१६ रन बनाएको थियो। जवाफी ब्याटिङमा उत्रिएको श्रीलंकाले पाकिस्तानका लागि शाहजैब खानले […] The post पा",
-   "published": "2026-11-29T17:30:26+00:00",
-   "source": "bizmandu",
-   "source_name": "Bizmandu",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "c7e3ac321fb092fc",
-   "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-   "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-   "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
-   "published": "2026-11-29T17:17:00+00:00",
-   "source": "theverge",
-   "source_name": "The Verge",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "419be1a2bc8e47b2",
-   "title": "Press Release (2082-08-11)",
-   "url": "https://nia.gov.np/uploads/information-center/20251201030627.pdf",
-   "summary": "",
-   "published": null,
-   "source": "nia",
-   "source_name": "Nepal Insurance Authority",
-   "category": "regulatory",
-   "is_document": true,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "62308fcefa95f66f",
-   "title": "Press Release",
-   "url": "https://nia.gov.np/uploads/information-center/20250716032204.pdf",
-   "summary": "",
-   "published": null,
-   "source": "nia",
-   "source_name": "Nepal Insurance Authority",
-   "category": "regulatory",
-   "is_document": true,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "983faf53bad532ec",
-   "title": "‘सिटिजन्स सुपर ५०’ को इकाई खरिदका लागि आवेदन दिने आज अन्तिम दिन",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133043",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "ae9d9f65f55418e5",
-   "title": "कालिका लघुवित्तले लाभांश वितरण नगर्ने",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133041",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "905cf73bbc41fdb3",
-   "title": "डिप्रोक्स लघुवित्तले घोषणा गर्यो लाभांश",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133038",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "445d841cdd591e3f",
-   "title": "नबिल ग्रोथ फण्डको इकाई खरिदका लागि आवेदन दिने अवधि लम्बियो",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133036",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "259936bde8f97945",
-   "title": "प्रधानमन्त्री बालेनले बोलाए मन्त्रिपरिषद् बैठक",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133034",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "316850e97f2d5e8b",
-   "title": "लक्ष्मी सनराइज बैंकको शेयरमूल्य समायोजन",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133032",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "7ee892d6324a9f2f",
-   "title": "फर्स्ट माइक्रोफाइनान्सको लाभांश सुरक्षित गर्ने आज अन्तिम दिन",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133031",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": true,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "4786896614616a4e",
-   "title": "अनुमान होइन, तथ्यका आधारमा चल्नुपर्छ शेयर बजारः नेप्सेमा स्मार्ट ड्यासबोर्डको आवश्यकता",
-   "url": "https://merolagani.com/NewsDetail.aspx?newsID=133026",
-   "summary": "",
-   "published": null,
-   "source": "merolagani",
-   "source_name": "Merolagani",
-   "category": "market",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "b4fc61d3e1076853",
-   "title": "lowtechmagazine.com",
-   "url": "https://news.ycombinator.com/from?site=lowtechmagazine.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "847b00e3748a3aed",
-   "title": "bannedfromgoogle.com",
-   "url": "https://news.ycombinator.com/from?site=bannedfromgoogle.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "2d82fd43b4cd6161",
-   "title": "clevelandclinic.org",
-   "url": "https://news.ycombinator.com/from?site=clevelandclinic.org",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "66effec899e78744",
-   "title": "gingerbeardman.com",
-   "url": "https://news.ycombinator.com/from?site=gingerbeardman.com",
-   "summary": "",
-   "published": null,
-   "source": "hackernews",
-   "source_name": "Hacker News",
-   "category": "technology",
-   "is_document": false,
-   "priority": false,
-   "first_seen": "2026-11-30",
    "is_new": false
   }
  ]
